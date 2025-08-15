@@ -23,8 +23,232 @@ class PsychologicalAgents:
 
     def __init__(self):
         """Inicializa os agentes psicológicos"""
-        self.agentes = self._inicializar_agentes()
-        logger.info("👥 Psychological Agents inicializados com sucesso")
+
+        # Adiciona o atributo agents que estava ausente
+        self.agents = {
+            'archaeological': 'ARQUEÓLOGO MESTRE DA PERSUASÃO',
+            'visceral': 'MESTRE DA PERSUASÃO VISCERAL',
+            'visual_director': 'DIRETOR SUPREMO DE EXPERIÊNCIAS',
+            'drivers_architect': 'ARQUITETO DE DRIVERS MENTAIS',
+            'anti_objection': 'ESPECIALISTA EM PSICOLOGIA DE VENDAS',
+            'pre_pitch_architect': 'ARQUITETO DO PRÉ-PITCH INVISÍVEL'
+        }
+
+        self.analysis_methods = {
+            'archaeological': self.archaeological_analysis,
+            'visceral': self.visceral_analysis,
+            'visual_director': self.visual_director_analysis,
+            'drivers_architect': self.drivers_architect_analysis,
+            'anti_objection': self.anti_objection_analysis,
+            'pre_pitch_architect': self.pre_pitch_architect_analysis
+        }
+
+        logger.info("🧠 PsychologicalAgents inicializado")
+
+    def execute_complete_psychological_analysis(self, data: Dict[str, Any], session_id: str) -> Dict[str, Any]:
+        """Executa análise psicológica completa com agentes especializados"""
+        try:
+            logger.info("👥 Iniciando análise psicológica completa")
+
+            # Extrai dados relevantes
+            avatar_data = data.get('avatar_ultra_detalhado', {})
+            if not avatar_data:
+                avatar_data = data.get('avatar_detalhado', {})
+
+            project_data = data.get('projeto_dados', {})
+
+            # Executa análise básica
+            basic_analysis = self.execute_psychological_analysis(data)
+
+            # Executa análise com agentes especializados
+            agents_analysis = self.executar_analise_completa(
+                avatar_data,
+                {'project_data': project_data},
+                session_id
+            )
+
+            # Consolida resultados
+            consolidated = {
+                'basic_analysis': basic_analysis,
+                'agents_results': agents_analysis.get('resultados_individuais', {}),
+                'consolidated_analysis': {
+                    'avatar_arqueologico_completo': avatar_data,
+                    'drivers_mentais_arsenal': basic_analysis.get('estrategias_persuasao', {}),
+                    'sistema_anti_objecao_completo': basic_analysis.get('resistencias_mapeadas', {}),
+                    'provas_visuais_arsenal': [],
+                    'pre_pitch_orquestrado': {}
+                },
+                'synthesis': agents_analysis.get('sintese_psicologica', {}),
+                'timestamp': datetime.now().isoformat()
+            }
+
+            return consolidated
+
+        except Exception as e:
+            logger.error(f"Erro na análise psicológica completa: {e}")
+            return {
+                'basic_analysis': self._generate_emergency_psychological_analysis(data),
+                'agents_results': {},
+                'consolidated_analysis': {},
+                'error': str(e),
+                'timestamp': datetime.now().isoformat()
+            }
+
+    def execute_psychological_analysis(self, data: Dict[str, Any]) -> Dict[str, Any]:
+        """Executa análise psicológica completa"""
+        try:
+            avatar_data = data.get('avatar_detalhado', {})
+            web_research = data.get('web_search_results', {})
+
+            # Análise comportamental
+            analise_comportamental = self._analisar_comportamento(avatar_data)
+
+            # Análise de gatilhos emocionais
+            gatilhos_emocionais = self._identificar_gatilhos_emocionais(avatar_data)
+
+            # Análise de resistências e objeções
+            resistencias = self._mapear_resistencias(avatar_data)
+
+            # Estratégias de persuasão
+            estrategias_persuasao = self._gerar_estrategias_persuasao(
+                analise_comportamental, gatilhos_emocionais, resistencias
+            )
+
+            return {
+                'analise_comportamental': analise_comportamental,
+                'gatilhos_emocionais': gatilhos_emocionais,
+                'resistencias_mapeadas': resistencias,
+                'estrategias_persuasao': estrategias_persuasao,
+                'perfil_psicologico': self._criar_perfil_psicologico(avatar_data),
+                'recomendacoes_comunicacao': self._gerar_recomendacoes_comunicacao(analise_comportamental)
+            }
+
+        except Exception as e:
+            logger.error(f"Erro na análise psicológica: {e}")
+            return self._generate_emergency_psychological_analysis(data)
+
+    def _analisar_comportamento(self, avatar_data: Dict[str, Any]) -> Dict[str, Any]:
+        """Analisa padrões comportamentais do avatar"""
+
+        dor_principal = avatar_data.get('dor_principal', 'Indefinida')
+        desejo_oculto = avatar_data.get('desejo_oculto', 'Indefinido')
+
+        return {
+            'tipo_personalidade': self._identificar_tipo_personalidade(avatar_data),
+            'motivadores_primarios': [desejo_oculto, 'Reconhecimento', 'Segurança'],
+            'padroes_decisao': self._analisar_padroes_decisao(avatar_data),
+            'nivel_sophisticacao': self._avaliar_sophisticacao(avatar_data),
+            'canais_comunicacao_preferidos': ['Visual', 'Auditivo', 'Cinestésico']
+        }
+
+    def _identificar_gatilhos_emocionais(self, avatar_data: Dict[str, Any]) -> Dict[str, Any]:
+        """Identifica principais gatilhos emocionais"""
+
+        return {
+            'gatilhos_positivos': [
+                'Sucesso profissional',
+                'Reconhecimento dos pares',
+                'Liberdade financeira',
+                'Realização pessoal'
+            ],
+            'gatilhos_negativos': [
+                'Medo do fracasso',
+                'Ansiedade por resultados',
+                'Pressão social',
+                'Limitações atuais'
+            ],
+            'gatilhos_urgencia': [
+                'Tempo perdido',
+                'Oportunidades perdidas',
+                'Competição crescente'
+            ]
+        }
+
+    def _mapear_resistencias(self, avatar_data: Dict[str, Any]) -> Dict[str, Any]:
+        """Mapeia resistências e objeções potenciais"""
+
+        return {
+            'objecoes_logicas': [
+                'Preço alto',
+                'Falta de tempo',
+                'Complexidade percebida',
+                'Experiências anteriores'
+            ],
+            'objecoes_emocionais': [
+                'Medo de não funcionar',
+                'Insegurança sobre capacidade',
+                'Vergonha da situação atual'
+            ],
+            'resistencias_comportamentais': [
+                'Procrastinação habitual',
+                'Paralisia por análise',
+                'Zona de conforto'
+            ]
+        }
+
+    def _gerar_estrategias_persuasao(self, comportamento: Dict, gatilhos: Dict,
+                                   resistencias: Dict) -> Dict[str, Any]:
+        """Gera estratégias personalizadas de persuasão"""
+
+        return {
+            'abordagem_primaria': 'Lógica emocional equilibrada',
+            'sequencia_persuasao': [
+                'Identificação com o problema',
+                'Amplificação da dor',
+                'Apresentação da solução',
+                'Prova social',
+                'Urgência de ação'
+            ],
+            'tacticas_especificas': [
+                'Usar casos de sucesso similares',
+                'Enfatizar transformação rápida',
+                'Demonstrar autoridade no assunto',
+                'Criar escassez genuína'
+            ]
+        }
+
+    def _criar_perfil_psicologico(self, avatar_data: Dict[str, Any]) -> Dict[str, Any]:
+        """Cria perfil psicológico detalhado"""
+
+        return {
+            'arquetipo_principal': 'Buscador de Resultados',
+            'nivel_consciencia': 'Intermediário',
+            'estilo_aprendizagem': 'Visual-Prático',
+            'velocidade_decisao': 'Moderada',
+            'necessidade_prova': 'Alta',
+            'influencia_social': 'Moderada a Alta'
+        }
+
+    def _gerar_recomendacoes_comunicacao(self, comportamento: Dict) -> List[str]:
+        """Gera recomendações específicas de comunicação"""
+
+        return [
+            'Use linguagem direta e objetiva',
+            'Apresente dados e casos concretos',
+            'Evite jargões técnicos excessivos',
+            'Inclua elementos visuais na apresentação',
+            'Crie senso de urgência sem pressão excessiva',
+            'Ofereça garantias que reduzam o risco percebido'
+        ]
+
+    def _generate_emergency_psychological_analysis(self, data: Dict[str, Any]) -> Dict[str, Any]:
+        """Análise psicológica de emergência"""
+
+        return {
+            'analise_comportamental': {
+                'tipo_personalidade': 'Pragmático',
+                'motivadores_primarios': ['Resultados', 'Eficiência'],
+                'nivel_sophisticacao': 'Intermediário'
+            },
+            'gatilhos_emocionais': {
+                'gatilhos_positivos': ['Sucesso', 'Reconhecimento'],
+                'gatilhos_negativos': ['Fracasso', 'Estagnação']
+            },
+            'estrategias_persuasao': {
+                'abordagem_primaria': 'Resultado-orientada',
+                'tacticas_especificas': ['Prova social', 'Demonstração prática']
+            }
+        }
 
     def _inicializar_agentes(self) -> Dict[str, Dict[str, Any]]:
         """Inicializa configurações dos agentes especializados"""
@@ -73,6 +297,35 @@ class PsychologicalAgents:
             }
         }
 
+    def _carregar_perfis_comportamentais(self) -> Dict[str, Any]:
+        """Carrega perfis comportamentais predefinidos (placeholder)"""
+        return {
+            'analitico': {'descricao': 'Focado em dados e lógica', 'motivadores': ['Precisão', 'Eficiência']},
+            'influenciador': {'descricao': 'Sociável e otimista', 'motivadores': ['Reconhecimento', 'Interação']},
+            'relacional': {'descricao': 'Cooperativo e paciente', 'motivadores': ['Harmonia', 'Aceitação']},
+            'realizador': {'descricao': 'Direto e focado em resultados', 'motivadores': ['Sucesso', 'Desafio']}
+        }
+
+    def _identificar_tipo_personalidade(self, avatar_data: Dict[str, Any]) -> str:
+        """Identifica tipo de personalidade com base em dados (placeholder)"""
+        # Lógica simplificada para demonstração
+        if 'traços_analiticos' in avatar_data and avatar_data['traços_analiticos'] > 7:
+            return 'Analítico'
+        elif 'sociabilidade' in avatar_data and avatar_data['sociabilidade'] > 7:
+            return 'Influenciador'
+        elif 'colaboracao' in avatar_data and avatar_data['colaboracao'] > 7:
+            return 'Relacional'
+        else:
+            return 'Realizador'
+
+    def _analisar_padroes_decisao(self, avatar_data: Dict[str, Any]) -> str:
+        """Analisa padrões de decisão do avatar (placeholder)"""
+        return 'Impulsivo, baseado em emoção'
+
+    def _avaliar_sophisticacao(self, avatar_data: Dict[str, Any]) -> str:
+        """Avalia nível de sofisticação do avatar (placeholder)"""
+        return 'Alto'
+
     def executar_analise_completa(self, avatar_data: Dict[str, Any],
                                  contexto_mercado: Dict[str, Any],
                                  session_id: str) -> Dict[str, Any]:
@@ -82,8 +335,11 @@ class PsychologicalAgents:
 
             resultados_agentes = {}
 
+            # Define os agentes disponíveis, pois o atributo estava ausente
+            self.agentes_disponiveis = self._inicializar_agentes()
+
             # Executa cada agente em sequência
-            for agente_id, config in self.agentes.items():
+            for agente_id, config in self.agentes_disponiveis.items():
                 try:
                     logger.info(f"🔍 Executando {config['nome']}")
 
@@ -203,7 +459,7 @@ class PsychologicalAgents:
         try:
             response = ai_manager.gerar_resposta_inteligente(
                 prompt,
-                modelo_preferido='gemini',
+                modelo_preferido='deepseek',
                 max_tentativas=2
             )
 
@@ -292,7 +548,7 @@ class PsychologicalAgents:
         try:
             response = ai_manager.gerar_resposta_inteligente(
                 prompt,
-                modelo_preferido='gemini',
+                modelo_preferido='deepseek',
                 max_tentativas=2
             )
 
@@ -381,7 +637,7 @@ class PsychologicalAgents:
         try:
             response = ai_manager.gerar_resposta_inteligente(
                 prompt,
-                modelo_preferido='gemini',
+                modelo_preferido='deepseek',
                 max_tentativas=2
             )
 
@@ -469,7 +725,7 @@ class PsychologicalAgents:
         try:
             response = ai_manager.gerar_resposta_inteligente(
                 prompt,
-                modelo_preferido='gemini',
+                modelo_preferido='deepseek',
                 max_tentativas=2
             )
 
@@ -558,7 +814,7 @@ class PsychologicalAgents:
         try:
             response = ai_manager.gerar_resposta_inteligente(
                 prompt,
-                modelo_preferido='gemini',
+                modelo_preferido='deepseek',
                 max_tentativas=2
             )
 
@@ -646,7 +902,7 @@ class PsychologicalAgents:
         try:
             response = ai_manager.gerar_resposta_inteligente(
                 prompt,
-                modelo_preferido='gemini',
+                modelo_preferido='deepseek',
                 max_tentativas=2
             )
 
@@ -708,7 +964,7 @@ class PsychologicalAgents:
         try:
             response = ai_manager.gerar_resposta_inteligente(
                 prompt_sintese,
-                modelo_preferido='gemini',
+                modelo_preferido='deepseek',
                 max_tentativas=2
             )
 

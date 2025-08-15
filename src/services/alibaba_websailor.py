@@ -64,10 +64,7 @@ class AlibabaWebSailorAgent:
 
         # Domínios bloqueados (irrelevantes)
         self.blocked_domains = {
-            "instagram.com", "facebook.com", "twitter.com", "linkedin.com",
-            "youtube.com", "tiktok.com", "pinterest.com", "reddit.com",
-            "accounts.google.com", "login.microsoft.com", "amazon.com.br",
-            "mercadolivre.com.br", "olx.com.br", "booking.com", "airbnb.com"
+             "airbnb.com"
         }
 
         self.session = requests.Session()

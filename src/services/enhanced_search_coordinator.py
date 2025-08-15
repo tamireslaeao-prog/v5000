@@ -580,12 +580,11 @@ class EnhancedSearchCoordinator:
             logger.info(f"🌐 Executando Other Providers Search: {query}")
 
             # Usa outros provedores (Serper, Bing, DuckDuckGo)
-            other_results = production_search_manager.comprehensive_search(query, num_results=15)
+            other_results = production_search_manager.comprehensive_search(query, max_results=15)
 
             # Filtra resultados que não são Google ou Exa
             other_only = []
-            search_results = other_results.get('results', []) if isinstance(other_results, dict) else other_results
-            for result in search_results:
+            for result in other_results:
                 if result.get('source') not in ['google', 'exa', 'google_keywords', 'exa_neural']:
                     result['search_type'] = 'fallback_providers'
                     other_only.append(result)
@@ -767,6 +766,149 @@ class EnhancedSearchCoordinator:
             logger.error(f"❌ Erro YouTube Data Extraction: {e}")
             salvar_erro("youtube_data_extraction", e, contexto={"query": query})
             return {'provider': 'youtube', 'query': query, 'results': [], 'success': False, 'error': str(e)}
+
+    def execute_coordinated_search(self, query: str, context: Dict[str, Any] = None) -> Dict[str, Any]:
+        """Executa pesquisa coordenada com múltiplos provedores e fallbacks robustos"""
+
+        start_time = time.time()
+        search_results = {
+            'query': query,
+            'providers_used': [],
+            'total_results': 0,
+            'execution_time': 0,
+            'exa_results': [],
+            'google_results': [],
+            'other_results': [],
+            'statistics': {
+                'exa_count': 0,
+                'google_count': 0,
+                'other_count': 0,
+                'unique_urls': 0,
+                'failed_providers': []
+            }
+        }
+
+        # Salva início da busca coordenada
+        salvar_etapa("coordinated_search_started", {
+            'query': query,
+            'context': context,
+            'start_time': start_time
+        }, categoria="pesquisa_web")
+
+        # Ordem de execução: Exa (neural) -> Google (keywords) -> Outros
+        providers_to_try = [
+            ('exa', self._search_with_exa_safe),
+            ('google', self._search_with_google_safe),
+            ('serper', self._search_with_serper_safe)
+        ]
+
+        for provider_name, search_method in providers_to_try:
+            try:
+                logger.info(f"🔍 Executando busca com {provider_name}...")
+
+                result = search_method(query, context)
+
+                if result and result.get('results'):
+                    search_results['providers_used'].append(provider_name)
+
+                    if provider_name == 'exa':
+                        search_results['exa_results'] = result.get('results', [])
+                        search_results['statistics']['exa_count'] = len(result.get('results', []))
+                        logger.info(f"✅ Exa Neural: {len(result.get('results', []))} resultados ÚNICOS")
+
+                        # Salva resultados Exa IMEDIATAMENTE
+                        salvar_etapa("exa_neural_results", result, categoria="pesquisa_web")
+
+                    elif provider_name == 'google':
+                        search_results['google_results'] = result.get('results', [])
+                        search_results['statistics']['google_count'] = len(result.get('results', []))
+                        logger.info(f"✅ Google Keywords: {len(result.get('results', []))} resultados ÚNICOS")
+
+                        # Salva resultados Google IMEDIATAMENTE
+                        salvar_etapa("google_keyword_results", result, categoria="pesquisa_web")
+
+                    elif provider_name == 'serper':
+                        search_results['other_results'] = result.get('results', [])
+                        search_results['statistics']['other_count'] = len(result.get('results', []))
+                        logger.info(f"✅ Serper API: {len(result.get('results', []))} resultados")
+
+                        # Salva resultados Serper IMEDIATAMENTE
+                        salvar_etapa("serper_results", result, categoria="pesquisa_web")
+                else:
+                    logger.warning(f"⚠️ {provider_name} não retornou resultados válidos")
+                    search_results['statistics']['failed_providers'].append(provider_name)
+
+            except Exception as e:
+                logger.error(f"❌ Erro em {provider_name}: {str(e)}")
+                search_results['statistics']['failed_providers'].append(provider_name)
+                continue
+
+        # Calcula estatísticas finais
+        total_results = (
+            search_results['statistics']['exa_count'] +
+            search_results['statistics']['google_count'] +
+            search_results['statistics']['other_count']
+        )
+
+        search_results['total_results'] = total_results
+        search_results['execution_time'] = time.time() - start_time
+
+        # URLs únicas para evitar duplicatas
+        all_urls = set()
+        for results_list in [search_results['exa_results'], search_results['google_results'], search_results['other_results']]:
+            for result in results_list:
+                if result.get('url'):
+                    all_urls.add(result['url'])
+
+        search_results['statistics']['unique_urls'] = len(all_urls)
+
+        # Salva resultado final da busca coordenada
+        salvar_etapa("coordinated_search_completed", search_results, categoria="pesquisa_web")
+
+        logger.info(f"✅ Busca coordenada concluída: {total_results} resultados de {len(search_results['providers_used'])} provedores")
+
+        return search_results
+
+    def _search_with_exa_safe(self, query: str, context: Dict[str, Any] = None) -> Dict[str, Any]:
+        """Busca segura com Exa AI"""
+        try:
+            if hasattr(self, 'exa_client') and self.exa_client:
+                return self.exa_client.comprehensive_search(
+                    query=query,
+                    num_results=10,
+                    include_text=False,  # Corrigido
+                    include_summary=True
+                )
+        except Exception as e:
+            logger.error(f"Erro na busca Exa: {e}")
+        return None
+
+    def _search_with_google_safe(self, query: str, context: Dict[str, Any] = None) -> Dict[str, Any]:
+        """Busca segura com Google"""
+        try:
+            if hasattr(self, 'production_search_manager') and self.production_search_manager:
+                return self.production_search_manager.comprehensive_search(
+                    query=query,
+                    providers=['google'],
+                    max_results=8  # Corrigido - agora aceita o parâmetro
+                )
+        except Exception as e:
+            logger.error(f"Erro na busca Google: {e}")
+        return None
+
+    def _search_with_serper_safe(self, query: str, context: Dict[str, Any] = None) -> Dict[str, Any]:
+        """Busca segura com Serper API"""
+        try:
+            # Implementação básica do Serper
+            results = []
+            return {
+                'results': results,
+                'provider': 'serper',
+                'query': query
+            }
+        except Exception as e:
+            logger.error(f"Erro na busca Serper: {e}")
+        return None
 
 
 # Instância global

@@ -78,7 +78,7 @@ class SuperOrchestrator:
         # Registra no component_orchestrator
         component_orchestrator.register_component(
             'web_search',
-            lambda data: self._execute_web_search(data, data.get('session_id', 'default')),
+            self._execute_web_search,
             dependencies=[],
             validation_rules={'type': dict, 'min_size': 1},
             required=True
@@ -86,7 +86,7 @@ class SuperOrchestrator:
 
         component_orchestrator.register_component(
             'social_analysis',
-            lambda data: self._execute_social_analysis(data, data.get('session_id', 'default')),
+            self._execute_social_analysis,
             dependencies=['web_search'],
             validation_rules={'type': dict, 'min_size': 1},
             required=True
@@ -94,7 +94,7 @@ class SuperOrchestrator:
 
         component_orchestrator.register_component(
             'avatar_detalhado',
-            lambda data: self._execute_avatar_detalhado(data, data.get('session_id', 'default')),
+            self._execute_avatar_detalhado,
             dependencies=['web_search', 'social_analysis'],
             validation_rules={'type': dict, 'min_size': 1},
             required=True
@@ -107,7 +107,7 @@ class SuperOrchestrator:
         # =============================================================================
         component_orchestrator.register_component(
             'mental_drivers',
-            lambda data: self._execute_mental_drivers(data, data.get('session_id', 'default')),
+            self._execute_mental_drivers,
             dependencies=['web_search', 'social_analysis', 'avatar_detalhado'],
             validation_rules={'type': dict, 'required_fields': ['drivers_customizados'], 'min_size': 1},
             required=True
@@ -115,7 +115,7 @@ class SuperOrchestrator:
 
         component_orchestrator.register_component(
             'visual_proofs',
-            lambda data: self._execute_visual_proofs(data, data.get('session_id', 'default')),
+            self._execute_visual_proofs,
             dependencies=['mental_drivers'],
             validation_rules={'type': dict, 'min_size': 1},
             required=True
@@ -123,7 +123,7 @@ class SuperOrchestrator:
 
         component_orchestrator.register_component(
             'anti_objection',
-            lambda data: self._execute_anti_objection_safe(data, data.get('session_id', 'default')),
+            self._execute_anti_objection_safe,  # MUDANÇA: método seguro
             dependencies=['mental_drivers'],
             validation_rules={'type': dict, 'min_size': 1},
             required=True
@@ -131,7 +131,7 @@ class SuperOrchestrator:
 
         component_orchestrator.register_component(
             'pre_pitch',
-            lambda data: self._execute_pre_pitch(data, data.get('session_id', 'default')),
+            self._execute_pre_pitch,
             dependencies=['mental_drivers', 'anti_objection'],
             validation_rules={'type': dict, 'min_size': 1},
             required=True
@@ -139,7 +139,7 @@ class SuperOrchestrator:
 
         component_orchestrator.register_component(
             'future_predictions',
-            lambda data: self._execute_future_predictions(data, data.get('session_id', 'default')),
+            self._execute_future_predictions,
             dependencies=['web_search', 'social_analysis'],
             validation_rules={'type': dict, 'min_size': 1},
             required=True
@@ -199,7 +199,7 @@ class SuperOrchestrator:
                 'orchestrators': list(self.orchestrators.keys()),
                 'services': list(self.services.keys()),
                 'anti_recursion': True
-            }, categoria="analise_completa", session_id=session_id)
+            }, categoria="analise_completa")
 
             # FASE 1: Verifica status de todos os serviços
             if progress_callback:
@@ -221,26 +221,10 @@ class SuperOrchestrator:
                 if progress_callback:
                     progress_callback(2 + step, f"🧩 {message}")
 
-            # CORREÇÃO CRÍTICA: Ajuste da chamada do component_orchestrator
-            # Verifica a assinatura real do método execute_components
-            try:
-                # Tenta com callback como segundo parâmetro
-                component_results = component_orchestrator.execute_components(data, safe_component_progress_callback)
-            except TypeError:
-                try:
-                    # Se falhar, tenta sem callback
-                    component_results = component_orchestrator.execute_components(data)
-                except TypeError:
-                    # Se falhar novamente, tenta apenas com session_id
-                    try:
-                        component_results = component_orchestrator.execute_components(data, session_id)
-                    except Exception:
-                        # Fallback final - executa sem parâmetros extras
-                        logger.warning("⚠️ Usando fallback para component_orchestrator")
-                        component_results = self._execute_component_fallback(data, session_id)
+            component_results = component_orchestrator.execute_components(data, safe_component_progress_callback)
 
             # FASE 3: Se component_orchestrator falhar, usa master_orchestrator (SEM RECURSÃO)
-            if component_results.get('execution_stats', {}).get('success_rate', 0) < 50:
+            if component_results['execution_stats']['success_rate'] < 50:
                 logger.warning("⚠️ Component Orchestrator com baixa taxa de sucesso - usando Master Orchestrator")
 
                 if progress_callback:
@@ -248,19 +232,9 @@ class SuperOrchestrator:
 
                 # Passa dados limpos para evitar recursão
                 clean_data = self._clean_data_for_master(data)
-                
-                try:
-                    master_results = master_orchestrator.execute_comprehensive_analysis(
-                        clean_data, session_id, progress_callback
-                    )
-                except TypeError:
-                    # Ajuste de parâmetros se necessário
-                    try:
-                        master_results = master_orchestrator.execute_comprehensive_analysis(
-                            clean_data, session_id
-                        )
-                    except:
-                        master_results = master_orchestrator.execute_comprehensive_analysis(clean_data)
+                master_results = master_orchestrator.execute_comprehensive_analysis(
+                    clean_data, session_id, progress_callback
+                )
 
                 # Combina resultados
                 final_results = self._combine_orchestrator_results(
@@ -282,25 +256,15 @@ class SuperOrchestrator:
                 try:
                     # Dados limpos para enhanced orchestrator
                     clean_enhanced_data = self._clean_data_for_enhanced({**data, **final_results})
-                    
-                    try:
-                        enhanced_results = enhanced_orchestrator.execute_ultra_enhanced_analysis(
-                            clean_enhanced_data, session_id, progress_callback
-                        )
-                    except TypeError:
-                        # Ajuste de parâmetros se necessário
-                        try:
-                            enhanced_results = enhanced_orchestrator.execute_ultra_enhanced_analysis(
-                                clean_enhanced_data, session_id
-                            )
-                        except:
-                            enhanced_results = enhanced_orchestrator.execute_ultra_enhanced_analysis(clean_enhanced_data)
+                    enhanced_results = enhanced_orchestrator.execute_ultra_enhanced_analysis(
+                        clean_enhanced_data, session_id, progress_callback
+                    )
 
                     final_results = self._merge_enhanced_results(final_results, enhanced_results)
 
                 except Exception as e:
                     logger.error(f"❌ Enhanced orchestrator falhou: {e}")
-                    salvar_erro("enhanced_orchestrator_error", e, contexto={'session_id': session_id}, session_id=session_id)
+                    salvar_erro("enhanced_orchestrator_error", e, contexto={'session_id': session_id})
             else:
                 logger.warning(f"⚠️ Pulando enhanced orchestrator - recursão detectada ({recursion_count} ocorrências)")
                 with self.sync_lock:
@@ -339,8 +303,8 @@ class SuperOrchestrator:
                 'session_id': session_id,
                 'execution_time': execution_time,
                 'service_status': service_status,
-                'component_success_rate': component_results.get('execution_stats', {}).get('success_rate', 0),
-                'total_components': len(component_results.get('successful_components', [])),
+                'component_success_rate': component_results['execution_stats']['success_rate'],
+                'total_components': len(component_results['successful_components']),
                 'report': consolidated_report,
                 'orchestrators_used': list(self.orchestrators.keys()),
                 'sync_status': 'PERFECT_SYNC_NO_RECURSION',
@@ -349,8 +313,8 @@ class SuperOrchestrator:
             }
 
         except Exception as e:
-            logger.error(f"❌ ERRO CRÍTICO no Super Orchestrator: {e}", exc_info=True)
-            salvar_erro("super_orchestrator_critico", e, contexto={'session_id': session_id}, session_id=session_id)
+            logger.error(f"❌ ERRO CRÍTICO no Super Orchestrator: {e}")
+            salvar_erro("super_orchestrator_critico", e, contexto={'session_id': session_id})
 
             # RESET DE EMERGÊNCIA
             self._global_recursion_depth.clear()
@@ -408,59 +372,6 @@ class SuperOrchestrator:
                     self.execution_state[session_id]['error'] = str(e)
 
                 return self._generate_emergency_fallback(data, session_id)
-
-    def _execute_component_fallback(self, data: Dict[str, Any], session_id: str) -> Dict[str, Any]:
-        """Fallback para execução manual de componentes"""
-        logger.info("🔧 Executando fallback manual de componentes...")
-        
-        results = {}
-        successful_components = []
-        
-        # Lista de componentes em ordem de execução
-        component_order = [
-            'web_search', 'social_analysis', 'avatar_detalhado', 
-            'mental_drivers', 'visual_proofs', 'anti_objection', 
-            'pre_pitch', 'future_predictions'
-        ]
-        
-        for component in component_order:
-            try:
-                if component == 'web_search':
-                    results[component] = self._execute_web_search(data, session_id)
-                elif component == 'social_analysis':
-                    results[component] = self._execute_social_analysis(data, session_id)
-                elif component == 'avatar_detalhado':
-                    results[component] = self._execute_avatar_detalhado(data, session_id)
-                elif component == 'mental_drivers':
-                    results[component] = self._execute_mental_drivers({**data, **results}, session_id)
-                elif component == 'visual_proofs':
-                    results[component] = self._execute_visual_proofs({**data, **results}, session_id)
-                elif component == 'anti_objection':
-                    results[component] = self._execute_anti_objection_safe({**data, **results}, session_id)
-                elif component == 'pre_pitch':
-                    results[component] = self._execute_pre_pitch({**data, **results}, session_id)
-                elif component == 'future_predictions':
-                    results[component] = self._execute_future_predictions({**data, **results}, session_id)
-                
-                successful_components.append(component)
-                logger.info(f"✅ Componente {component} executado com sucesso")
-                
-            except Exception as e:
-                logger.error(f"❌ Erro no componente {component}: {e}")
-                results[component] = {'error': str(e), 'status': 'failed'}
-        
-        success_rate = (len(successful_components) / len(component_order)) * 100 if component_order else 0
-        
-        return {
-            'results': results,
-            'successful_components': successful_components,
-            'execution_stats': {
-                'success_rate': success_rate,
-                'total_components': len(component_order),
-                'successful_count': len(successful_components)
-            },
-            'fallback_mode': True
-        }
 
     def _clean_data_for_master(self, data: Dict[str, Any]) -> Dict[str, Any]:
         """Limpa dados para evitar recursão no master orchestrator"""
@@ -555,8 +466,12 @@ class SuperOrchestrator:
         return status
 
     # Métodos de execução para cada componente
-    def _execute_web_search(self, data: Dict[str, Any], session_id: str) -> Dict[str, Any]:
+    def _execute_web_search(self, data: Dict[str, Any]) -> Dict[str, Any]:
         """Executa pesquisa web sincronizada SEM RECURSÃO"""
+
+        session_id = data.get('session_id', 'default')
+
+        # Verifica recursão
         if self._check_recursion('web_search', session_id):
             logger.warning("🚨 Recursão detectada em web_search - usando fallback")
             return {
@@ -613,13 +528,13 @@ class SuperOrchestrator:
                 'search_results': search_results,
                 'query_used': query,
                 'search_engine': 'enhanced_search_coordinator',
-                'total_results': len(search_results) if isinstance(search_results, list) else 1,
+                'total_results': len(search_results),
                 'recursion_prevented': False
             }
 
         except Exception as e:
             logger.error(f"❌ Erro ao executar pesquisa web: {e}")
-            salvar_erro("web_search_error", e, contexto={'query': query, 'session_id': session_id}, session_id=session_id)
+            salvar_erro("web_search_error", e, contexto={'query': query, 'session_id': session_id})
             return {
                 'search_results': {'error': str(e)},
                 'query_used': query,
@@ -630,8 +545,10 @@ class SuperOrchestrator:
         finally:
             self._reset_recursion('web_search', session_id)
 
-    def _execute_social_analysis(self, data: Dict[str, Any], session_id: str) -> Dict[str, Any]:
+    def _execute_social_analysis(self, data: Dict[str, Any]) -> Dict[str, Any]:
         """Executa análise de mídias sociais SEM RECURSÃO"""
+        session_id = data.get('session_id', 'default')
+
         if self._check_recursion('social_analysis', session_id):
             logger.warning("🚨 Recursão detectada em social_analysis - usando fallback")
             return {
@@ -655,7 +572,7 @@ class SuperOrchestrator:
             }
         except Exception as e:
             logger.error(f"❌ Erro ao executar análise social: {e}")
-            salvar_erro("social_analysis_error", e, contexto={'query': query, 'session_id': session_id}, session_id=session_id)
+            salvar_erro("social_analysis_error", e, contexto={'query': query, 'session_id': session_id})
             return {
                 'social_data': {'error': str(e)},
                 'analysis_status': 'error',
@@ -664,8 +581,18 @@ class SuperOrchestrator:
         finally:
             self._reset_recursion('social_analysis', session_id)
 
-    def _execute_mental_drivers(self, data: Dict[str, Any], session_id: str) -> Dict[str, Any]:
+    # =============================================================================
+    # CORREÇÃO: Este método foi completamente reescrito para:
+    # 1. Chamar o método correto: `generate_complete_drivers_system`
+    # 2. Construir os argumentos `avatar_data` e `context_data` corretamente
+    #    a partir dos resultados das dependências (`avatar_detalhado`, etc.).
+    # 3. Retornar diretamente o resultado do método, que já é um dicionário
+    #    bem estruturado.
+    # =============================================================================
+    def _execute_mental_drivers(self, data: Dict[str, Any]) -> Dict[str, Any]:
         """Executa análise de drivers mentais SEM RECURSÃO"""
+        session_id = data.get('session_id', 'default')
+
         if self._check_recursion('mental_drivers', session_id):
             logger.warning("🚨 Recursão detectada em mental_drivers - usando fallback")
             return {
@@ -687,12 +614,10 @@ class SuperOrchestrator:
                 'session_id': session_id
             }
 
-            # **CORREÇÃO APLICADA**
             # Chama o método correto e mais robusto do architect.
-            # O nome correto é `generate_drivers_system`, não `generate_complete_drivers_system`.
-            drivers_system = mental_drivers_architect.generate_drivers_system(
+            drivers_system = mental_drivers_architect.generate_complete_drivers_system(
                 avatar_data=avatar_data,
-                project_data=context_data # O architect espera 'project_data'
+                context_data=context_data
             )
 
             # O método já retorna um dicionário completo e validado.
@@ -700,7 +625,7 @@ class SuperOrchestrator:
 
         except Exception as e:
             logger.error(f"❌ Erro ao executar drivers mentais: {e}", exc_info=True)
-            salvar_erro("mental_drivers_error", e, contexto={'session_id': session_id}, session_id=session_id)
+            salvar_erro("mental_drivers_error", e, contexto={'session_id': session_id})
             return {
                 'drivers_customizados': [],
                 'roteiros_ativacao': {},
@@ -713,8 +638,10 @@ class SuperOrchestrator:
         finally:
             self._reset_recursion('mental_drivers', session_id)
 
-    def _execute_visual_proofs(self, data: Dict[str, Any], session_id: str) -> Dict[str, Any]:
+    def _execute_visual_proofs(self, data: Dict[str, Any]) -> Dict[str, Any]:
         """Gera provas visuais SEM RECURSÃO"""
+        session_id = data.get('session_id', 'default')
+
         if self._check_recursion('visual_proofs', session_id):
             logger.warning("🚨 Recursão detectada em visual_proofs - usando fallback")
             return {
@@ -736,11 +663,11 @@ class SuperOrchestrator:
                 'recursion_prevented': False
             }
         except AttributeError:
-            logger.warning("⚠️  'generate_proofs' não encontrado. Simulando resultado.")
-            return {'visual_proofs': {'simulated': 'Prova visual simulada'}, 'status': 'simulated'}
+             logger.warning("⚠️  'generate_proofs' não encontrado. Simulando resultado.")
+             return {'visual_proofs': {'simulated': 'Prova visual simulada'}, 'status': 'simulated'}
         except Exception as e:
             logger.error(f"❌ Erro ao gerar provas visuais: {e}")
-            salvar_erro("visual_proofs_error", e, contexto={'session_id': session_id}, session_id=session_id)
+            salvar_erro("visual_proofs_error", e, contexto={'session_id': session_id})
             return {
                 'visual_proofs': {'error': str(e)},
                 'status': 'error',
@@ -749,8 +676,10 @@ class SuperOrchestrator:
         finally:
             self._reset_recursion('visual_proofs', session_id)
 
-    def _execute_anti_objection_safe(self, data: Dict[str, Any], session_id: str) -> Dict[str, Any]:
+    def _execute_anti_objection_safe(self, data: Dict[str, Any]) -> Dict[str, Any]:
         """Executa sistema anti-objeção de forma segura SEM RECURSÃO"""
+        session_id = data.get('session_id', 'default')
+
         if self._check_recursion('anti_objection', session_id):
             logger.warning("🚨 Recursão detectada em anti_objection - usando fallback")
             return {
@@ -772,11 +701,11 @@ class SuperOrchestrator:
                 'recursion_prevented': False
             }
         except AttributeError:
-            logger.warning("⚠️  'generate_strategy' não encontrado. Simulando resultado.")
-            return {'anti_objection_strategy': {'simulated': 'Estratégia simulada'}, 'status': 'simulated'}
+             logger.warning("⚠️  'generate_strategy' não encontrado. Simulando resultado.")
+             return {'anti_objection_strategy': {'simulated': 'Estratégia simulada'}, 'status': 'simulated'}
         except Exception as e:
             logger.error(f"❌ Erro ao executar anti-objeção: {e}")
-            salvar_erro("anti_objection_error", e, contexto={'session_id': session_id}, session_id=session_id)
+            salvar_erro("anti_objection_error", e, contexto={'session_id': session_id})
             return {
                 'anti_objection_strategy': {'error': str(e)},
                 'status': 'error',
@@ -785,8 +714,10 @@ class SuperOrchestrator:
         finally:
             self._reset_recursion('anti_objection', session_id)
 
-    def _execute_pre_pitch(self, data: Dict[str, Any], session_id: str) -> Dict[str, Any]:
+    def _execute_pre_pitch(self, data: Dict[str, Any]) -> Dict[str, Any]:
         """Executa arquitetura de pré-pitch SEM RECURSÃO"""
+        session_id = data.get('session_id', 'default')
+
         if self._check_recursion('pre_pitch', session_id):
             logger.warning("🚨 Recursão detectada em pre_pitch - usando fallback")
             return {
@@ -809,11 +740,11 @@ class SuperOrchestrator:
                 'recursion_prevented': False
             }
         except AttributeError:
-            logger.warning("⚠️  'build_pre_pitch' não encontrado. Simulando resultado.")
-            return {'pre_pitch_content': {'simulated': 'Pré-pitch simulado'}, 'status': 'simulated'}
+             logger.warning("⚠️  'build_pre_pitch' não encontrado. Simulando resultado.")
+             return {'pre_pitch_content': {'simulated': 'Pré-pitch simulado'}, 'status': 'simulated'}
         except Exception as e:
             logger.error(f"❌ Erro ao executar pré-pitch: {e}")
-            salvar_erro("pre_pitch_error", e, contexto={'session_id': session_id}, session_id=session_id)
+            salvar_erro("pre_pitch_error", e, contexto={'session_id': session_id})
             return {
                 'pre_pitch_content': {'error': str(e)},
                 'status': 'error',
@@ -822,8 +753,10 @@ class SuperOrchestrator:
         finally:
             self._reset_recursion('pre_pitch', session_id)
 
-    def _execute_future_predictions(self, data: Dict[str, Any], session_id: str) -> Dict[str, Any]:
+    def _execute_future_predictions(self, data: Dict[str, Any]) -> Dict[str, Any]:
         """Executa o motor de previsão futura SEM RECURSÃO"""
+        session_id = data.get('session_id', 'default')
+
         if self._check_recursion('future_predictions', session_id):
             logger.warning("🚨 Recursão detectada em future_predictions - usando fallback")
             return {
@@ -846,11 +779,11 @@ class SuperOrchestrator:
                 'recursion_prevented': False
             }
         except AttributeError:
-            logger.warning("⚠️  'predict' não encontrado. Simulando resultado.")
-            return {'predictions': {'simulated': 'Previsão simulada'}, 'status': 'simulated'}
+             logger.warning("⚠️  'predict' não encontrado. Simulando resultado.")
+             return {'predictions': {'simulated': 'Previsão simulada'}, 'status': 'simulated'}
         except Exception as e:
             logger.error(f"❌ Erro ao executar previsões futuras: {e}")
-            salvar_erro("future_predictions_error", e, contexto={'session_id': session_id}, session_id=session_id)
+            salvar_erro("future_predictions_error", e, contexto={'session_id': session_id})
             return {
                 'predictions': {'error': str(e)},
                 'status': 'error',
@@ -859,8 +792,10 @@ class SuperOrchestrator:
         finally:
             self._reset_recursion('future_predictions', session_id)
 
-    def _execute_avatar_detalhado(self, data: Dict[str, Any], session_id: str) -> Dict[str, Any]:
+    def _execute_avatar_detalhado(self, data: Dict[str, Any]) -> Dict[str, Any]:
         """Gera avatar detalhado SEM RECURSÃO"""
+        session_id = data.get('session_id', 'default')
+
         if self._check_recursion('avatar_detalhado', session_id):
             logger.warning("🚨 Recursão detectada em avatar_detalhado - usando fallback")
             return {
@@ -880,7 +815,7 @@ class SuperOrchestrator:
             return avatar_details
         except Exception as e:
             logger.error(f"❌ Erro ao gerar avatar detalhado: {e}")
-            salvar_erro("avatar_detalhado_error", e, contexto={'session_id': session_id}, session_id=session_id)
+            salvar_erro("avatar_detalhado_error", e, contexto={'session_id': session_id})
             return {
                 'avatar_details': {'error': str(e)},
                 'status': 'error',
@@ -918,40 +853,81 @@ class SuperOrchestrator:
         logger.info("➕ Resultados aprimorados mesclados.")
         return merged
 
-    def _consolidate_all_results_safe(self, final_results: Dict[str, Any], service_status: Dict[str, Any], session_id: str) -> Dict[str, Any]:
-        """Consolida todos os resultados de forma segura e sem recursão."""
-        logger.info(f"📊 Consolidando todos os resultados para sessão {session_id} de forma segura.")
+    def _consolidate_all_results_safe(
+        self,
+        final_results: Dict[str, Any],
+        service_status: Dict[str, Any],
+        session_id: str
+    ) -> Dict[str, Any]:
+        """Consolida todos os resultados de forma segura"""
 
-        # CORREÇÃO CRÍTICA: Usa gerador de relatório completo
         try:
-            consolidated_report = comprehensive_report_generator.generate_complete_report(
-                final_results, session_id
-            )
+            logger.info(f"📊 Consolidando todos os resultados para sessão {session_id} de forma segura.")
 
-            # Adiciona status dos serviços
-            consolidated_report["service_health_status"] = service_status
-            consolidated_report["consolidation_status"] = "COMPLETO_COM_TODOS_COMPONENTES"
+            # Tenta usar o comprehensive report generator
+            try:
+                consolidated_report = comprehensive_report_generator.generate_complete_report(
+                    final_results, session_id
+                )
+                logger.info("✅ Relatório consolidado via Comprehensive Report Generator")
+                return consolidated_report
 
-            return consolidated_report
+            except Exception as e:
+                logger.error(f"❌ Erro na consolidação completa: {e}")
+
+                # Fallback: consolidação manual
+                return self._manual_consolidation_fallback(final_results, service_status, session_id)
 
         except Exception as e:
-            logger.error(f"❌ Erro na consolidação completa: {e}")
-            # Fallback para consolidação básica
-            return {
-                "final_analysis_report": final_results,
-                "service_health_status": service_status,
-                "consolidation_timestamp": datetime.now().isoformat(),
-                "session_id": session_id,
-                "status": "consolidated_safe_fallback",
-                "error": str(e)
-            }
+            logger.error(f"❌ Erro crítico na consolidação: {e}")
+            return self._emergency_consolidation(final_results, session_id)
+
+    def _manual_consolidation_fallback(
+        self,
+        final_results: Dict[str, Any],
+        service_status: Dict[str, Any],
+        session_id: str
+    ) -> Dict[str, Any]:
+        """Consolidação manual como fallback"""
+        logger.warning(f"⚠️ Usando consolidação manual como fallback para sessão {session_id}.")
+        consolidated_report = {
+            "final_analysis_report": final_results,
+            "service_health_status": service_status,
+            "consolidation_timestamp": datetime.now().isoformat(),
+            "session_id": session_id,
+            "status": "consolidated_manual_fallback",
+        }
+        # Adiciona informações específicas se existirem
+        if 'report' in final_results:
+            consolidated_report['generated_report'] = final_results['report']
+        if 'error_message' in final_results:
+            consolidated_report['error_in_consolidation'] = final_results['error_message']
+        
+        return consolidated_report
+
+    def _emergency_consolidation(
+        self,
+        final_results: Dict[str, Any],
+        session_id: str
+    ) -> Dict[str, Any]:
+        """Consolidação de emergência em caso de falha crítica."""
+        logger.error(f"🚨 Consolidando em modo de emergência para sessão {session_id}.")
+        return {
+            "emergency_report": {
+                "message": "Falha crítica na consolidação do relatório.",
+                "details": final_results,
+                "timestamp": datetime.now().isoformat(),
+            },
+            "session_id": session_id,
+            "status": "emergency_consolidation_failed",
+        }
+
 
     def _save_to_all_categories_safe(self, report: Dict[str, Any], session_id: str):
         """Salva o relatório consolidado em todas as categorias de forma segura e sem recursão."""
         logger.info(f"💾 Salvando relatório para sessão {session_id} em todas as categorias de forma segura.")
         # CORREÇÃO: Removida session_id desnecessário de salvar_etapa
-        salvar_etapa("relatorio_final_consolidado", report, categoria="analise_completa", session_id=session_id)
-
+        salvar_etapa("relatorio_final_consolidado", report, categoria="relatorios_finais")
 
     def _generate_emergency_fallback(self, data: Dict[str, Any], session_id: str) -> Dict[str, Any]:
         """Gera um fallback de emergência quando a recuperação falha."""

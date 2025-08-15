@@ -71,9 +71,7 @@ class EnhancedAnalysisOrchestrator:
             if progress_callback:
                 progress_callback(8, "🧠 Executando análise psicológica com agentes especializados...")
             
-            # **CORREÇÃO APLICADA AQUI**
-            # O método foi renomeado de 'execute_complete_psychological_analysis' para 'execute_psychological_analysis'.
-            psychological_analysis = psychological_agents.execute_psychological_analysis(
+            psychological_analysis = psychological_agents.execute_complete_psychological_analysis(
                 {**data, **base_analysis}, session_id
             )
             

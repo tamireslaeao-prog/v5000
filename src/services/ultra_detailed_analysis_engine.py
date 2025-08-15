@@ -473,9 +473,10 @@ class UltraDetailedAnalysisEngine:
         if not avatar_data:
             raise Exception("❌ Avatar OBRIGATÓRIO para gerar drivers mentais")
 
-        # **CORREÇÃO APLICADA AQUI**
-        # O método foi renomeado de 'generate_complete_drivers_system' para 'generate_drivers_system'.
-        drivers_result = mental_drivers_architect.generate_drivers_system(avatar_data, data)
+        # Correção: Mental Drivers retornando lista ao invés de dict
+        # Assumindo que a função espera o avatar e os dados do projeto
+        # e deve retornar uma estrutura com 'drivers_customizados' que é uma lista de dicts
+        drivers_result = mental_drivers_architect.generate_complete_drivers_system(avatar_data, data)
 
         if not drivers_result or not isinstance(drivers_result, dict) or 'drivers_customizados' not in drivers_result or not isinstance(drivers_result['drivers_customizados'], list):
             logger.error("❌ Mental Drivers não retornou a estrutura esperada (dict com 'drivers_customizados' list). Usando fallback.")
@@ -572,8 +573,8 @@ class UltraDetailedAnalysisEngine:
             # Fallback para provas visuais
             visual_result = {
                 "provas_geradas": [
-                    {"conceito": "Exemplo de Prova 1", "descricao": "Descrição da prova visual 1", "url_imagem": "[http://example.com/image1.jpg](http://example.com/image1.jpg)"},
-                    {"conceito": "Exemplo de Prova 2", "descricao": "Descrição da prova visual 2", "url_imagem": "[http://example.com/image2.jpg](http://example.com/image2.jpg)"}
+                    {"conceito": "Exemplo de Prova 1", "descricao": "Descrição da prova visual 1", "url_imagem": "http://example.com/image1.jpg"},
+                    {"conceito": "Exemplo de Prova 2", "descricao": "Descrição da prova visual 2", "url_imagem": "http://example.com/image2.jpg"}
                 ],
                 "metadata_visual_proofs": {
                     "fallback_mode": True
@@ -586,8 +587,8 @@ class UltraDetailedAnalysisEngine:
                 logger.error("Falha na geração de provas visuais. Usando fallback.")
                 visual_result = {
                     "provas_geradas": [
-                        {"conceito": "Exemplo de Prova 1 (Fallback)", "descricao": "Descrição da prova visual 1", "url_imagem": "[http://example.com/image1.jpg](http://example.com/image1.jpg)"},
-                        {"conceito": "Exemplo de Prova 2 (Fallback)", "descricao": "Descrição da prova visual 2", "url_imagem": "[http://example.com/image2.jpg](http://example.com/image2.jpg)"}
+                        {"conceito": "Exemplo de Prova 1 (Fallback)", "descricao": "Descrição da prova visual 1", "url_imagem": "http://example.com/image1.jpg"},
+                        {"conceito": "Exemplo de Prova 2 (Fallback)", "descricao": "Descrição da prova visual 2", "url_imagem": "http://example.com/image2.jpg"}
                     ],
                     "metadata_visual_proofs": {
                         "fallback_mode": True

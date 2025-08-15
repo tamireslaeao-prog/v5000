@@ -74,9 +74,6 @@ class ComponentOrchestrator:
         
         logger.info("🔄 Orquestração iniciada - executando componentes...")
         
-        # Garante que session_id esteja disponível nos dados
-        if 'session_id' not in input_data:
-            input_data['session_id'] = 'default_session'
         # Executa cada componente
         for i, component_name in enumerate(self.execution_order):
             if component_name not in self.component_registry:
@@ -91,7 +88,6 @@ class ComponentOrchestrator:
                 # Prepara dados com resultados anteriores
                 component_data = input_data.copy()
                 component_data['previous_results'] = successful_components
-                component_data['session_id'] = input_data.get('session_id', 'default_session')
                 
                 # Executa componente
                 executor = self.component_registry[component_name]['executor']
@@ -104,7 +100,7 @@ class ComponentOrchestrator:
                     logger.info(f"✅ {component_name}: Sucesso")
                     
                     # Salva resultado imediatamente
-                    salvar_etapa(f"componente_{component_name}", result, categoria="analise_completa", session_id=input_data.get('session_id'))
+                    salvar_etapa(f"componente_{component_name}", result, categoria="analise_completa")
                     
                 else:
                     error_msg = f"Componente {component_name} falhou na validação"
@@ -140,7 +136,7 @@ class ComponentOrchestrator:
         logger.info(f"✅ Orquestração concluída: {len(successful_components)}/{len(self.component_registry)} componentes")
         
         # Salva relatório de execução
-        salvar_etapa("component_orchestrator_report", execution_report, categoria="analise_completa", session_id=input_data.get('session_id'))
+        salvar_etapa("component_orchestrator_report", execution_report, categoria="analise_completa")
         
         return execution_report
     

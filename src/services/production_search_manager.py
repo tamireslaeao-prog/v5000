@@ -20,7 +20,7 @@ from datetime import datetime
 logger = logging.getLogger(__name__)
 
 class ProductionSearchManager:
-    """Gerenciador de busca para produção com sistema de fallback"""
+    """Gerenciador de busca para produção com sistema de fallback automático"""
 
     def __init__(self):
         """Inicializa o gerenciador de busca"""
@@ -399,13 +399,8 @@ class ProductionSearchManager:
         """Retorna termos para aumentar o espectro da pesquisa"""
         return "mercado digital tecnologia inovação investimento finanças economia setor"
 
-    def comprehensive_search(self, query: str, max_results: int = 15, num_results: int = None) -> Dict[str, Any]:
+    def comprehensive_search(self, query: str, providers: List[str] = None, max_results: int = 10) -> Dict[str, Any]:
         """Busca abrangente usando múltiplas fontes com estratégia otimizada"""
-        
-        # Compatibilidade com ambos os parâmetros
-        if num_results is None:
-            num_results = max_results
-        
         try:
             logger.info(f"🔍 Iniciando busca comprehensive para: {query}")
 
@@ -416,9 +411,9 @@ class ProductionSearchManager:
             # 1. Exa Search (neural) - Prioridade alta
             try:
                 logger.info("🧠 Tentando busca neural Exa...")
-                exa_results = exa_client.search_comprehensive(
+                exa_results = self.exa_client.search_comprehensive(
                     query, 
-                    num_results=min(8, num_results),
+                    num_results=min(8, max_results),
                     min_length=300,
                     max_length=2000
                 )
@@ -437,18 +432,18 @@ class ProductionSearchManager:
                 logger.error(f"❌ {error_msg}")
 
             # 2. Google Custom Search - Se Exa não trouxe resultados suficientes
-            if len(all_results) < num_results // 2:
+            if len(all_results) < max_results // 2:
                 try:
                     logger.info("🔍 Complementando com Google Search...")
-                    google_results = self._search_google(query, min(7, num_results))
+                    google_results = self.google_search(query, num_results=min(7, max_results))
 
-                    if google_results:
-                        valid_google = [r for r in google_results if r.get('url')]
+                    if google_results.get('success') and google_results.get('results'):
+                        valid_google = [r for r in google_results['results'] if r.get('url')]
                         all_results.extend(valid_google)
                         search_sources.append(f'google({len(valid_google)})')
                         logger.info(f"✅ Google: {len(valid_google)} resultados")
                     else:
-                        errors.append("Google: Sem resultados")
+                        errors.append(f"Google: {google_results.get('error', 'Sem resultados')}")
 
                 except Exception as e:
                     error_msg = f"Google falhou: {str(e)[:100]}"
@@ -456,18 +451,18 @@ class ProductionSearchManager:
                     logger.error(f"❌ {error_msg}")
 
             # 3. Serper API - Como última opção ou complemento
-            if len(all_results) < num_results // 3:
+            if len(all_results) < max_results // 3:
                 try:
                     logger.info("🔍 Complementando com Serper...")
-                    serper_results = self._search_serper(query, min(5, num_results))
+                    serper_results = self.serper_search(query, num_results=min(5, max_results))
 
-                    if serper_results:
-                        valid_serper = [r for r in serper_results if r.get('url')]
+                    if serper_results.get('success') and serper_results.get('results'):
+                        valid_serper = [r for r in serper_results['results'] if r.get('url')]
                         all_results.extend(valid_serper)
                         search_sources.append(f'serper({len(valid_serper)})')
                         logger.info(f"✅ Serper: {len(valid_serper)} resultados")
                     else:
-                        errors.append("Serper: Sem resultados")
+                        errors.append(f"Serper: {serper_results.get('error', 'Sem resultados')}")
 
                 except Exception as e:
                     error_msg = f"Serper falhou: {str(e)[:100]}"
@@ -485,7 +480,7 @@ class ProductionSearchManager:
                 # Ordena por relevância combinada
                 sorted_results = self._sort_by_comprehensive_score(enriched_results)
 
-                final_results = sorted_results[:num_results]
+                final_results = sorted_results[:max_results]
 
                 logger.info(f"✅ Busca comprehensive concluída: {len(final_results)} resultados finais")
 

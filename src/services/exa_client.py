@@ -65,7 +65,7 @@ class ExaClient:
             payload = {
                 "query": query,
                 "num_results": num_results,
-                "useAutoprompt": use_autoprompt,
+                "use_autoprompt": use_autoprompt,
                 "type": type
             }
 
@@ -87,49 +87,14 @@ class ExaClient:
             if end_published_date:
                 payload["endPublishedDate"] = end_published_date
 
-            # Corrige os nomes dos parâmetros para a API Exa
-            exa_params = {
-                "query": payload["query"],
-                "num_results": payload["num_results"],
-                "use_autoprompt": payload.get("useAutoprompt", True),
-                "type": payload.get("type", "neural")
-            }
-            
-            if payload.get("includeDomains"):
-                exa_params["include_domains"] = payload["includeDomains"]
-            if payload.get("excludeDomains"):
-                exa_params["exclude_domains"] = payload["excludeDomains"]
-            if payload.get("startCrawlDate"):
-                exa_params["start_crawl_date"] = payload["startCrawlDate"]
-            if payload.get("endCrawlDate"):
-                exa_params["end_crawl_date"] = payload["endCrawlDate"]
-            if payload.get("startPublishedDate"):
-                exa_params["start_published_date"] = payload["startPublishedDate"]
-            if payload.get("endPublishedDate"):
-                exa_params["end_published_date"] = payload["endPublishedDate"]
+            response = self.client.search(**payload)
 
-            response = self.client.search(**exa_params)
-
-            if hasattr(response, 'results') and response.results:
-                # Converte resposta do Exa para formato esperado
-                data = {
-                    'results': []
-                }
-                
-                for result in response.results:
-                    data['results'].append({
-                        'id': getattr(result, 'id', ''),
-                        'title': getattr(result, 'title', ''),
-                        'url': getattr(result, 'url', ''),
-                        'text': getattr(result, 'text', ''),
-                        'score': getattr(result, 'score', 0),
-                        'publishedDate': getattr(result, 'published_date', '')
-                    })
-                
+            if response.status_code == 200:
+                data = response.json()
                 logger.info(f"✅ Exa search: {len(data.get('results', []))} resultados")
                 return data
             else:
-                logger.error(f"❌ Erro Exa: Resposta inválida ou vazia")
+                logger.error(f"❌ Erro Exa: {response.status_code} - {response.text}")
                 return None
 
         except Exception as e:
@@ -220,11 +185,12 @@ class ExaClient:
                 'num_results': min(num_results, 20),  # Limite máximo
                 'use_autoprompt': True,
                 'type': 'neural',
+                'category': 'company',
+                'include_text': ['title', 'url', 'published_date'],
                 'include_domains': kwargs.get('include_domains', []),
                 'exclude_domains': kwargs.get('exclude_domains', []),
                 'start_crawl_date': kwargs.get('start_date'),
                 'end_crawl_date': kwargs.get('end_date'),
-                'include_text': True,
                 'text_length_min': kwargs.get('min_length', 200),
                 'text_length_max': kwargs.get('max_length', 2000)
             }

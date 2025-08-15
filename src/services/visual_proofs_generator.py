@@ -360,7 +360,11 @@ RETORNE APENAS JSON VÁLIDO:
 }}
 """
 
-            response = ai_manager.generate_analysis(prompt, max_tokens=800)
+            response = ai_manager.gerar_resposta_inteligente(
+                prompt,
+                modelo_preferido='deepseek',
+                max_tentativas=2
+            )
 
             if response:
                 clean_response = response.strip()

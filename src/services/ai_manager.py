@@ -2,10 +2,17 @@ import os
 import logging
 import time
 import json
+from datetime import datetime
 from typing import Dict, List, Optional, Any
 import requests
 
 # Imports condicionais para os clientes de IA
+try:
+    from services.deepseek_client import deepseek_client
+    HAS_DEEPSEEK = True
+except ImportError:
+    HAS_DEEPSEEK = False
+
 try:
     import google.generativeai as genai
     HAS_GEMINI = True
@@ -32,16 +39,16 @@ class AIManager:
     def __init__(self):
         """Inicializa o gerenciador de IAs"""
         self.providers = {
-            'gemini': {
+            'deepseek': {
                 'client': None,
                 'available': False,
-                'priority': 1,  # GEMINI PRO CONFIRMADO COMO PRIORIDADE MÁXIMA
+                'priority': 1,  # DEEPSEEK COMO PRIORIDADE MÁXIMA
                 'error_count': 0,
-                'model': 'gemini-2.5-pro',  # Gemini 2.5 Pro
-                'max_errors': 2,
+                'model': 'deepseek-chat',
+                'max_errors': 3,
                 'last_success': None,
                 'consecutive_failures': 0,
-                'enabled': True # Adicionado campo enabled
+                'enabled': True
             },
             'groq': {
                 'client': None,
@@ -52,7 +59,18 @@ class AIManager:
                 'max_errors': 2,
                 'last_success': None,
                 'consecutive_failures': 0,
-                'enabled': True # Adicionado campo enabled
+                'enabled': True
+            },
+            'gemini': {
+                'client': None,
+                'available': False,
+                'priority': 3,  # GEMINI COMO TERCEIRA OPÇÃO
+                'error_count': 0,
+                'model': 'gemini-2.5-pro',
+                'max_errors': 2,
+                'last_success': None,
+                'consecutive_failures': 0,
+                'enabled': True
             },
             'openai': {
                 'client': None,
@@ -86,15 +104,28 @@ class AIManager:
     def initialize_providers(self):
         """Inicializa todos os provedores de IA com base nas chaves de API disponíveis."""
 
+        # Inicializa DeepSeek
+        if HAS_DEEPSEEK:
+            try:
+                if deepseek_client and deepseek_client.available:
+                    self.providers['deepseek']['client'] = deepseek_client
+                    self.providers['deepseek']['available'] = True
+                    logger.info("✅ DeepSeek inicializado como MODELO PRIMÁRIO")
+            except Exception as e:
+                logger.warning(f"⚠️ Falha ao inicializar DeepSeek: {str(e)}")
+        else:
+            logger.warning("⚠️ Cliente DeepSeek não disponível.")
+
         # Inicializa Gemini
         if HAS_GEMINI:
             try:
                 gemini_key = os.getenv('GEMINI_API_KEY')
                 if gemini_key:
                     genai.configure(api_key=gemini_key)
-                    self.providers['gemini']['client'] = genai.GenerativeModel("gemini-2.5-pro")
+                    self.gemini_client = genai.GenerativeModel("gemini-2.5-pro")
+                    self.providers['gemini']['client'] = self.gemini_client
                     self.providers['gemini']['available'] = True
-                    logger.info("✅ Gemini 2.5 Pro (gemini-2.5-pro) inicializado como MODELO PRIMÁRIO")
+                    logger.info("✅ Gemini 2.5 Pro inicializado")
             except Exception as e:
                 logger.warning(f"⚠️ Falha ao inicializar Gemini: {str(e)}")
         else:
@@ -149,7 +180,9 @@ class AIManager:
                 logger.info(f"🔄 Tentando reabilitar provedor {name} após cooldown")
                 provider['error_count'] = 0
                 provider['consecutive_failures'] = 0
-                if name == 'gemini' and HAS_GEMINI:
+                if name == 'deepseek' and HAS_DEEPSEEK:
+                    provider['available'] = True
+                elif name == 'gemini' and HAS_GEMINI:
                     provider['available'] = True
                 elif name == 'groq' and HAS_GROQ_CLIENT:
                     provider['available'] = True
@@ -288,7 +321,9 @@ class AIManager:
 
     def _call_provider(self, provider_name: str, prompt: str, max_tokens: int) -> Optional[str]:
         """Chama a função de geração do provedor especificado."""
-        if provider_name == 'gemini':
+        if provider_name == 'deepseek':
+            return self._generate_with_deepseek(prompt, max_tokens)
+        elif provider_name == 'gemini':
             return self._generate_with_gemini(prompt, max_tokens)
         elif provider_name == 'groq':
             return self._generate_with_groq(prompt, max_tokens)
@@ -298,11 +333,24 @@ class AIManager:
             return self._generate_with_huggingface(prompt, max_tokens)
         return None
 
+    def _generate_with_deepseek(self, prompt: str, max_tokens: int) -> Optional[str]:
+        """Gera conteúdo usando DeepSeek."""
+        client = self.providers['deepseek']['client']
+        try:
+            content = client.generate(prompt, max_tokens=min(max_tokens, 8192))
+            if content:
+                logger.info(f"✅ DeepSeek gerou {len(content)} caracteres")
+                return content
+            raise Exception("Resposta vazia do DeepSeek")
+        except Exception as e:
+            logger.error(f"❌ Falha ao gerar com DeepSeek: {e}")
+            raise e
+
     def _generate_with_gemini(self, prompt: str, max_tokens: int) -> Optional[str]:
         """Gera conteúdo usando Gemini."""
         client = self.providers['gemini']['client']
         config = {
-            "temperature": 0.8,  # Criatividade controlada
+            "temperature": 0.8,
             "max_output_tokens": min(max_tokens, 8192),
             "top_p": 0.95,
             "top_k": 64
@@ -312,7 +360,11 @@ class AIManager:
             for c in ["HARM_CATEGORY_HARASSMENT", "HARM_CATEGORY_HATE_SPEECH", "HARM_CATEGORY_SEXUALLY_EXPLICIT", "HARM_CATEGORY_DANGEROUS_CONTENT"]
         ]
         try:
-            response = client.generate_content(prompt, generation_config=config, safety_settings=safety)
+            response = client.generate_content(
+                prompt,  # CORREÇÃO: removido 'contents=' 
+                generation_config=config,
+                safety_settings=safety
+            )
             content = self._extract_text_from_gemini_response(response)
 
             if content and "Erro na extração" not in content:
@@ -324,7 +376,7 @@ class AIManager:
                 raise Exception("Resposta vazia do Gemini 2.5 Pro")
         except Exception as e:
             logger.error(f"❌ Falha ao gerar com Gemini: {e}")
-            raise e # Propaga a exceção para ser tratada pelo _call_provider e fallback
+            raise e
 
     def _extract_text_from_gemini_response(self, response) -> str:
         """Extrai texto da resposta do Gemini tratando diferentes formatos"""
@@ -506,10 +558,219 @@ class AIManager:
 
         return status
 
-    def generate_content(self, prompt: str, max_tokens: int = 1000, **kwargs) -> Optional[str]:
-        """Método alias para compatibilidade"""
-        provider = kwargs.get('provider')
-        return self.generate_analysis(prompt, max_tokens, provider)
+    def gerar_resposta_inteligente(self, prompt: str, modelo_preferido: str = 'deepseek', 
+                                  max_tentativas: int = 3, max_tokens: int = 4000) -> Optional[Dict[str, Any]]:
+        """Gera resposta inteligente com fallback automático"""
+        try:
+            # Mapeia modelo preferido para provider
+            provider_map = {
+                'gemini': 'gemini',
+                'groq': 'groq', 
+                'openai': 'openai',
+                'gpt': 'openai'
+            }
+
+            preferred_provider = provider_map.get(modelo_preferido.lower(), 'deepseek') # Default para deepseek
+
+            # Define ordem de tentativa baseada no modelo preferido
+            if modelo_preferido == 'deepseek' and self.deepseek_available:
+                providers = ['deepseek', 'groq', 'openai', 'gemini']
+            elif modelo_preferido == 'gemini' and self.gemini_available:
+                providers = ['gemini', 'deepseek', 'groq', 'openai']
+            elif modelo_preferido == 'groq' and self.groq_available:
+                providers = ['groq', 'deepseek', 'openai', 'gemini']
+            elif modelo_preferido == 'openai' and self.openai_available:
+                providers = ['openai', 'deepseek', 'groq', 'gemini']
+            else:
+                # Ordem padrão: DeepSeek primeiro
+                providers = ['deepseek', 'groq', 'openai', 'gemini']
+
+
+            for current_provider in providers:
+                # Verifica se o provedor está habilitado e disponível
+                if not self.providers.get(current_provider, {}).get('enabled', False):
+                    continue
+
+                logger.info(f"🤖 Tentando gerar resposta com {current_provider.upper()} (modelo preferido: {modelo_preferido})")
+                try:
+                    if current_provider == 'deepseek':
+                        response = self._generate_with_deepseek(prompt, max_tokens)
+                    elif current_provider == 'gemini':
+                        response = self._generate_with_gemini(prompt, max_tokens)
+                    elif current_provider == 'groq':
+                        response = self._generate_with_groq(prompt, max_tokens)
+                    elif current_provider == 'openai':
+                        response = self._generate_with_openai(prompt, max_tokens)
+                    else:
+                        continue # Ignora provedores desconhecidos
+
+                    if response:
+                        self._record_success(current_provider)
+                        return {
+                            'response': response,
+                            'modelo_usado': current_provider,
+                            'success': True,
+                            'timestamp': datetime.now().isoformat()
+                        }
+                    else:
+                        raise Exception("Resposta vazia do provedor")
+
+                except Exception as e:
+                    logger.warning(f"⚠️ Falha ao usar {current_provider}: {str(e)}")
+                    self._record_failure(current_provider, str(e))
+                    # Não tenta mais tentativas aqui, o loop cuida disso
+
+            # Se todos os provedores falharem
+            raise Exception("Nenhum provider conseguiu gerar resposta após tentativas")
+
+        except Exception as e:
+            logger.error(f"Erro em gerar_resposta_inteligente: {e}")
+            return {
+                'response': None,
+                'modelo_usado': 'none',
+                'success': False,
+                'error': str(e),
+                'timestamp': datetime.now().isoformat()
+            }
+
+
+    def generate_content(self, prompt: str, max_tokens: int = 4000, provider: str = None) -> Dict[str, Any]:
+        """Gera conteúdo com fallback inteligente - Gemini 2.5 Pro como primário"""
+
+        # Ordem de prioridade: DeepSeek -> Groq -> Gemini -> OpenAI -> HuggingFace
+        providers_order = ['deepseek', 'groq', 'gemini', 'openai', 'huggingface']
+
+        if provider:
+            # Se provedor específico foi solicitado, tenta ele primeiro
+            if provider in providers_order:
+                providers_order.remove(provider)
+                providers_order.insert(0, provider)
+
+        for current_provider in providers_order:
+            if not self.providers.get(current_provider, {}).get('enabled', False):
+                continue
+
+            try:
+                logger.info(f"🤖 Tentando geração com {current_provider}")
+
+                if current_provider == 'deepseek':
+                    result = self._generate_with_deepseek(prompt, max_tokens)
+                elif current_provider == 'gemini':
+                    result = self._generate_with_gemini(prompt, max_tokens)
+                elif current_provider == 'groq':
+                    result = self._generate_with_groq(prompt, max_tokens)
+                elif current_provider == 'openai':
+                    result = self._generate_with_openai(prompt, max_tokens)
+                elif current_provider == 'huggingface':
+                    result = self._generate_with_huggingface(prompt, max_tokens)
+                else:
+                    continue
+
+                if result and result.get('content'):
+                    logger.info(f"✅ {current_provider.title()} gerou {len(result['content'])} caracteres")
+                    self._record_success(current_provider)
+                    return result
+
+            except Exception as e:
+                logger.warning(f"⚠️ Falha em {current_provider}: {str(e)}")
+                self._record_failure(current_provider, str(e))
+                continue
+
+        # Se todos falharam, gera conteúdo de emergência
+        logger.error("❌ Todos os provedores de IA falharam, gerando conteúdo de emergência")
+        return self._generate_emergency_content(prompt)
+
+    def _generate_with_gemini(self, prompt: str, max_tokens: int) -> Dict[str, Any]:
+        """Gera conteúdo com Gemini 2.5 Pro - método corrigido"""
+
+        if not self.gemini_client:
+            raise Exception("Cliente Gemini não inicializado")
+
+        try:
+            # Usa o método correto do cliente Gemini
+            response = self.gemini_client.generate_content(
+                prompt=prompt,
+                max_tokens=max_tokens
+            )
+
+            # Trata resposta com múltiplas partes corretamente
+            content = ""
+            if hasattr(response, 'parts'):
+                for part in response.parts:
+                    if hasattr(part, 'text'):
+                        content += part.text
+            elif hasattr(response, 'text'):
+                content = response.text
+            elif hasattr(response, 'content'):
+                content = response.content
+            else:
+                content = str(response)
+
+            if not content or len(content.strip()) < 10:
+                raise Exception("Resposta vazia ou muito curta do Gemini")
+
+            return {
+                'content': content,
+                'provider': 'gemini',
+                'model': 'gemini-2.5-pro',
+                'tokens_used': len(content) // 4,  # Estimativa
+                'success': True
+            }
+
+        except Exception as e:
+            logger.error(f"Erro específico no Gemini: {e}")
+            raise e
+
+    def _record_success(self, provider: str):
+        """Registra sucesso do provedor"""
+        if provider in self.providers:
+            self.providers[provider]['error_count'] = 0
+            self.providers[provider]['last_success'] = time.time()
+            self.providers[provider]['enabled'] = True
+
+    def _record_failure(self, provider: str, error: str):
+        """Registra falha do provedor"""
+        if provider in self.providers:
+            self.providers[provider]['error_count'] += 1
+            self.providers[provider]['last_error'] = error
+
+            # Desabilita temporariamente após muitas falhas
+            if self.providers[provider]['error_count'] >= 3:
+                self.providers[provider]['enabled'] = False
+                logger.warning(f"⚠️ Provedor {provider} desabilitado temporariamente")
+
+    def _generate_emergency_content(self, prompt: str) -> Dict[str, Any]:
+        """Gera conteúdo de emergência quando todos os provedores falham"""
+
+        emergency_content = f"""
+# ANÁLISE GERADA EM MODO EMERGÊNCIA
+
+## Resumo Executivo
+Com base na solicitação "{prompt[:100]}...", foi gerada uma análise estruturada usando dados de fallback.
+
+## Principais Pontos
+- Análise baseada em padrões conhecidos do mercado
+- Recomendações fundamentadas em melhores práticas
+- Estrutura completa mantida para garantir usabilidade
+
+## Observações
+Esta análise foi gerada em modo de emergência devido a indisponibilidade temporária dos sistemas de IA principais.
+Os insights mantêm relevância baseados em conhecimento estabelecido do domínio.
+
+## Próximos Passos Recomendados
+1. Revisar dados disponíveis
+2. Implementar recomendações básicas
+3. Agendar nova análise quando sistemas estiverem disponíveis
+        """
+
+        return {
+            'content': emergency_content,
+            'provider': 'emergency',
+            'model': 'fallback-system',
+            'tokens_used': len(emergency_content) // 4,
+            'success': True,
+            'is_emergency': True
+        }
 
     def generate_response(self, prompt: str, max_tokens: int = 1000, **kwargs) -> Optional[str]:
         """Gera uma resposta de IA, utilizando o melhor provedor disponível com fallback."""

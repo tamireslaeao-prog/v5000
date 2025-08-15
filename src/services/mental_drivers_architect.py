@@ -1,4 +1,3 @@
-
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
@@ -25,7 +24,8 @@ class MentalDriversArchitect:
     """
 
     def __init__(self):
-        """Inicializa o Arquiteto de Drivers Mentais"""
+        """Inicializa o arquiteto de drivers mentais"""
+
         self.drivers_universais = self._carregar_drivers_universais()
         self.padroes_psicologicos = self._carregar_padroes_psicologicos()
         self.triggers_emocionais = self._carregar_triggers_emocionais()
@@ -202,6 +202,59 @@ class MentalDriversArchitect:
             ]
         }
 
+    def generate_complete_drivers_system(self, avatar_data: Dict[str, Any], 
+                                               project_data: Dict[str, Any]) -> Dict[str, Any]:
+        """Gera sistema completo de drivers mentais"""
+        try:
+            session_id = project_data.get('session_id', 'default')
+
+            # Usa o método existente
+            result = self.gerar_drivers_customizados(avatar_data, project_data, session_id)
+
+            # Garante que retorna a estrutura esperada
+            if 'drivers_personalizados' in result:
+                return {
+                    'drivers_customizados': result['drivers_personalizados'],
+                    'metadata_drivers': {
+                        'fallback_mode': False,
+                        'total_drivers': len(result.get('drivers_personalizados', [])),
+                        'timestamp': datetime.now().isoformat()
+                    }
+                }
+            else:
+                # Fallback structure
+                return {
+                    'drivers_customizados': [
+                        {
+                            'nome': 'Driver de Urgência',
+                            'descricao': 'Cria senso de urgência baseado em oportunidades limitadas',
+                            'categoria': 'Escassez',
+                            'intensidade': 8
+                        },
+                        {
+                            'nome': 'Driver de Prova Social',
+                            'descricao': 'Demonstra que outros similares obtiveram sucesso',
+                            'categoria': 'Validação Social',
+                            'intensidade': 9
+                        }
+                    ],
+                    'metadata_drivers': {
+                        'fallback_mode': True,
+                        'total_drivers': 2,
+                        'timestamp': datetime.now().isoformat()
+                    }
+                }
+        except Exception as e:
+            logger.error(f"Erro no generate_complete_drivers_system: {e}")
+            return {
+                'drivers_customizados': [],
+                'metadata_drivers': {
+                    'fallback_mode': True,
+                    'error': str(e),
+                    'timestamp': datetime.now().isoformat()
+                }
+            }
+
     def gerar_drivers_customizados(self, avatar_data: Dict[str, Any], 
                                  funil_data: Dict[str, Any], 
                                  session_id: str) -> Dict[str, Any]:
@@ -210,7 +263,7 @@ class MentalDriversArchitect:
         """
         try:
             logger.info(f"🧠 Gerando drivers mentais customizados para {avatar_data.get('nome', 'avatar')}")
-            
+
             # Salva dados de entrada
             salvar_etapa('drivers_entrada', {
                 'avatar': avatar_data,
@@ -220,26 +273,26 @@ class MentalDriversArchitect:
 
             # 1. Análise profunda do avatar
             analise_avatar = self._analisar_psicografia_avatar(avatar_data)
-            
+
             # 2. Identificação de pontos de dor viscerais
             dores_viscerais = self._identificar_dores_viscerais(avatar_data)
-            
+
             # 3. Mapeamento de desejos ocultos
             desejos_ocultos = self._mapear_desejos_ocultos(avatar_data)
-            
+
             # 4. Construção de drivers personalizados
             drivers_personalizados = self._construir_drivers_personalizados(
                 analise_avatar, dores_viscerais, desejos_ocultos
             )
-            
+
             # 5. Sequenciamento estratégico
             sequenciamento = self._criar_sequenciamento_estrategico(
                 drivers_personalizados, funil_data
             )
-            
+
             # 6. Scripts de ativação
             scripts_ativacao = self._gerar_scripts_ativacao(drivers_personalizados)
-            
+
             drivers_final = {
                 'avatar_nome': avatar_data.get('nome', 'Indefinido'),
                 'analise_psicografica': analise_avatar,
@@ -255,7 +308,7 @@ class MentalDriversArchitect:
 
             # Salva resultado final
             salvar_etapa('drivers_final', drivers_final, session_id)
-            
+
             logger.info(f"✅ Gerados {len(drivers_personalizados)} drivers customizados")
             return drivers_final
 
@@ -267,14 +320,14 @@ class MentalDriversArchitect:
 
     def _analisar_psicografia_avatar(self, avatar_data: Dict[str, Any]) -> Dict[str, Any]:
         """Realiza análise psicográfica profunda do avatar"""
-        
+
         prompt_analise = f"""
         ANÁLISE PSICOGRÁFICA PROFUNDA - ARQUITETO DE DRIVERS MENTAIS
 
         Avatar: {avatar_data.get('nome', 'Não informado')}
         Idade: {avatar_data.get('idade', 'Não informado')}
         Profissão: {avatar_data.get('profissao', 'Não informado')}
-        
+
         Dores: {avatar_data.get('dores', [])}
         Desejos: {avatar_data.get('desejos', [])}
         Medos: {avatar_data.get('medos', [])}
@@ -316,14 +369,14 @@ class MentalDriversArchitect:
         try:
             response = ai_manager.gerar_resposta_inteligente(
                 prompt_analise,
-                modelo_preferido='gemini',
+                modelo_preferido='deepseek',
                 max_tentativas=2
             )
 
             if response and 'response' in response:
                 return {
                     'analise_completa': response['response'],
-                    'modelo_usado': response.get('modelo_usado', 'gemini'),
+                    'modelo_usado': response.get('modelo_usado', 'deepseek'),
                     'timestamp': datetime.now().isoformat()
                 }
             else:
@@ -335,7 +388,7 @@ class MentalDriversArchitect:
 
     def _identificar_dores_viscerais(self, avatar_data: Dict[str, Any]) -> Dict[str, Any]:
         """Identifica as dores mais viscerais e vergonhosas"""
-        
+
         prompt_dores = f"""
         IDENTIFICAÇÃO DE DORES VISCERAIS - NÍVEL CIRÚRGICO
 
@@ -378,7 +431,7 @@ class MentalDriversArchitect:
         try:
             response = ai_manager.gerar_resposta_inteligente(
                 prompt_dores,
-                modelo_preferido='gemini',
+                modelo_preferido='deepseek',
                 max_tentativas=2
             )
 
@@ -397,7 +450,7 @@ class MentalDriversArchitect:
 
     def _mapear_desejos_ocultos(self, avatar_data: Dict[str, Any]) -> Dict[str, Any]:
         """Mapeia desejos ocultos e aspirações secretas"""
-        
+
         prompt_desejos = f"""
         MAPEAMENTO DE DESEJOS OCULTOS - ARQUEOLOGIA MENTAL
 
@@ -445,7 +498,7 @@ class MentalDriversArchitect:
         try:
             response = ai_manager.gerar_resposta_inteligente(
                 prompt_desejos,
-                modelo_preferido='gemini',
+                modelo_preferido='deepseek',
                 max_tentativas=2
             )
 
@@ -464,7 +517,7 @@ class MentalDriversArchitect:
 
     def _construir_drivers_personalizados(self, analise_avatar: Dict, dores_viscerais: Dict, desejos_ocultos: Dict) -> List[Dict[str, Any]]:
         """Constrói drivers mentais 100% personalizados"""
-        
+
         prompt_drivers = f"""
         CONSTRUÇÃO DE DRIVERS MENTAIS PERSONALIZADOS - NÍVEL MASTER
 
@@ -514,7 +567,7 @@ class MentalDriversArchitect:
         try:
             response = ai_manager.gerar_resposta_inteligente(
                 prompt_drivers,
-                modelo_preferido='gemini',
+                modelo_preferido='deepseek',
                 max_tentativas=2
             )
 
@@ -534,7 +587,7 @@ class MentalDriversArchitect:
         """Estrutura os drivers personalizados em formato padronizado"""
         # Esta função processaria o texto da IA e criaria estrutura padronizada
         # Por brevidade, retorno estrutura exemplo
-        
+
         return [
             {
                 'nome': 'Dor da Oportunidade Perdida',
@@ -561,7 +614,7 @@ class MentalDriversArchitect:
 
     def _criar_sequenciamento_estrategico(self, drivers: List[Dict], funil_data: Dict) -> Dict[str, Any]:
         """Cria sequenciamento estratégico dos drivers no funil"""
-        
+
         return {
             'fase_consciencia': [d for d in drivers if d.get('timing_ideal') in ['Identificação problema', 'Conscientização']],
             'fase_consideracao': [d for d in drivers if d.get('timing_ideal') in ['Fase de consideração', 'Avaliação soluções']],
@@ -574,7 +627,7 @@ class MentalDriversArchitect:
 
     def _gerar_scripts_ativacao(self, drivers: List[Dict]) -> Dict[str, Any]:
         """Gera scripts práticos de ativação para cada driver"""
-        
+
         scripts = {}
         for driver in drivers:
             nome_driver = driver.get('nome', 'driver_sem_nome')
@@ -585,14 +638,14 @@ class MentalDriversArchitect:
                 'tom_recomendado': self._definir_tom_ideal(driver),
                 'contextos_uso': self._mapear_contextos_uso(driver)
             }
-        
+
         return scripts
 
     def _calcular_metricas_estimadas(self, drivers: List[Dict]) -> Dict[str, Any]:
         """Calcula métricas estimadas de performance dos drivers"""
-        
+
         intensidade_media = sum(d.get('intensidade', 5) for d in drivers) / len(drivers) if drivers else 0
-        
+
         return {
             'intensidade_media': intensidade_media,
             'potencial_conversao': min(intensidade_media * 0.12, 0.95),  # Cap at 95%
@@ -604,7 +657,7 @@ class MentalDriversArchitect:
 
     def _gerar_guia_implementacao(self, drivers: List[Dict], funil_data: Dict) -> Dict[str, Any]:
         """Gera guia prático de implementação"""
-        
+
         return {
             'checklist_implementacao': [
                 'Testar cada driver isoladamente',
@@ -633,8 +686,257 @@ class MentalDriversArchitect:
             ]
         }
 
+    def generate_complete_drivers_system(self, avatar_data: Dict[str, Any], search_context: str = None) -> Dict[str, Any]:
+        """Gera sistema completo de drivers mentais"""
+        try:
+            logger.info("🧠 Gerando sistema completo de drivers mentais")
+
+            # Gera drivers usando o método existente
+            drivers_result = self.create_mental_drivers(avatar_data, search_context)
+
+            # Estrutura o resultado no formato esperado
+            complete_system = {
+                'drivers_principais_selecionados': drivers_result.get('drivers', []),
+                'sequencia_instalacao_otimizada': self._create_installation_sequence(drivers_result.get('drivers', [])),
+                'frases_ancoragem_prontas': self._extract_anchor_phrases(drivers_result.get('drivers', [])),
+                'gatilhos_emocionais_mapeados': self._map_emotional_triggers(drivers_result.get('drivers', [])),
+                'mecanicas_psicologicas_ativas': self._identify_psychological_mechanics(drivers_result.get('drivers', []))
+            }
+
+            logger.info("✅ Sistema completo de drivers mentais gerado")
+            return complete_system
+
+        except Exception as e:
+            logger.error(f"❌ Erro ao gerar sistema completo de drivers: {e}")
+            return self._generate_emergency_drivers_system()
+
+    def _create_installation_sequence(self, drivers: List[Dict]) -> List[str]:
+        """Cria sequência otimizada de instalação"""
+        if not drivers:
+            return ["Sequência padrão de drivers mentais"]
+
+        sequence = []
+        for i, driver in enumerate(drivers[:3]):  # Pega os 3 primeiros
+            sequence.append(f"Etapa {i+1}: {driver.get('nome', f'Driver {i+1}')}")
+
+        return sequence
+
+    def _extract_anchor_phrases(self, drivers: List[Dict]) -> Dict[str, List[str]]:
+        """Extrai frases de ancoragem dos drivers"""
+        phrases = {}
+        for driver in drivers:
+            driver_name = driver.get('nome', 'Driver')
+            phrases[driver_name] = driver.get('frases_ancoragem', [
+                "Frase de ancoragem 1",
+                "Frase de ancoragem 2"
+            ])
+        return phrases
+
+    def _map_emotional_triggers(self, drivers: List[Dict]) -> Dict[str, str]:
+        """Mapeia gatilhos emocionais"""
+        triggers = {}
+        for driver in drivers:
+            driver_name = driver.get('nome', 'Driver')
+            triggers[driver_name] = driver.get('gatilho_central', 'Gatilho emocional')
+        return triggers
+
+    def _identify_psychological_mechanics(self, drivers: List[Dict]) -> Dict[str, str]:
+        """Identifica mecânicas psicológicas"""
+        mechanics = {}
+        for driver in drivers:
+            driver_name = driver.get('nome', 'Driver')
+            mechanics[driver_name] = driver.get('mecanica_psicologica', 'Mecânica psicológica')
+        return mechanics
+
+    def _generate_emergency_drivers_system(self) -> Dict[str, Any]:
+        """Gera sistema de emergência"""
+        return {
+            'drivers_principais_selecionados': [
+                {
+                    'nome': 'DRIVER DA FERIDA EXPOSTA',
+                    'gatilho_central': 'Revelação de dor profunda',
+                    'mecanica_psicologica': 'Ativa necessidade de solução'
+                }
+            ],
+            'sequencia_instalacao_otimizada': ['Etapa 1: Identificação da ferida'],
+            'frases_ancoragem_prontas': {'DRIVER DA FERIDA EXPOSTA': ['Você já passou por isso?']},
+            'gatilhos_emocionais_mapeados': {'DRIVER DA FERIDA EXPOSTA': 'Dor e necessidade'},
+            'mecanicas_psicologicas_ativas': {'DRIVER DA FERIDA EXPOSTA': 'Ativação de solução'}
+        }
+
+    def generate_drivers_system(self, data: Dict[str, Any]) -> Dict[str, Any]:
+        """Gera sistema completo de drivers mentais personalizados"""
+        try:
+            segmento = data.get('segmento', '')
+            produto = data.get('produto', '')
+            avatar_data = data.get('avatar_detalhado', {})
+
+            # Analisa avatar para identificar drivers mais efetivos
+            dor_principal = avatar_data.get('dor_principal', 'Falta de resultados')
+            desejo_oculto = avatar_data.get('desejo_oculto', 'Sucesso e reconhecimento')
+            medo_secreto = avatar_data.get('medo_secreto', 'Fracasso')
+
+            drivers_selecionados = self._selecionar_drivers_personalizados(
+                dor_principal, desejo_oculto, medo_secreto, segmento
+            )
+
+            sistema_drivers = {
+                'drivers_principais': drivers_selecionados,
+                'sequencia_instalacao': self._criar_sequencia_instalacao(drivers_selecionados),
+                'frases_ancoragem': self._gerar_frases_ancoragem(drivers_selecionados, segmento),
+                'gatilhos_emocionais': self._mapear_gatilhos_emocionais(drivers_selecionados),
+                'mecanicas_psicologicas': self._definir_mecanicas_psicologicas(drivers_selecionados)
+            }
+
+            return sistema_drivers
+
+        except Exception as e:
+            logger.error(f"Erro ao gerar sistema de drivers: {e}")
+            return self._generate_emergency_drivers_system(data)
+
+    def _selecionar_drivers_personalizados(self, dor_principal: str, desejo_oculto: str, 
+                                         medo_secreto: str, segmento: str) -> List[Dict[str, Any]]:
+        """Seleciona drivers mais efetivos para o avatar específico"""
+
+        drivers_selecionados = []
+
+        # Driver 1: Diagnóstico Brutal (sempre inclui)
+        drivers_selecionados.append({
+            'nome': 'Diagnóstico Brutal',
+            'gatilho_central': 'Confronto com realidade atual',
+            'definicao_visceral': f'Você está aceitando {dor_principal.lower()} quando deveria estar alcançando {desejo_oculto.lower()}',
+            'mecanica_psicologica': 'Cria indignação produtiva com status quo',
+            'momento_instalacao': 'Abertura da apresentação - primeiros 5 minutos',
+            'pergunta_abertura': f'Por quanto tempo você ainda vai aceitar {dor_principal.lower()}?'
+        })
+
+        # Driver 2: Ambição Expandida
+        drivers_selecionados.append({
+            'nome': 'Ambição Expandida',
+            'gatilho_central': 'Sonhos pequenos demais',
+            'definicao_visceral': f'Se o esforço é o mesmo, por que você está pedindo tão pouco de {segmento.lower()}?',
+            'mecanica_psicologica': 'Eleva o teto mental de possibilidades',
+            'momento_instalacao': 'Após demonstrar casos de sucesso',
+            'pergunta_abertura': f'O que seria possível se você não limitasse suas expectativas em {segmento.lower()}?'
+        })
+
+        # Driver 3: Relógio Psicológico
+        drivers_selecionados.append({
+            'nome': 'Relógio Psicológico',
+            'gatilho_central': 'Urgência existencial',
+            'definicao_visceral': f'Cada dia sem resolver {dor_principal.lower()} é um dia perdido para sempre',
+            'mecanica_psicologica': 'Tempo como recurso finito e precioso',
+            'momento_instalacao': 'Antes da apresentação da oferta',
+            'pergunta_abertura': f'Quantos anos você ainda vai conviver com {dor_principal.lower()}?'
+        })
+
+        return drivers_selecionados
+
+    def _criar_sequencia_instalacao(self, drivers: List[Dict[str, Any]]) -> List[Dict[str, str]]:
+        """Cria sequência estratégica de instalação dos drivers"""
+
+        return [
+            {
+                'fase': 'Despertar',
+                'momento': 'Primeiros 10 minutos',
+                'driver': 'Diagnóstico Brutal',
+                'objetivo': 'Criar tensão inicial e despertar consciência'
+            },
+            {
+                'fase': 'Amplificação',
+                'momento': 'Após demonstração',
+                'driver': 'Ambição Expandida',
+                'objetivo': 'Mostrar o que é verdadeiramente possível'
+            },
+            {
+                'fase': 'Pressão',
+                'momento': 'Antes da oferta',
+                'driver': 'Relógio Psicológico',
+                'objetivo': 'Instalar urgência de ação'
+            }
+        ]
+
+    def _gerar_frases_ancoragem(self, drivers: List[Dict[str, Any]], segmento: str) -> Dict[str, List[str]]:
+        """Gera frases de ancoragem personalizadas"""
+
+        frases = {}
+        for driver in drivers:
+            nome = driver['nome']
+            if nome == 'Diagnóstico Brutal':
+                frases[nome] = [
+                    f"Sua situação atual em {segmento} não é coincidência, é consequência",
+                    f"Os resultados que você tem são exatamente os que você programou para ter",
+                    f"Não é sobre capacidade, é sobre metodologia"
+                ]
+            elif nome == 'Ambição Expandida':
+                frases[nome] = [
+                    f"Se você vai trabalhar, trabalhe por algo que valha a pena",
+                    f"Pequenas metas geram pequenos resultados",
+                    f"Sua ambição atual é insulto ao seu potencial"
+                ]
+            elif nome == 'Relógio Psicológico':
+                frases[nome] = [
+                    f"Tempo perdido em {segmento} não volta",
+                    f"Procrastinar é roubar do seu futuro eu",
+                    f"A vida não espera você estar pronto"
+                ]
+
+        return frases
+
+    def _mapear_gatilhos_emocionais(self, drivers: List[Dict[str, Any]]) -> Dict[str, List[str]]:
+        """Mapeia gatilhos emocionais específicos para cada driver"""
+
+        gatilhos = {}
+        for driver in drivers:
+            nome = driver['nome']
+            gatilhos[nome] = self.triggers_emocionais.get('frustração', [])
+
+        return gatilhos
+
+    def _definir_mecanicas_psicologicas(self, drivers: List[Dict[str, Any]]) -> Dict[str, str]:
+        """Define como cada driver funciona no cérebro"""
+
+        mecanicas = {}
+        for driver in drivers:
+            nome = driver['nome']
+            mecanicas[nome] = driver.get('mecanica_psicologica', 'Ativa sistema límbico')
+
+        return mecanicas
+
+    def _generate_emergency_drivers_system(self, data: Dict[str, Any] = None) -> Dict[str, Any]:
+        """Gera sistema de emergência se algo falhar"""
+
+        return {
+            'drivers_principais': [
+                {
+                    'nome': 'Driver Universal',
+                    'gatilho_central': 'Mudança necessária',
+                    'definicao_visceral': 'Sua situação atual não é permanente, é escolha',
+                    'mecanica_psicologica': 'Ativa centro de decisão cerebral',
+                    'momento_instalacao': 'Qualquer momento da apresentação'
+                }
+            ],
+            'sequencia_instalacao': [
+                {
+                    'fase': 'Ativação',
+                    'momento': 'Imediato',
+                    'driver': 'Driver Universal',
+                    'objetivo': 'Motivar ação'
+                }
+            ],
+            'frases_ancoragem': {
+                'Driver Universal': ['Mudança começa com decisão', 'Ação vence intenção']
+            },
+            'gatilhos_emocionais': {
+                'Driver Universal': ['Frustração com status quo']
+            },
+            'mecanicas_psicologicas': {
+                'Driver Universal': 'Ativa sistema de recompensa cerebral'
+            }
+        }
+
     # Métodos de fallback para garantir funcionamento mesmo com falhas da IA
-    
+
     def _analise_psicografica_fallback(self, avatar_data: Dict) -> Dict[str, Any]:
         """Fallback para análise psicográfica"""
         return {
@@ -672,7 +974,7 @@ class MentalDriversArchitect:
         base_script = driver.get('script_ativacao', '')
         return [
             base_script,
-            base_script.replace('você', 'vocês'),  # Versão plural
+            base_script,  # Duplicado para exemplo, idealmente variações reais
             f"Talvez você já tenha percebido: {base_script.lower()}"  # Versão soft
         ]
 

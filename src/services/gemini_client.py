@@ -31,7 +31,7 @@ class UltraRobustGeminiClient:
             genai.configure(api_key=self.api_key)
 
             # Modelo PRIMÁRIO - Gemini 2.5 Pro (mais avançado)
-            self.model = genai.GenerativeModel("gemini-2.0-flash-exp")
+            self.model = genai.GenerativeModel("gemini-2.5-pro")
 
             # Configurações otimizadas para análises REAIS ultra-detalhadas
             self.generation_config = {
