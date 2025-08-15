@@ -1,0 +1,1109 @@
+2025-08-12 14:28:45,890 - services.environment_loader - INFO - ✅ Arquivo .env carregado: .env
+2025-08-12 14:28:45,891 - services.environment_loader - INFO - ✅ SUPABASE_URL configurado
+2025-08-12 14:28:45,891 - services.environment_loader - INFO - ✅ SUPABASE_ANON_KEY configurado
+2025-08-12 14:28:45,891 - services.environment_loader - INFO - ✅ Todas as variáveis críticas configuradas
+2025-08-12 14:28:45,891 - services.environment_loader - INFO - ✅ Todas as variáveis críticas configuradas
+2025-08-12 14:28:47,635 - services.groq_client - INFO - ✅ Cliente Groq (llama3-70b-8192) inicializado com sucesso.
+2025-08-12 14:28:47,635 - services.ai_manager - INFO - ✅ Gemini 2.5 Pro (gemini-2.5-pro) inicializado como MODELO PRIMÁRIO
+2025-08-12 14:28:47,645 - services.ai_manager - INFO - ✅ OpenAI (gpt-3.5-turbo) inicializado com sucesso
+2025-08-12 14:28:47,646 - services.ai_manager - INFO - ✅ Groq (llama3-70b-8192) inicializado com sucesso
+2025-08-12 14:28:47,646 - services.ai_manager - INFO - ✅ HuggingFace inicializado com sucesso
+2025-08-12 14:28:47,646 - services.ai_manager - INFO - 🤖 AI Manager inicializado com 4 provedores disponíveis.
+2025-08-12 14:28:47,834 - services.exa_client - INFO - ✅ Exa client inicializado com sucesso
+2025-08-12 14:28:47,834 - services.production_search_manager - INFO - Production Search Manager inicializado com 4 provedores
+2025-08-12 14:28:47,838 - services.content_extractor - INFO - Content Extractor inicializado com múltiplas estratégias
+2025-08-12 14:28:47,856 - services.auto_save_manager - INFO - ✅ Auto Save Manager inicializado: relatorios_intermediarios
+2025-08-12 14:28:47,856 - services.mental_drivers_architect - INFO - Mental Drivers Architect inicializado
+2025-08-12 14:28:47,860 - services.visual_proofs_generator - INFO - Visual Proofs Generator inicializado
+2025-08-12 14:28:47,867 - services.anti_objection_system - INFO - Sistema Anti-Objeção inicializado
+2025-08-12 14:28:47,873 - services.pre_pitch_architect - INFO - Pre-Pitch Architect inicializado
+2025-08-12 14:28:47,882 - services.future_prediction_engine - INFO - Future Prediction Engine inicializado
+2025-08-12 14:28:47,882 - services.ultra_detailed_analysis_engine - INFO - 🚀 Ultra Detailed Analysis Engine SEM FALLBACKS inicializado
+2025-08-12 14:28:47,900 - services.archaeological_master - INFO - 🔬 ARQUEÓLOGO MESTRE DA PERSUASÃO inicializado
+2025-08-12 14:28:47,903 - services.visceral_master_agent - INFO - 🧠 MESTRE DA PERSUASÃO VISCERAL inicializado
+2025-08-12 14:28:47,909 - services.visual_proofs_director - INFO - 🎭 DIRETOR SUPREMO DE EXPERIÊNCIAS TRANSFORMADORAS inicializado
+2025-08-12 14:28:47,914 - services.forensic_cpl_analyzer - INFO - 🔬 ARQUEÓLOGO MESTRE DA PERSUASÃO inicializado
+2025-08-12 14:28:48,860 - services.visceral_leads_engineer - INFO - 🧠 MESTRE DA PERSUASÃO VISCERAL inicializado
+2025-08-12 14:28:48,864 - services.pre_pitch_architect_advanced - INFO - 🎯 MESTRE DO PRÉ-PITCH INVISÍVEL inicializado
+2025-08-12 14:28:48,868 - services.mcp_supadata_manager - INFO - ✅ MCP Supadata Manager ATIVO - pesquisas em redes sociais habilitadas
+2025-08-12 14:28:48,878 - services.deep_research_mcp_client - WARNING - ⚠️ Deep Research API não configurada - usando fallback
+2025-08-12 14:28:48,879 - services.instagram_mcp_client - WARNING - ⚠️ Instagram API não configurada - usando fallback
+2025-08-12 14:28:48,880 - services.youtube_mcp_client - INFO - ✅ YouTube MCP Client ATIVO
+2025-08-12 14:28:48,880 - services.enhanced_search_coordinator - INFO - 🔍 Enhanced Search Coordinator ULTRA-ROBUSTO - Exa: True, Google: True
+2025-08-12 14:28:48,889 - services.alibaba_websailor - INFO - 🌐 Alibaba WebSailor Agent inicializado - Navegação inteligente ativada
+2025-08-12 14:28:48,893 - services.local_file_manager - INFO - Local File Manager inicializado: /home/runner/workspace/src/services/../../analyses_data
+2025-08-12 14:28:48,893 - services.alibaba_websailor - INFO - 🌐 Alibaba WebSailor Agent inicializado - Navegação inteligente ativada
+2025-08-12 14:28:48,894 - services.local_file_manager - INFO - Local File Manager inicializado: /home/runner/workspace/src/services/../../analyses_data
+2025-08-12 14:28:48,894 - services.master_orchestrator - INFO - 🚀 Master Orchestrator inicializado com todos os serviços
+2025-08-12 14:28:48,896 - services.component_orchestrator - INFO - Component Orchestrator inicializado
+2025-08-12 14:28:48,903 - services.psychological_agents - INFO - Sistema de Agentes Psicológicos inicializado
+2025-08-12 14:28:48,904 - services.enhanced_analysis_orchestrator - INFO - Enhanced Analysis Orchestrator inicializado
+2025-08-12 14:28:48,907 - services.comprehensive_report_generator - INFO - Comprehensive Report Generator inicializado
+2025-08-12 14:28:48,907 - services.alibaba_websailor - INFO - 🌐 Alibaba WebSailor Agent inicializado - Navegação inteligente ativada
+2025-08-12 14:28:48,907 - services.component_orchestrator - INFO - 📝 Componente registrado: web_search
+2025-08-12 14:28:48,908 - services.component_orchestrator - INFO - 📝 Componente registrado: social_analysis
+2025-08-12 14:28:48,908 - services.component_orchestrator - INFO - 📝 Componente registrado: avatar_detalhado
+2025-08-12 14:28:48,908 - services.component_orchestrator - INFO - 📝 Componente registrado: mental_drivers
+2025-08-12 14:28:48,908 - services.component_orchestrator - INFO - 📝 Componente registrado: visual_proofs
+2025-08-12 14:28:48,908 - services.component_orchestrator - INFO - 📝 Componente registrado: anti_objection
+2025-08-12 14:28:48,908 - services.component_orchestrator - INFO - 📝 Componente registrado: pre_pitch
+2025-08-12 14:28:48,908 - services.component_orchestrator - INFO - 📝 Componente registrado: future_predictions
+2025-08-12 14:28:48,908 - services.super_orchestrator - INFO - ✅ Todos os componentes registrados nos orquestradores (COM PROTEÇÃO ANTI-RECURSÃO)
+2025-08-12 14:28:48,908 - services.super_orchestrator - INFO - 🚀 SUPER ORCHESTRATOR inicializado com TODOS os serviços sincronizados (SEM RECURSÃO)
+2025-08-12 14:28:48,924 - services.enhanced_ui_manager - INFO - Enhanced UI Manager inicializado
+2025-08-12 14:28:48,927 - database - INFO - ✅ Local Database Manager inicializado
+2025-08-12 14:28:49,113 - routes.progress - INFO - ✅ Sistema de progresso inicializado com TODAS as rotas corrigidas
+2025-08-12 14:28:49,346 - routes.pdf_generator - INFO - Robust PDF Generator inicializado
+2025-08-12 14:28:50,324 - services.robust_content_extractor - INFO - 🔧 Robust Content Extractor inicializado
+2025-08-12 14:28:50,324 - services.robust_content_extractor - INFO - 📚 Extratores disponíveis: ['trafilatura', 'readability', 'newspaper', 'beautifulsoup', 'pdf_pypdf2', 'pdf_pdfplumber', 'pdf_pymupdf']
+2025-08-12 14:28:50,328 - routes.html_report_generator - INFO - Professional HTML Report Generator inicializado
+2025-08-12 14:28:50,372 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.31.68.226:5000
+2025-08-12 14:28:50,373 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-12 14:28:51,629 - werkzeug - INFO - 172.31.68.226 - - [12/Aug/2025 14:28:51] "GET / HTTP/1.1" 200 -
+2025-08-12 14:28:52,042 - werkzeug - INFO - 172.31.68.226 - - [12/Aug/2025 14:28:52] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2025-08-12 14:28:52,249 - werkzeug - INFO - 172.31.68.226 - - [12/Aug/2025 14:28:52] "[36mGET /static/css/components.css HTTP/1.1[0m" 304 -
+2025-08-12 14:28:52,460 - werkzeug - INFO - 172.31.68.226 - - [12/Aug/2025 14:28:52] "[36mGET /static/js/analysis.js HTTP/1.1[0m" 304 -
+2025-08-12 14:28:53,726 - werkzeug - INFO - 172.31.68.226 - - [12/Aug/2025 14:28:53] "GET /api/sessions HTTP/1.1" 200 -
+2025-08-12 14:28:53,729 - werkzeug - INFO - 172.31.68.226 - - [12/Aug/2025 14:28:53] "GET /api/app_status HTTP/1.1" 200 -
+2025-08-12 14:29:00,126 - routes.analysis - INFO - 🚀 Iniciando análise de mercado ultra-detalhada
+2025-08-12 14:29:00,127 - services.auto_save_manager - INFO - 💾 Etapa 'session_metadata' salva: relatorios_intermediarios/logs/session_1755008940126_evtan20yp/session_metadata_20250812_142900_127.txt
+2025-08-12 14:29:00,127 - services.auto_save_manager - INFO - 🚀 Sessão iniciada: session_1755008940126_evtan20yp
+2025-08-12 14:29:00,127 - services.auto_save_manager - INFO - 💾 Etapa 'requisicao_analise' salva: relatorios_intermediarios/analise_completa/session_1755008940126_evtan20yp/requisicao_analise_20250812_142900_127.txt
+2025-08-12 14:29:00,128 - routes.analysis - INFO - 📊 Dados recebidos: Segmento=telemedicina, Produto=
+2025-08-12 14:29:00,128 - routes.analysis - INFO - 🔍 Query de pesquisa: 
+2025-08-12 14:29:00,128 - services.auto_save_manager - INFO - 💾 Etapa 'query_preparada' salva: relatorios_intermediarios/pesquisa_web/session_1755008940126_evtan20yp/query_preparada_20250812_142900_128.txt
+2025-08-12 14:29:00,128 - routes.analysis - INFO - 🚀 Executando análise COMPLETA com todos os serviços...
+2025-08-12 14:29:00,128 - services.super_orchestrator - INFO - 🚀 INICIANDO ANÁLISE SUPER SINCRONIZADA (VERSÃO ANTI-RECURSÃO)
+2025-08-12 14:29:00,129 - services.auto_save_manager - INFO - 💾 Etapa 'super_orchestrator_iniciado' salva: relatorios_intermediarios/analise_completa/session_1755008940126_evtan20yp/super_orchestrator_iniciado_20250812_142900_128.txt
+2025-08-12 14:29:00,129 - routes.analysis - INFO - Progress session_1755008940126_evtan20yp: Step 1 - 🔧 Verificando status de todos os serviços...
+2025-08-12 14:29:00,129 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755008940126_evtan20yp/progresso_20250812_142900_129.txt
+2025-08-12 14:29:00,129 - services.super_orchestrator - INFO - 📊 Status dos serviços: fair (3/9)
+2025-08-12 14:29:00,129 - routes.analysis - INFO - Progress session_1755008940126_evtan20yp: Step 2 - 🧩 Executando componentes com validação ANTI-RECURSÃO...
+2025-08-12 14:29:00,130 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755008940126_evtan20yp/progresso_20250812_142900_130.txt
+2025-08-12 14:29:00,131 - services.component_orchestrator - INFO - 🚀 Iniciando execução de 8 componentes
+2025-08-12 14:29:00,131 - services.component_orchestrator - INFO - 🔄 Orquestração iniciada - executando componentes...
+2025-08-12 14:29:00,131 - routes.analysis - INFO - Progress session_1755008940126_evtan20yp: Step 3 - 🧩 Executando web_search...
+2025-08-12 14:29:00,131 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755008940126_evtan20yp/progresso_20250812_142900_131.txt
+2025-08-12 14:29:00,131 - services.component_orchestrator - INFO - 🔄 Executando componente: web_search
+2025-08-12 14:29:00,131 - services.super_orchestrator - INFO - 🌐 Executando Alibaba WebSailor como primeira opção...
+2025-08-12 14:29:00,131 - services.alibaba_websailor - INFO - 🚀 INICIANDO NAVEGAÇÃO PROFUNDA para: mercado telemedicina  Brasil 2024
+2025-08-12 14:29:00,132 - services.auto_save_manager - INFO - 💾 Etapa 'websailor_iniciado' salva: relatorios_intermediarios/pesquisa_web/session_1755008940126_evtan20yp/websailor_iniciado_20250812_142900_132.txt
+2025-08-12 14:29:00,132 - services.alibaba_websailor - INFO - 🔍 NÍVEL 1: Busca massiva com múltiplos engines
+2025-08-12 14:29:00,132 - services.alibaba_websailor - INFO - 🔍 Executando Google Custom Search...
+2025-08-12 14:29:00,517 - services.alibaba_websailor - INFO - ✅ Google Custom Search: 3 resultados
+2025-08-12 14:29:18,500 - services.alibaba_websailor - INFO - ✅ Jina Reader: 14150 caracteres de https://www.curitiba.pr.gov.br/
+2025-08-12 14:29:18,503 - services.auto_save_manager - INFO - 💾 Etapa 'websailor_extracao_1' salva: relatorios_intermediarios/pesquisa_web/session_1755008940126_evtan20yp/websailor_extracao_1_20250812_142918_502.txt
+2025-08-12 14:29:21,348 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://seibref.com.br/
+2025-08-12 14:29:27,537 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://barcarena.pa.gov.br/
+2025-08-12 14:29:29,039 - services.alibaba_websailor - INFO - 🔍 Executando Serper API...
+2025-08-12 14:29:29,747 - services.alibaba_websailor - INFO - ✅ Serper API: 3 resultados
+2025-08-12 14:29:35,122 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://medicinasa.com.br/paciente-digital-25/
+2025-08-12 14:29:43,925 - werkzeug - INFO - 172.31.68.226 - - [12/Aug/2025 14:29:43] "GET /api/sessions HTTP/1.1" 200 -
+2025-08-12 14:29:55,657 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://g1.globo.com/sc/santa-catarina/especial-publicitario/pergunte-ao-medico/noticia/2024/08/12/telemedicina-se-consolida-no-brasil-apos-a-pandemia.ghtml
+2025-08-12 14:29:55,660 - services.auto_save_manager - INFO - 💾 Etapa 'websailor_extracao_2' salva: relatorios_intermediarios/pesquisa_web/session_1755008940126_evtan20yp/websailor_extracao_2_20250812_142955_660.txt
+2025-08-12 14:30:07,554 - services.alibaba_websailor - INFO - ✅ Jina Reader: 5989 caracteres de https://www.saudebusiness.com/artigos/pesquisa-revela-alto-uso-da-telemedicina-por-pacientes-e-instituicoes-de-saude/
+2025-08-12 14:30:07,555 - services.auto_save_manager - INFO - 💾 Etapa 'websailor_extracao_3' salva: relatorios_intermediarios/pesquisa_web/session_1755008940126_evtan20yp/websailor_extracao_3_20250812_143007_554.txt
+2025-08-12 14:30:09,055 - services.alibaba_websailor - INFO - 🔍 Executando Bing Scraping...
+2025-08-12 14:30:09,714 - services.alibaba_websailor - INFO - ✅ Bing Scraping: 2 resultados
+2025-08-12 14:30:22,332 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://g1.globo.com/sc/santa-catarina/especial-publicitario/pergunte-ao-medico/noticia/2024/08/12/telemedicina-se-consolida-no-brasil-apos-a-pandemia.ghtml
+2025-08-12 14:30:22,334 - services.auto_save_manager - INFO - 💾 Etapa 'websailor_extracao_4' salva: relatorios_intermediarios/pesquisa_web/session_1755008940126_evtan20yp/websailor_extracao_4_20250812_143022_334.txt
+2025-08-12 14:30:30,567 - services.alibaba_websailor - INFO - ✅ Jina Reader: 13240 caracteres de https://rapidocbrasil.com.br/as-previsoes-do-mercado-de-telemedicina-para-2024-rumo-a-expansao-e-crescimento/
+2025-08-12 14:30:32,069 - services.alibaba_websailor - INFO - 🔍 Executando DuckDuckGo Scraping...
+2025-08-12 14:30:33,786 - services.alibaba_websailor - INFO - 🔍 Executando Yahoo Scraping...
+2025-08-12 14:30:34,389 - services.alibaba_websailor - INFO - ✅ Yahoo Scraping: 3 resultados
+2025-08-12 14:30:53,290 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://r.search.yahoo.com/_ylt=AwrgNlEJUJtoMIADjGnz6Qt.;_ylu=Y29sbwNncTEEcG9zAzEEdnRpZAMEc2VjA3Ny/RV=2/RE=1756218634/RO=10/RU=https%3a%2f%2fg1.globo.com%2fsc%2fsanta-catarina%2fespecial-publicitario%2fpergunte-ao-medico%2fnoticia%2f2024%2f08%2f12%2ftelemedicina-se-consolida-no-brasil-apos-a-pandemia.ghtml/RK=2/RS=TN6.kvrl_qRCie4V9WjNEqjee9c-
+2025-08-12 14:30:53,293 - services.auto_save_manager - INFO - 💾 Etapa 'websailor_extracao_5' salva: relatorios_intermediarios/pesquisa_web/session_1755008940126_evtan20yp/websailor_extracao_5_20250812_143053_292.txt
+2025-08-12 14:31:02,306 - services.alibaba_websailor - INFO - ✅ Jina Reader: 631 caracteres de https://r.search.yahoo.com/_ylt=AwrgNlEJUJtoMIADjWnz6Qt.;_ylu=Y29sbwNncTEEcG9zAzIEdnRpZAMEc2VjA3Ny/RV=2/RE=1756218634/RO=10/RU=https%3a%2f%2fwww.saudebusiness.com%2fartigos%2fpesquisa-revela-alto-uso-da-telemedicina-por-pacientes-e-instituicoes-de-saude%2f/RK=2/RS=MHQ9ybbRQShiSVqOayfNcsQL.uU-
+2025-08-12 14:31:06,192 - services.alibaba_websailor - INFO - ✅ Jina Reader: 623 caracteres de https://r.search.yahoo.com/_ylt=AwrgNlEJUJtoMIADjmnz6Qt.;_ylu=Y29sbwNncTEEcG9zAzMEdnRpZAMEc2VjA3Ny/RV=2/RE=1756218634/RO=10/RU=https%3a%2f%2frapidocbrasil.com.br%2fas-previsoes-do-mercado-de-telemedicina-para-2024-rumo-a-expansao-e-crescimento%2f/RK=2/RS=pK.izqIYtgdleMH0AAvccpJC0xQ-
+2025-08-12 14:31:07,693 - services.alibaba_websailor - INFO - 🔍 NÍVEL 2: Busca em profundidade - Links internos
+2025-08-12 14:31:26,539 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://g1.globo.com/trabalho-e-carreira/
+2025-08-12 14:31:41,192 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://g1.globo.com/tecnologia/noticia/2025/08/12/adultizacao-de-criancas-como-ativar-protecao-no-celular-para-limitar-tempo-e-atividade-do-seu-filho-online.ghtml
+2025-08-12 14:31:53,128 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de http://g1.globo.com/tecnologia/games/
+2025-08-12 14:32:03,350 - services.alibaba_websailor - ERROR - ❌ Jina Reader API falhou para https://g1.globo.com/trabalho-e-carreira/ com status 503. Response: upstream connect error or disconnect/reset before headers. reset reason: connection termination
+2025-08-12 14:32:04,570 - services.alibaba_websailor - INFO - ✅ Trafilatura: 980 caracteres de https://g1.globo.com/trabalho-e-carreira/
+2025-08-12 14:32:18,122 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://g1.globo.com/tecnologia/noticia/2025/08/12/adultizacao-de-criancas-como-ativar-protecao-no-celular-para-limitar-tempo-e-atividade-do-seu-filho-online.ghtml
+2025-08-12 14:32:28,213 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de http://g1.globo.com/tecnologia/games/
+2025-08-12 14:32:35,048 - services.alibaba_websailor - INFO - ✅ Jina Reader: 14684 caracteres de https://www.saudebusiness.com/category/eventos-3/saude-business-forum/
+2025-08-12 14:32:46,843 - services.alibaba_websailor - INFO - ✅ Jina Reader: 13818 caracteres de https://www.saudebusiness.com/artigos/cdb-lana-aplicativo-para-smartphones-e-facilita-vida-dos-pacientes-mais-uma-vez/
+2025-08-12 14:32:54,495 - services.alibaba_websailor - INFO - ✅ Jina Reader: 9728 caracteres de https://www.saudebusiness.com/category/podcasts/
+2025-08-12 14:32:56,398 - services.auto_save_manager - INFO - 💾 Etapa 'websailor_resultado' salva: relatorios_intermediarios/pesquisa_web/session_1755008940126_evtan20yp/websailor_resultado_20250812_143256_396.txt
+2025-08-12 14:32:56,400 - services.alibaba_websailor - INFO - ✅ NAVEGAÇÃO PROFUNDA CONCLUÍDA em 236.26 segundos
+2025-08-12 14:32:56,400 - services.alibaba_websailor - INFO - 📊 10 páginas analisadas com 4 engines
+2025-08-12 14:32:56,401 - services.super_orchestrator - WARNING - ⚠️ Alibaba WebSailor não retornou resultados válidos. Tentando fallback...
+2025-08-12 14:32:56,401 - services.super_orchestrator - INFO - 🔍 Executando enhanced_search_coordinator como fallback...
+2025-08-12 14:32:56,401 - services.enhanced_search_coordinator - INFO - 🔍 Iniciando busca coordenada para: mercado telemedicina  Brasil 2024
+2025-08-12 14:32:56,686 - services.exa_client - INFO - ✅ Exa comprehensive search: 10 resultados
+2025-08-12 14:32:56,689 - services.enhanced_search_coordinator - INFO - ✅ Exa: 10 resultados
+2025-08-12 14:32:56,690 - services.production_search_manager - INFO - 🔍 Iniciando busca abrangente para: mercado telemedicina  Brasil 2024
+2025-08-12 14:32:56,690 - services.production_search_manager - INFO - 🔍 Buscando com exa: mercado telemedicina  Brasil 2024
+2025-08-12 14:32:57,072 - services.exa_client - INFO - ✅ Exa search: 10 resultados
+2025-08-12 14:32:57,074 - services.production_search_manager - INFO - ✅ Exa Neural Search: 10 resultados
+2025-08-12 14:32:57,074 - services.production_search_manager - INFO - ✅ exa: 10 resultados
+2025-08-12 14:32:57,075 - services.production_search_manager - INFO - ✅ Busca abrangente concluída: 10 resultados únicos
+2025-08-12 14:32:57,075 - services.enhanced_search_coordinator - INFO - ✅ Google: 10 resultados
+2025-08-12 14:32:57,075 - services.enhanced_search_coordinator - INFO - ✅ Busca coordenada concluída: 20 resultados de 2 provedores
+2025-08-12 14:32:57,075 - services.component_orchestrator - INFO - ✅ web_search: Sucesso
+2025-08-12 14:32:57,077 - services.auto_save_manager - INFO - 💾 Etapa 'componente_web_search' salva: relatorios_intermediarios/analise_completa/session_1755008940126_evtan20yp/componente_web_search_20250812_143257_075.txt
+2025-08-12 14:32:57,078 - routes.analysis - INFO - Progress session_1755008940126_evtan20yp: Step 4 - 🧩 Executando social_analysis...
+2025-08-12 14:32:57,079 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755008940126_evtan20yp/progresso_20250812_143257_079.txt
+2025-08-12 14:32:57,079 - services.component_orchestrator - INFO - 🔄 Executando componente: social_analysis
+2025-08-12 14:32:57,079 - services.component_orchestrator - INFO - ✅ social_analysis: Sucesso
+2025-08-12 14:32:57,079 - services.auto_save_manager - INFO - 💾 Etapa 'componente_social_analysis' salva: relatorios_intermediarios/analise_completa/session_1755008940126_evtan20yp/componente_social_analysis_20250812_143257_079.txt
+2025-08-12 14:32:57,080 - routes.analysis - INFO - Progress session_1755008940126_evtan20yp: Step 5 - 🧩 Executando avatar_detalhado...
+2025-08-12 14:32:57,080 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755008940126_evtan20yp/progresso_20250812_143257_080.txt
+2025-08-12 14:32:57,080 - services.component_orchestrator - INFO - 🔄 Executando componente: avatar_detalhado
+2025-08-12 14:32:57,081 - services.component_orchestrator - INFO - ✅ avatar_detalhado: Sucesso
+2025-08-12 14:32:57,081 - services.auto_save_manager - INFO - 💾 Etapa 'componente_avatar_detalhado' salva: relatorios_intermediarios/analise_completa/session_1755008940126_evtan20yp/componente_avatar_detalhado_20250812_143257_081.txt
+2025-08-12 14:32:57,081 - routes.analysis - INFO - Progress session_1755008940126_evtan20yp: Step 6 - 🧩 Executando mental_drivers...
+2025-08-12 14:32:57,081 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755008940126_evtan20yp/progresso_20250812_143257_081.txt
+2025-08-12 14:32:57,082 - services.component_orchestrator - INFO - 🔄 Executando componente: mental_drivers
+2025-08-12 14:32:57,082 - services.mental_drivers_architect - INFO - 🧠 Gerando 19 drivers mentais customizados...
+2025-08-12 14:32:57,082 - services.auto_save_manager - INFO - 💾 Etapa 'drivers_entrada' salva: relatorios_intermediarios/drivers_mentais/session_1755008940126_evtan20yp/drivers_entrada_20250812_143257_082.txt
+2025-08-12 14:32:57,082 - services.mental_drivers_architect - INFO - ✅ Gerados 19 drivers universais para telemedicina
+2025-08-12 14:33:23,355 - services.ai_manager - INFO - ✅ Gemini 2.5 Pro gerou 93 caracteres
+2025-08-12 14:33:23,355 - services.ai_manager - INFO - ✅ Sucesso registrado para gemini
+2025-08-12 14:33:23,355 - services.mental_drivers_architect - WARNING - ⚠️ IA retornou JSON inválido para drivers adicionais
+2025-08-12 14:33:23,357 - services.auto_save_manager - INFO - 💾 Etapa 'drivers_customizados' salva: relatorios_intermediarios/drivers_mentais/session_1755008940126_evtan20yp/drivers_customizados_20250812_143323_356.txt
+2025-08-12 14:33:23,360 - services.auto_save_manager - INFO - 💾 Etapa 'drivers_final' salva: relatorios_intermediarios/drivers_mentais/session_1755008940126_evtan20yp/drivers_final_20250812_143323_357.txt
+2025-08-12 14:33:23,360 - services.mental_drivers_architect - INFO - ✅ 19 drivers mentais customizados gerados com sucesso
+2025-08-12 14:33:23,360 - services.component_orchestrator - INFO - ✅ mental_drivers: Sucesso
+2025-08-12 14:33:23,363 - services.auto_save_manager - INFO - 💾 Etapa 'componente_mental_drivers' salva: relatorios_intermediarios/analise_completa/session_1755008940126_evtan20yp/componente_mental_drivers_20250812_143323_361.txt
+2025-08-12 14:33:23,370 - routes.analysis - INFO - Progress session_1755008940126_evtan20yp: Step 7 - 🧩 Executando visual_proofs...
+2025-08-12 14:33:23,371 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755008940126_evtan20yp/progresso_20250812_143323_370.txt
+2025-08-12 14:33:23,371 - services.component_orchestrator - INFO - 🔄 Executando componente: visual_proofs
+2025-08-12 14:33:23,371 - services.visual_proofs_generator - INFO - 🎭 Gerando provas visuais...
+2025-08-12 14:33:23,371 - services.visual_proofs_generator - INFO - ✅ 0 provas visuais geradas
+2025-08-12 14:33:23,371 - services.component_orchestrator - INFO - ✅ visual_proofs: Sucesso
+2025-08-12 14:33:23,371 - services.auto_save_manager - INFO - 💾 Etapa 'componente_visual_proofs' salva: relatorios_intermediarios/analise_completa/session_1755008940126_evtan20yp/componente_visual_proofs_20250812_143323_371.txt
+2025-08-12 14:33:23,372 - routes.analysis - INFO - Progress session_1755008940126_evtan20yp: Step 8 - 🧩 Executando anti_objection...
+2025-08-12 14:33:23,372 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755008940126_evtan20yp/progresso_20250812_143323_372.txt
+2025-08-12 14:33:23,372 - services.component_orchestrator - INFO - 🔄 Executando componente: anti_objection
+2025-08-12 14:33:23,372 - services.anti_objection_system - INFO - 🛡️ Gerando estratégia anti-objeção...
+2025-08-12 14:33:23,372 - services.anti_objection_system - INFO - ✅ Estratégia anti-objeção gerada com sucesso
+2025-08-12 14:33:23,372 - services.component_orchestrator - INFO - ✅ anti_objection: Sucesso
+2025-08-12 14:33:23,373 - services.auto_save_manager - INFO - 💾 Etapa 'componente_anti_objection' salva: relatorios_intermediarios/analise_completa/session_1755008940126_evtan20yp/componente_anti_objection_20250812_143323_372.txt
+2025-08-12 14:33:23,373 - routes.analysis - INFO - Progress session_1755008940126_evtan20yp: Step 9 - 🧩 Executando pre_pitch...
+2025-08-12 14:33:23,375 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755008940126_evtan20yp/progresso_20250812_143323_373.txt
+2025-08-12 14:33:23,375 - services.component_orchestrator - INFO - 🔄 Executando componente: pre_pitch
+2025-08-12 14:33:23,375 - services.pre_pitch_architect - INFO - 🎯 Construindo pré-pitch invisível...
+2025-08-12 14:33:23,379 - services.pre_pitch_architect - INFO - ✅ Pré-pitch invisível construído com sucesso
+2025-08-12 14:33:23,379 - services.component_orchestrator - INFO - ✅ pre_pitch: Sucesso
+2025-08-12 14:33:23,380 - services.auto_save_manager - INFO - 💾 Etapa 'componente_pre_pitch' salva: relatorios_intermediarios/analise_completa/session_1755008940126_evtan20yp/componente_pre_pitch_20250812_143323_379.txt
+2025-08-12 14:33:23,382 - routes.analysis - INFO - Progress session_1755008940126_evtan20yp: Step 10 - 🧩 Executando future_predictions...
+2025-08-12 14:33:23,384 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755008940126_evtan20yp/progresso_20250812_143323_383.txt
+2025-08-12 14:33:23,384 - services.component_orchestrator - INFO - 🔄 Executando componente: future_predictions
+2025-08-12 14:33:23,384 - services.future_prediction_engine - INFO - 🔮 Gerando predições futuras...
+2025-08-12 14:33:23,384 - services.future_prediction_engine - INFO - ✅ Predições futuras geradas com sucesso
+2025-08-12 14:33:23,384 - services.component_orchestrator - INFO - ✅ future_predictions: Sucesso
+2025-08-12 14:33:23,385 - services.auto_save_manager - INFO - 💾 Etapa 'componente_future_predictions' salva: relatorios_intermediarios/analise_completa/session_1755008940126_evtan20yp/componente_future_predictions_20250812_143323_384.txt
+2025-08-12 14:33:23,386 - services.component_orchestrator - INFO - ✅ Orquestração concluída: 8/8 componentes
+2025-08-12 14:33:23,391 - services.auto_save_manager - INFO - 💾 Etapa 'component_orchestrator_report' salva: relatorios_intermediarios/analise_completa/session_1755008940126_evtan20yp/component_orchestrator_report_20250812_143323_386.txt
+2025-08-12 14:33:23,399 - services.super_orchestrator - INFO - ✨ Resultados do componente aprimorados para sessão session_1755008940126_evtan20yp
+2025-08-12 14:33:23,399 - routes.analysis - INFO - Progress session_1755008940126_evtan20yp: Step 8 - 🧠 Aplicando análise psicológica avançada...
+2025-08-12 14:33:23,406 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755008940126_evtan20yp/progresso_20250812_143323_406.txt
+2025-08-12 14:33:23,407 - services.enhanced_analysis_orchestrator - INFO - 🚀 Iniciando análise ultra-aprimorada com agentes psicológicos
+2025-08-12 14:33:23,408 - services.auto_save_manager - INFO - 💾 Etapa 'analise_ultra_iniciada' salva: relatorios_intermediarios/analise_completa/session_1755008940126_evtan20yp/analise_ultra_iniciada_20250812_143323_407.txt
+2025-08-12 14:33:23,408 - routes.analysis - INFO - Progress session_1755008940126_evtan20yp: Step 1 - 🔬 Iniciando análise arqueológica ultra-detalhada...
+2025-08-12 14:33:23,409 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755008940126_evtan20yp/progresso_20250812_143323_408.txt
+2025-08-12 14:33:23,409 - routes.analysis - INFO - Progress session_1755008940126_evtan20yp: Step 2 - 🌐 Executando pesquisa web massiva...
+2025-08-12 14:33:23,410 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755008940126_evtan20yp/progresso_20250812_143323_410.txt
+2025-08-12 14:33:23,411 - services.ultra_detailed_analysis_engine - INFO - 🚀 Iniciando análise GIGANTE ultra-detalhada
+2025-08-12 14:33:23,411 - routes.analysis - INFO - Progress session_1755008940126_evtan20yp: Step 1 - 🔍 Iniciando pesquisa web massiva...
+2025-08-12 14:33:23,411 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755008940126_evtan20yp/progresso_20250812_143323_411.txt
+2025-08-12 14:33:23,412 - services.production_search_manager - INFO - 🔍 Buscando com exa: mercado telemedicina  Brasil 2024
+2025-08-12 14:33:23,728 - services.exa_client - INFO - ✅ Exa search: 30 resultados
+2025-08-12 14:33:23,730 - services.production_search_manager - INFO - ✅ Exa Neural Search: 30 resultados
+2025-08-12 14:33:23,731 - services.production_search_manager - INFO - ✅ exa: 30 resultados
+2025-08-12 14:33:23,731 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/patrocinado/dino/noticia/2025/02/03/mercado-de-cannabis-medicinal-deve-atingir-r-1-bi-em-2025.ghtml
+2025-08-12 14:33:30,153 - routes.analysis - INFO - 🚀 Iniciando análise de mercado ultra-detalhada
+2025-08-12 14:33:30,153 - services.auto_save_manager - INFO - 💾 Etapa 'session_metadata' salva: relatorios_intermediarios/logs/session_1755009210153_enysd232l/session_metadata_20250812_143330_153.txt
+2025-08-12 14:33:30,154 - services.auto_save_manager - INFO - 🚀 Sessão iniciada: session_1755009210153_enysd232l
+2025-08-12 14:33:30,154 - services.auto_save_manager - INFO - 💾 Etapa 'requisicao_analise' salva: relatorios_intermediarios/analise_completa/session_1755009210153_enysd232l/requisicao_analise_20250812_143330_154.txt
+2025-08-12 14:33:30,154 - routes.analysis - INFO - 📊 Dados recebidos: Segmento=telemedicina, Produto=
+2025-08-12 14:33:30,154 - routes.analysis - INFO - 🔍 Query de pesquisa: 
+2025-08-12 14:33:30,155 - services.auto_save_manager - INFO - 💾 Etapa 'query_preparada' salva: relatorios_intermediarios/pesquisa_web/session_1755009210153_enysd232l/query_preparada_20250812_143330_154.txt
+2025-08-12 14:33:30,155 - routes.analysis - INFO - 🚀 Executando análise COMPLETA com todos os serviços...
+2025-08-12 14:33:30,155 - services.super_orchestrator - INFO - 🚀 INICIANDO ANÁLISE SUPER SINCRONIZADA (VERSÃO ANTI-RECURSÃO)
+2025-08-12 14:33:30,155 - services.auto_save_manager - INFO - 💾 Etapa 'super_orchestrator_iniciado' salva: relatorios_intermediarios/analise_completa/session_1755009210153_enysd232l/super_orchestrator_iniciado_20250812_143330_155.txt
+2025-08-12 14:33:30,155 - routes.analysis - INFO - Progress session_1755009210153_enysd232l: Step 1 - 🔧 Verificando status de todos os serviços...
+2025-08-12 14:33:30,156 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009210153_enysd232l/progresso_20250812_143330_155.txt
+2025-08-12 14:33:30,156 - services.super_orchestrator - INFO - 📊 Status dos serviços: fair (3/9)
+2025-08-12 14:33:30,156 - routes.analysis - INFO - Progress session_1755009210153_enysd232l: Step 2 - 🧩 Executando componentes com validação ANTI-RECURSÃO...
+2025-08-12 14:33:30,156 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009210153_enysd232l/progresso_20250812_143330_156.txt
+2025-08-12 14:33:30,156 - services.component_orchestrator - INFO - 🚀 Iniciando execução de 8 componentes
+2025-08-12 14:33:30,156 - services.component_orchestrator - INFO - 🔄 Orquestração iniciada - executando componentes...
+2025-08-12 14:33:30,156 - routes.analysis - INFO - Progress session_1755009210153_enysd232l: Step 3 - 🧩 Executando web_search...
+2025-08-12 14:33:30,157 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009210153_enysd232l/progresso_20250812_143330_157.txt
+2025-08-12 14:33:30,157 - services.component_orchestrator - INFO - 🔄 Executando componente: web_search
+2025-08-12 14:33:30,157 - services.super_orchestrator - INFO - 🌐 Executando Alibaba WebSailor como primeira opção...
+2025-08-12 14:33:30,157 - services.alibaba_websailor - INFO - 🚀 INICIANDO NAVEGAÇÃO PROFUNDA para: mercado telemedicina  Brasil 2024
+2025-08-12 14:33:30,157 - services.auto_save_manager - INFO - 💾 Etapa 'websailor_iniciado' salva: relatorios_intermediarios/pesquisa_web/session_1755009210153_enysd232l/websailor_iniciado_20250812_143330_157.txt
+2025-08-12 14:33:30,157 - services.alibaba_websailor - INFO - 🔍 NÍVEL 1: Busca massiva com múltiplos engines
+2025-08-12 14:33:30,158 - services.alibaba_websailor - INFO - 🔍 Executando Google Custom Search...
+2025-08-12 14:33:30,524 - services.alibaba_websailor - INFO - ✅ Google Custom Search: 3 resultados
+2025-08-12 14:33:39,995 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:33:39,995 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://www.infomoney.com.br/business/careplus-mira-novas-aquisicoes-e-tem-um-cheque-de-r-500-milhoes/
+2025-08-12 14:33:43,801 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 7926 caracteres
+2025-08-12 14:33:43,801 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://www.infomoney.com.br/business/livance-recebe-aporte-de-r-65-milhoes-para-continuar-sua-expansao/
+2025-08-12 14:33:48,050 - services.alibaba_websailor - INFO - ✅ Jina Reader: 14150 caracteres de https://www.curitiba.pr.gov.br/
+2025-08-12 14:33:48,052 - services.auto_save_manager - INFO - 💾 Etapa 'websailor_extracao_1' salva: relatorios_intermediarios/pesquisa_web/session_1755009210153_enysd232l/websailor_extracao_1_20250812_143348_051.txt
+2025-08-12 14:33:49,605 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:33:49,605 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://www.infomoney.com.br/business/para-dobrar-faturamento-medsystems-inicia-serie-de-aquisicoes-e-se-prepara-para-ipo/
+2025-08-12 14:33:51,571 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://seibref.com.br/
+2025-08-12 14:33:54,912 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:33:54,912 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/publicacoes/especiais/seguros-previdencia-e-capitalizacao/noticia/2024/05/29/ajustes-sustentam-recuperacao-do-setor-de-saude.ghtml
+2025-08-12 14:33:57,708 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://barcarena.pa.gov.br/
+2025-08-12 14:33:59,210 - services.alibaba_websailor - INFO - 🔍 Executando Serper API...
+2025-08-12 14:34:00,015 - services.alibaba_websailor - INFO - ✅ Serper API: 3 resultados
+2025-08-12 14:34:06,555 - services.alibaba_websailor - INFO - ✅ Jina Reader: 2832 caracteres de https://hagata.com.br/blog/telemedicina-no-brasil-crescimento-desafios-e-perspectivas-futuras
+2025-08-12 14:34:11,268 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:34:11,268 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/empresas/noticia/2024/05/06/gestora-do-salomaozoppi-green-rock-lidera-aporte-de-r-10-milhoes-na-omni-startup-de-medicamentos.ghtml
+2025-08-12 14:34:21,559 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://g1.globo.com/sc/santa-catarina/especial-publicitario/pergunte-ao-medico/noticia/2024/08/12/telemedicina-se-consolida-no-brasil-apos-a-pandemia.ghtml
+2025-08-12 14:34:21,562 - services.auto_save_manager - INFO - 💾 Etapa 'websailor_extracao_2' salva: relatorios_intermediarios/pesquisa_web/session_1755009210153_enysd232l/websailor_extracao_2_20250812_143421_561.txt
+2025-08-12 14:34:27,116 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:34:27,116 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/empresas/noticia/2024/08/01/mds-triplica-de-tamanho-aps-compra-da-dor-consultoria.ghtml
+2025-08-12 14:34:29,961 - services.alibaba_websailor - INFO - ✅ Jina Reader: 5989 caracteres de https://www.saudebusiness.com/artigos/pesquisa-revela-alto-uso-da-telemedicina-por-pacientes-e-instituicoes-de-saude/
+2025-08-12 14:34:29,962 - services.auto_save_manager - INFO - 💾 Etapa 'websailor_extracao_3' salva: relatorios_intermediarios/pesquisa_web/session_1755009210153_enysd232l/websailor_extracao_3_20250812_143429_962.txt
+2025-08-12 14:34:31,462 - services.alibaba_websailor - INFO - 🔍 Executando Bing Scraping...
+2025-08-12 14:34:31,750 - services.alibaba_websailor - INFO - ✅ Bing Scraping: 2 resultados
+2025-08-12 14:34:41,013 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:34:41,013 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/empresas/noticia/2024/01/26/riverwood-adquire-fatia-minoritria-de-startup-de-software-de-sade-amigo-tech-por-r-160-milhes.ghtml
+2025-08-12 14:34:41,153 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://g1.globo.com/sc/santa-catarina/especial-publicitario/pergunte-ao-medico/noticia/2024/08/12/telemedicina-se-consolida-no-brasil-apos-a-pandemia.ghtml
+2025-08-12 14:34:41,155 - services.auto_save_manager - INFO - 💾 Etapa 'websailor_extracao_4' salva: relatorios_intermediarios/pesquisa_web/session_1755009210153_enysd232l/websailor_extracao_4_20250812_143441_155.txt
+2025-08-12 14:34:57,384 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:34:57,385 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://www.infomoney.com.br/business/aporte-de-r-100-milhoes-leva-a-beep-saude-a-uma-valorizacao-bilionaria/
+2025-08-12 14:35:04,430 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 6495 caracteres
+2025-08-12 14:35:04,431 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://canaltech.com.br/mercado/10-tendencias-do-mercado-brasileiro-de-ti-e-telecom-para-2023-segundo-a-idc/
+2025-08-12 14:35:12,090 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://www.mordorintelligence.com/pt/industry-reports/global-telemedicine-market-industry
+2025-08-12 14:35:13,592 - services.alibaba_websailor - INFO - 🔍 Executando DuckDuckGo Scraping...
+2025-08-12 14:35:15,253 - services.alibaba_websailor - INFO - 🔍 Executando Yahoo Scraping...
+2025-08-12 14:35:15,767 - services.alibaba_websailor - INFO - ✅ Yahoo Scraping: 3 resultados
+2025-08-12 14:35:31,678 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://r.search.yahoo.com/_ylt=AwrO.CojUZtokCME8jLz6Qt.;_ylu=Y29sbwNncTEEcG9zAzEEdnRpZAMEc2VjA3Ny/RV=2/RE=1756218915/RO=10/RU=https%3a%2f%2fg1.globo.com%2fsc%2fsanta-catarina%2fespecial-publicitario%2fpergunte-ao-medico%2fnoticia%2f2024%2f08%2f12%2ftelemedicina-se-consolida-no-brasil-apos-a-pandemia.ghtml/RK=2/RS=IZxcIae__F7zX20mIZGesEeQfww-
+2025-08-12 14:35:31,680 - services.auto_save_manager - INFO - 💾 Etapa 'websailor_extracao_5' salva: relatorios_intermediarios/pesquisa_web/session_1755009210153_enysd232l/websailor_extracao_5_20250812_143531_680.txt
+2025-08-12 14:35:35,640 - services.alibaba_websailor - INFO - ✅ Jina Reader: 631 caracteres de https://r.search.yahoo.com/_ylt=AwrO.CojUZtokCME8zLz6Qt.;_ylu=Y29sbwNncTEEcG9zAzIEdnRpZAMEc2VjA3Ny/RV=2/RE=1756218915/RO=10/RU=https%3a%2f%2fwww.saudebusiness.com%2fartigos%2fpesquisa-revela-alto-uso-da-telemedicina-por-pacientes-e-instituicoes-de-saude%2f/RK=2/RS=hKL_WpJOT94VtrdEj07Wsd7oP4Y-
+2025-08-12 14:35:37,418 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 8866 caracteres
+2025-08-12 14:35:37,418 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/brasil/noticia/2024/03/15/4intelligence-compra-divisoes-de-macroeconomia-e-inteligencia-de-mercado-da-lca.ghtml
+2025-08-12 14:35:40,428 - services.alibaba_websailor - INFO - ✅ Jina Reader: 623 caracteres de https://r.search.yahoo.com/_ylt=AwrO.CojUZtokCME9DLz6Qt.;_ylu=Y29sbwNncTEEcG9zAzMEdnRpZAMEc2VjA3Ny/RV=2/RE=1756218915/RO=10/RU=https%3a%2f%2frapidocbrasil.com.br%2fas-previsoes-do-mercado-de-telemedicina-para-2024-rumo-a-expansao-e-crescimento%2f/RK=2/RS=WP.sSVKYErAvMmjBtCMFogssIes-
+2025-08-12 14:35:41,929 - services.alibaba_websailor - INFO - 🔍 NÍVEL 2: Busca em profundidade - Links internos
+2025-08-12 14:35:51,787 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:35:51,787 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/empresas/noticia/2024/08/08/mesmo-com-folego-financeiro-para-aquisicoes-teles-nao-querem-crescer-a-qualquer-custo-na-banda-larga.ghtml
+2025-08-12 14:36:05,867 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:36:05,867 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://www.estadao.com.br/economia/coluna-do-broad/empresa-de-saude-faz-aquisicoes-e-pretende-investir-r-150-mi-em-dois-anos/?utm_medium=newsletter
+2025-08-12 14:36:15,971 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://g1.globo.com/trabalho-e-carreira/
+2025-08-12 14:36:29,722 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://g1.globo.com/tecnologia/noticia/2025/08/12/adultizacao-de-criancas-como-ativar-protecao-no-celular-para-limitar-tempo-e-atividade-do-seu-filho-online.ghtml
+2025-08-12 14:36:37,985 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:36:37,986 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/empresas/noticia/2023/10/18/plataforma-de-consulta-mdica-on-line-conexa-faz-fuso-com-zenklub-de-terapia-digital.ghtml
+2025-08-12 14:36:43,187 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de http://g1.globo.com/tecnologia/games/
+2025-08-12 14:36:51,139 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:36:51,139 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/empresas/noticia/2024/09/04/startup-de-saude-arvo-tem-aporte-de-r-25-milhoes.ghtml
+2025-08-12 14:36:53,499 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://g1.globo.com/trabalho-e-carreira/
+2025-08-12 14:37:05,754 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:37:05,754 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/financas/criptomoedas/noticia/2024/04/24/brasil-lidera-dinheiro-digital-na-america-latina-e-esta-pronto-para-o-drex-diz-citi.ghtml
+2025-08-12 14:37:19,561 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://g1.globo.com/tecnologia/noticia/2025/08/12/adultizacao-de-criancas-como-ativar-protecao-no-celular-para-limitar-tempo-e-atividade-do-seu-filho-online.ghtml
+2025-08-12 14:37:29,009 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de http://g1.globo.com/tecnologia/games/
+2025-08-12 14:37:38,050 - services.alibaba_websailor - INFO - ✅ Jina Reader: 7398 caracteres de https://www.saudebusiness.com/category/eventos-3/saude-business-forum/
+2025-08-12 14:37:43,570 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:37:43,570 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://exame.com/tecnologia/em-santa-catarina-medico-leva-apple-vision-pro-para-ser-usado-em-cirurgia-ortopedica/
+2025-08-12 14:37:43,841 - services.alibaba_websailor - INFO - ✅ Jina Reader: 13818 caracteres de https://www.saudebusiness.com/artigos/cdb-lana-aplicativo-para-smartphones-e-facilita-vida-dos-pacientes-mais-uma-vez/
+2025-08-12 14:37:53,465 - services.alibaba_websailor - INFO - ✅ Jina Reader: 9728 caracteres de https://www.saudebusiness.com/category/podcasts/
+2025-08-12 14:37:55,177 - services.auto_save_manager - INFO - 💾 Etapa 'websailor_resultado' salva: relatorios_intermediarios/pesquisa_web/session_1755009210153_enysd232l/websailor_resultado_20250812_143755_176.txt
+2025-08-12 14:37:55,178 - services.alibaba_websailor - INFO - ✅ NAVEGAÇÃO PROFUNDA CONCLUÍDA em 265.02 segundos
+2025-08-12 14:37:55,178 - services.alibaba_websailor - INFO - 📊 11 páginas analisadas com 4 engines
+2025-08-12 14:37:55,178 - services.super_orchestrator - WARNING - ⚠️ Alibaba WebSailor não retornou resultados válidos. Tentando fallback...
+2025-08-12 14:37:55,178 - services.super_orchestrator - INFO - 🔍 Executando enhanced_search_coordinator como fallback...
+2025-08-12 14:37:55,178 - services.enhanced_search_coordinator - INFO - 🔍 Iniciando busca coordenada para: mercado telemedicina  Brasil 2024
+2025-08-12 14:37:55,424 - services.exa_client - INFO - ✅ Exa comprehensive search: 10 resultados
+2025-08-12 14:37:55,425 - services.enhanced_search_coordinator - INFO - ✅ Exa: 10 resultados
+2025-08-12 14:37:55,426 - services.production_search_manager - INFO - 🔍 Iniciando busca abrangente para: mercado telemedicina  Brasil 2024
+2025-08-12 14:37:55,426 - services.production_search_manager - INFO - 🔄 Resultado do cache para: mercado telemedicina  Brasil 2024
+2025-08-12 14:37:55,426 - services.production_search_manager - INFO - ✅ Busca abrangente concluída: 10 resultados únicos
+2025-08-12 14:37:55,426 - services.enhanced_search_coordinator - INFO - ✅ Google: 10 resultados
+2025-08-12 14:37:55,426 - services.enhanced_search_coordinator - INFO - ✅ Busca coordenada concluída: 20 resultados de 2 provedores
+2025-08-12 14:37:55,426 - services.component_orchestrator - INFO - ✅ web_search: Sucesso
+2025-08-12 14:37:55,427 - services.auto_save_manager - INFO - 💾 Etapa 'componente_web_search' salva: relatorios_intermediarios/analise_completa/session_1755009210153_enysd232l/componente_web_search_20250812_143755_426.txt
+2025-08-12 14:37:55,428 - routes.analysis - INFO - Progress session_1755009210153_enysd232l: Step 4 - 🧩 Executando social_analysis...
+2025-08-12 14:37:55,428 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009210153_enysd232l/progresso_20250812_143755_428.txt
+2025-08-12 14:37:55,428 - services.component_orchestrator - INFO - 🔄 Executando componente: social_analysis
+2025-08-12 14:37:55,428 - services.component_orchestrator - INFO - ✅ social_analysis: Sucesso
+2025-08-12 14:37:55,429 - services.auto_save_manager - INFO - 💾 Etapa 'componente_social_analysis' salva: relatorios_intermediarios/analise_completa/session_1755009210153_enysd232l/componente_social_analysis_20250812_143755_428.txt
+2025-08-12 14:37:55,429 - routes.analysis - INFO - Progress session_1755009210153_enysd232l: Step 5 - 🧩 Executando avatar_detalhado...
+2025-08-12 14:37:55,429 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009210153_enysd232l/progresso_20250812_143755_429.txt
+2025-08-12 14:37:55,429 - services.component_orchestrator - INFO - 🔄 Executando componente: avatar_detalhado
+2025-08-12 14:37:55,429 - services.component_orchestrator - INFO - ✅ avatar_detalhado: Sucesso
+2025-08-12 14:37:55,430 - services.auto_save_manager - INFO - 💾 Etapa 'componente_avatar_detalhado' salva: relatorios_intermediarios/analise_completa/session_1755009210153_enysd232l/componente_avatar_detalhado_20250812_143755_429.txt
+2025-08-12 14:37:55,430 - routes.analysis - INFO - Progress session_1755009210153_enysd232l: Step 6 - 🧩 Executando mental_drivers...
+2025-08-12 14:37:55,430 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009210153_enysd232l/progresso_20250812_143755_430.txt
+2025-08-12 14:37:55,430 - services.component_orchestrator - INFO - 🔄 Executando componente: mental_drivers
+2025-08-12 14:37:55,430 - services.mental_drivers_architect - INFO - 🧠 Gerando 19 drivers mentais customizados...
+2025-08-12 14:37:55,431 - services.auto_save_manager - INFO - 💾 Etapa 'drivers_entrada' salva: relatorios_intermediarios/drivers_mentais/session_1755009210153_enysd232l/drivers_entrada_20250812_143755_430.txt
+2025-08-12 14:37:55,431 - services.mental_drivers_architect - INFO - ✅ Gerados 19 drivers universais para telemedicina
+2025-08-12 14:37:57,978 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:37:57,978 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://www.infomoney.com.br/consumo/e-commerce-tem-alta-24-no-numero-de-consumidores-e-fatura-r-262-bi-em-2022-recorde-do-setor/
+2025-08-12 14:37:58,933 - services.ai_manager - INFO - ✅ Gemini 2.5 Pro gerou 93 caracteres
+2025-08-12 14:37:58,934 - services.ai_manager - INFO - ✅ Sucesso registrado para gemini
+2025-08-12 14:37:58,934 - services.mental_drivers_architect - WARNING - ⚠️ IA retornou JSON inválido para drivers adicionais
+2025-08-12 14:37:58,935 - services.auto_save_manager - INFO - 💾 Etapa 'drivers_customizados' salva: relatorios_intermediarios/drivers_mentais/session_1755009210153_enysd232l/drivers_customizados_20250812_143758_934.txt
+2025-08-12 14:37:58,937 - services.auto_save_manager - INFO - 💾 Etapa 'drivers_final' salva: relatorios_intermediarios/drivers_mentais/session_1755009210153_enysd232l/drivers_final_20250812_143758_935.txt
+2025-08-12 14:37:58,937 - services.mental_drivers_architect - INFO - ✅ 19 drivers mentais customizados gerados com sucesso
+2025-08-12 14:37:58,937 - services.component_orchestrator - INFO - ✅ mental_drivers: Sucesso
+2025-08-12 14:37:58,939 - services.auto_save_manager - INFO - 💾 Etapa 'componente_mental_drivers' salva: relatorios_intermediarios/analise_completa/session_1755009210153_enysd232l/componente_mental_drivers_20250812_143758_938.txt
+2025-08-12 14:37:58,942 - routes.analysis - INFO - Progress session_1755009210153_enysd232l: Step 7 - 🧩 Executando visual_proofs...
+2025-08-12 14:37:58,942 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009210153_enysd232l/progresso_20250812_143758_942.txt
+2025-08-12 14:37:58,942 - services.component_orchestrator - INFO - 🔄 Executando componente: visual_proofs
+2025-08-12 14:37:58,942 - services.visual_proofs_generator - INFO - 🎭 Gerando provas visuais...
+2025-08-12 14:37:58,943 - services.visual_proofs_generator - INFO - ✅ 0 provas visuais geradas
+2025-08-12 14:37:58,943 - services.component_orchestrator - INFO - ✅ visual_proofs: Sucesso
+2025-08-12 14:37:58,943 - services.auto_save_manager - INFO - 💾 Etapa 'componente_visual_proofs' salva: relatorios_intermediarios/analise_completa/session_1755009210153_enysd232l/componente_visual_proofs_20250812_143758_943.txt
+2025-08-12 14:37:58,943 - routes.analysis - INFO - Progress session_1755009210153_enysd232l: Step 8 - 🧩 Executando anti_objection...
+2025-08-12 14:37:58,943 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009210153_enysd232l/progresso_20250812_143758_943.txt
+2025-08-12 14:37:58,943 - services.component_orchestrator - INFO - 🔄 Executando componente: anti_objection
+2025-08-12 14:37:58,944 - services.anti_objection_system - INFO - 🛡️ Gerando estratégia anti-objeção...
+2025-08-12 14:37:58,944 - services.anti_objection_system - INFO - ✅ Estratégia anti-objeção gerada com sucesso
+2025-08-12 14:37:58,944 - services.component_orchestrator - INFO - ✅ anti_objection: Sucesso
+2025-08-12 14:37:58,944 - services.auto_save_manager - INFO - 💾 Etapa 'componente_anti_objection' salva: relatorios_intermediarios/analise_completa/session_1755009210153_enysd232l/componente_anti_objection_20250812_143758_944.txt
+2025-08-12 14:37:58,944 - routes.analysis - INFO - Progress session_1755009210153_enysd232l: Step 9 - 🧩 Executando pre_pitch...
+2025-08-12 14:37:58,944 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009210153_enysd232l/progresso_20250812_143758_944.txt
+2025-08-12 14:37:58,945 - services.component_orchestrator - INFO - 🔄 Executando componente: pre_pitch
+2025-08-12 14:37:58,945 - services.pre_pitch_architect - INFO - 🎯 Construindo pré-pitch invisível...
+2025-08-12 14:37:58,945 - services.pre_pitch_architect - INFO - ✅ Pré-pitch invisível construído com sucesso
+2025-08-12 14:37:58,945 - services.component_orchestrator - INFO - ✅ pre_pitch: Sucesso
+2025-08-12 14:37:58,945 - services.auto_save_manager - INFO - 💾 Etapa 'componente_pre_pitch' salva: relatorios_intermediarios/analise_completa/session_1755009210153_enysd232l/componente_pre_pitch_20250812_143758_945.txt
+2025-08-12 14:37:58,946 - routes.analysis - INFO - Progress session_1755009210153_enysd232l: Step 10 - 🧩 Executando future_predictions...
+2025-08-12 14:37:58,946 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009210153_enysd232l/progresso_20250812_143758_946.txt
+2025-08-12 14:37:58,946 - services.component_orchestrator - INFO - 🔄 Executando componente: future_predictions
+2025-08-12 14:37:58,946 - services.future_prediction_engine - INFO - 🔮 Gerando predições futuras...
+2025-08-12 14:37:58,946 - services.future_prediction_engine - INFO - ✅ Predições futuras geradas com sucesso
+2025-08-12 14:37:58,946 - services.component_orchestrator - INFO - ✅ future_predictions: Sucesso
+2025-08-12 14:37:58,947 - services.auto_save_manager - INFO - 💾 Etapa 'componente_future_predictions' salva: relatorios_intermediarios/analise_completa/session_1755009210153_enysd232l/componente_future_predictions_20250812_143758_946.txt
+2025-08-12 14:37:58,947 - services.component_orchestrator - INFO - ✅ Orquestração concluída: 8/8 componentes
+2025-08-12 14:37:58,949 - services.auto_save_manager - INFO - 💾 Etapa 'component_orchestrator_report' salva: relatorios_intermediarios/analise_completa/session_1755009210153_enysd232l/component_orchestrator_report_20250812_143758_947.txt
+2025-08-12 14:37:58,952 - services.super_orchestrator - INFO - ✨ Resultados do componente aprimorados para sessão session_1755009210153_enysd232l
+2025-08-12 14:37:58,952 - routes.analysis - INFO - Progress session_1755009210153_enysd232l: Step 8 - 🧠 Aplicando análise psicológica avançada...
+2025-08-12 14:37:58,952 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009210153_enysd232l/progresso_20250812_143758_952.txt
+2025-08-12 14:37:58,953 - services.enhanced_analysis_orchestrator - INFO - 🚀 Iniciando análise ultra-aprimorada com agentes psicológicos
+2025-08-12 14:37:58,953 - services.auto_save_manager - INFO - 💾 Etapa 'analise_ultra_iniciada' salva: relatorios_intermediarios/analise_completa/session_1755009210153_enysd232l/analise_ultra_iniciada_20250812_143758_953.txt
+2025-08-12 14:37:58,953 - routes.analysis - INFO - Progress session_1755009210153_enysd232l: Step 1 - 🔬 Iniciando análise arqueológica ultra-detalhada...
+2025-08-12 14:37:58,954 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009210153_enysd232l/progresso_20250812_143758_953.txt
+2025-08-12 14:37:58,954 - routes.analysis - INFO - Progress session_1755009210153_enysd232l: Step 2 - 🌐 Executando pesquisa web massiva...
+2025-08-12 14:37:58,954 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009210153_enysd232l/progresso_20250812_143758_954.txt
+2025-08-12 14:37:58,954 - services.ultra_detailed_analysis_engine - INFO - 🚀 Iniciando análise GIGANTE ultra-detalhada
+2025-08-12 14:37:58,954 - routes.analysis - INFO - Progress session_1755009210153_enysd232l: Step 1 - 🔍 Iniciando pesquisa web massiva...
+2025-08-12 14:37:58,955 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009210153_enysd232l/progresso_20250812_143758_954.txt
+2025-08-12 14:37:58,955 - services.production_search_manager - INFO - 🔄 Resultado do cache para: mercado telemedicina  Brasil 2024
+2025-08-12 14:37:58,955 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/patrocinado/dino/noticia/2025/02/03/mercado-de-cannabis-medicinal-deve-atingir-r-1-bi-em-2025.ghtml
+2025-08-12 14:38:00,831 - routes.analysis - INFO - 🚀 Iniciando análise de mercado ultra-detalhada
+2025-08-12 14:38:00,832 - services.auto_save_manager - INFO - 💾 Etapa 'session_metadata' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/session_metadata_20250812_143800_831.txt
+2025-08-12 14:38:00,832 - services.auto_save_manager - INFO - 🚀 Sessão iniciada: session_1755009480831_lfx1zr7h5
+2025-08-12 14:38:00,832 - services.auto_save_manager - INFO - 💾 Etapa 'requisicao_analise' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/requisicao_analise_20250812_143800_832.txt
+2025-08-12 14:38:00,832 - routes.analysis - INFO - 📊 Dados recebidos: Segmento=telemedicina, Produto=
+2025-08-12 14:38:00,833 - routes.analysis - INFO - 🔍 Query de pesquisa: 
+2025-08-12 14:38:00,833 - services.auto_save_manager - INFO - 💾 Etapa 'query_preparada' salva: relatorios_intermediarios/pesquisa_web/session_1755009480831_lfx1zr7h5/query_preparada_20250812_143800_833.txt
+2025-08-12 14:38:00,833 - routes.analysis - INFO - 🚀 Executando análise COMPLETA com todos os serviços...
+2025-08-12 14:38:00,833 - services.super_orchestrator - INFO - 🚀 INICIANDO ANÁLISE SUPER SINCRONIZADA (VERSÃO ANTI-RECURSÃO)
+2025-08-12 14:38:00,834 - services.auto_save_manager - INFO - 💾 Etapa 'super_orchestrator_iniciado' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/super_orchestrator_iniciado_20250812_143800_833.txt
+2025-08-12 14:38:00,834 - routes.analysis - INFO - Progress session_1755009480831_lfx1zr7h5: Step 1 - 🔧 Verificando status de todos os serviços...
+2025-08-12 14:38:00,834 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_143800_834.txt
+2025-08-12 14:38:00,834 - services.super_orchestrator - INFO - 📊 Status dos serviços: fair (3/9)
+2025-08-12 14:38:00,834 - routes.analysis - INFO - Progress session_1755009480831_lfx1zr7h5: Step 2 - 🧩 Executando componentes com validação ANTI-RECURSÃO...
+2025-08-12 14:38:00,835 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_143800_834.txt
+2025-08-12 14:38:00,835 - services.component_orchestrator - INFO - 🚀 Iniciando execução de 8 componentes
+2025-08-12 14:38:00,835 - services.component_orchestrator - INFO - 🔄 Orquestração iniciada - executando componentes...
+2025-08-12 14:38:00,835 - routes.analysis - INFO - Progress session_1755009480831_lfx1zr7h5: Step 3 - 🧩 Executando web_search...
+2025-08-12 14:38:00,835 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_143800_835.txt
+2025-08-12 14:38:00,835 - services.component_orchestrator - INFO - 🔄 Executando componente: web_search
+2025-08-12 14:38:00,835 - services.super_orchestrator - INFO - 🌐 Executando Alibaba WebSailor como primeira opção...
+2025-08-12 14:38:00,836 - services.alibaba_websailor - INFO - 🚀 INICIANDO NAVEGAÇÃO PROFUNDA para: mercado telemedicina  Brasil 2024
+2025-08-12 14:38:00,836 - services.auto_save_manager - INFO - 💾 Etapa 'websailor_iniciado' salva: relatorios_intermediarios/pesquisa_web/session_1755009480831_lfx1zr7h5/websailor_iniciado_20250812_143800_836.txt
+2025-08-12 14:38:00,836 - services.alibaba_websailor - INFO - 🔍 NÍVEL 1: Busca massiva com múltiplos engines
+2025-08-12 14:38:00,836 - services.alibaba_websailor - INFO - 🔍 Executando Google Custom Search...
+2025-08-12 14:38:01,258 - services.alibaba_websailor - INFO - ✅ Google Custom Search: 3 resultados
+2025-08-12 14:38:08,971 - services.alibaba_websailor - INFO - ✅ Jina Reader: 14150 caracteres de https://www.curitiba.pr.gov.br/
+2025-08-12 14:38:08,973 - services.auto_save_manager - INFO - 💾 Etapa 'websailor_extracao_1' salva: relatorios_intermediarios/pesquisa_web/session_1755009480831_lfx1zr7h5/websailor_extracao_1_20250812_143808_973.txt
+2025-08-12 14:38:11,947 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://seibref.com.br/
+2025-08-12 14:38:17,611 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:38:17,611 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://www.infomoney.com.br/business/careplus-mira-novas-aquisicoes-e-tem-um-cheque-de-r-500-milhoes/
+2025-08-12 14:38:21,123 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 7926 caracteres
+2025-08-12 14:38:21,124 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://www.infomoney.com.br/business/livance-recebe-aporte-de-r-65-milhoes-para-continuar-sua-expansao/
+2025-08-12 14:38:24,029 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:38:24,030 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://www.infomoney.com.br/business/para-dobrar-faturamento-medsystems-inicia-serie-de-aquisicoes-e-se-prepara-para-ipo/
+2025-08-12 14:38:28,266 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:38:28,267 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/publicacoes/especiais/seguros-previdencia-e-capitalizacao/noticia/2024/05/29/ajustes-sustentam-recuperacao-do-setor-de-saude.ghtml
+2025-08-12 14:38:28,588 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://barcarena.pa.gov.br/
+2025-08-12 14:38:29,042 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:38:29,042 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/financas/noticia/2024/10/08/bancos-contam-com-estrangeiro-para-retomada-de-ipos-em-2025.ghtml
+2025-08-12 14:38:30,090 - services.alibaba_websailor - INFO - 🔍 Executando Serper API...
+2025-08-12 14:38:30,788 - services.alibaba_websailor - INFO - ✅ Serper API: 3 resultados
+2025-08-12 14:38:35,791 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://medicinasa.com.br/paciente-digital-25/
+2025-08-12 14:38:42,072 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:38:42,073 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://exame.com/economia/o-brasil-do-2o-semestre-de-2025-juros-altos-inflacao-persistente-e-os-desafios-ao-investimento/
+2025-08-12 14:38:45,886 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:38:45,887 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/empresas/noticia/2024/05/06/gestora-do-salomaozoppi-green-rock-lidera-aporte-de-r-10-milhoes-na-omni-startup-de-medicamentos.ghtml
+2025-08-12 14:38:54,661 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://g1.globo.com/sc/santa-catarina/especial-publicitario/pergunte-ao-medico/noticia/2024/08/12/telemedicina-se-consolida-no-brasil-apos-a-pandemia.ghtml
+2025-08-12 14:38:54,663 - services.auto_save_manager - INFO - 💾 Etapa 'websailor_extracao_2' salva: relatorios_intermediarios/pesquisa_web/session_1755009480831_lfx1zr7h5/websailor_extracao_2_20250812_143854_662.txt
+2025-08-12 14:38:59,640 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:38:59,641 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/empresas/noticia/2024/08/01/mds-triplica-de-tamanho-aps-compra-da-dor-consultoria.ghtml
+2025-08-12 14:39:03,240 - services.alibaba_websailor - INFO - ✅ Jina Reader: 5989 caracteres de https://www.saudebusiness.com/artigos/pesquisa-revela-alto-uso-da-telemedicina-por-pacientes-e-instituicoes-de-saude/
+2025-08-12 14:39:03,242 - services.auto_save_manager - INFO - 💾 Etapa 'websailor_extracao_3' salva: relatorios_intermediarios/pesquisa_web/session_1755009480831_lfx1zr7h5/websailor_extracao_3_20250812_143903_241.txt
+2025-08-12 14:39:04,742 - services.alibaba_websailor - INFO - 🔍 Executando Bing Scraping...
+2025-08-12 14:39:05,057 - services.alibaba_websailor - INFO - ✅ Bing Scraping: 2 resultados
+2025-08-12 14:39:08,614 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:39:08,615 - routes.analysis - INFO - Progress session_1755008940126_evtan20yp: Step 3 - 🧠 Criando avatar ultra-detalhado...
+2025-08-12 14:39:08,615 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_143908_615.txt
+2025-08-12 14:39:13,175 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:39:13,175 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/empresas/noticia/2024/01/26/riverwood-adquire-fatia-minoritria-de-startup-de-software-de-sade-amigo-tech-por-r-160-milhes.ghtml
+2025-08-12 14:39:13,568 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://g1.globo.com/sc/santa-catarina/especial-publicitario/pergunte-ao-medico/noticia/2024/08/12/telemedicina-se-consolida-no-brasil-apos-a-pandemia.ghtml
+2025-08-12 14:39:13,571 - services.auto_save_manager - INFO - 💾 Etapa 'websailor_extracao_4' salva: relatorios_intermediarios/pesquisa_web/session_1755009480831_lfx1zr7h5/websailor_extracao_4_20250812_143913_570.txt
+2025-08-12 14:39:24,923 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:39:24,924 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://www.infomoney.com.br/business/aporte-de-r-100-milhoes-leva-a-beep-saude-a-uma-valorizacao-bilionaria/
+2025-08-12 14:39:26,133 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://www.mordorintelligence.com/pt/industry-reports/global-telemedicine-market-industry
+2025-08-12 14:39:27,635 - services.alibaba_websailor - INFO - 🔍 Executando DuckDuckGo Scraping...
+2025-08-12 14:39:29,335 - services.alibaba_websailor - INFO - 🔍 Executando Yahoo Scraping...
+2025-08-12 14:39:29,818 - services.alibaba_websailor - INFO - ✅ Yahoo Scraping: 3 resultados
+2025-08-12 14:39:30,822 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 6495 caracteres
+2025-08-12 14:39:30,822 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://canaltech.com.br/mercado/10-tendencias-do-mercado-brasileiro-de-ti-e-telecom-para-2023-segundo-a-idc/
+2025-08-12 14:39:45,198 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://r.search.yahoo.com/_ylt=AwrgLhEhUptomkkDSyPz6Qt.;_ylu=Y29sbwNncTEEcG9zAzEEdnRpZAMEc2VjA3Ny/RV=2/RE=1756219169/RO=10/RU=https%3a%2f%2fg1.globo.com%2fsc%2fsanta-catarina%2fespecial-publicitario%2fpergunte-ao-medico%2fnoticia%2f2024%2f08%2f12%2ftelemedicina-se-consolida-no-brasil-apos-a-pandemia.ghtml/RK=2/RS=WwkmnEv9I8gW2Pd3fQgOZBz4UHk-
+2025-08-12 14:39:45,199 - services.auto_save_manager - INFO - 💾 Etapa 'websailor_extracao_5' salva: relatorios_intermediarios/pesquisa_web/session_1755009480831_lfx1zr7h5/websailor_extracao_5_20250812_143945_199.txt
+2025-08-12 14:39:52,536 - services.alibaba_websailor - INFO - ✅ Jina Reader: 631 caracteres de https://r.search.yahoo.com/_ylt=AwrgLhEhUptomkkDTCPz6Qt.;_ylu=Y29sbwNncTEEcG9zAzIEdnRpZAMEc2VjA3Ny/RV=2/RE=1756219169/RO=10/RU=https%3a%2f%2fwww.saudebusiness.com%2fartigos%2fpesquisa-revela-alto-uso-da-telemedicina-por-pacientes-e-instituicoes-de-saude%2f/RK=2/RS=zmD5s.WAUeaCSvBrCEi0R7p8yYc-
+2025-08-12 14:39:56,765 - services.alibaba_websailor - INFO - ✅ Jina Reader: 623 caracteres de https://r.search.yahoo.com/_ylt=AwrgLhEhUptomkkDTSPz6Qt.;_ylu=Y29sbwNncTEEcG9zAzMEdnRpZAMEc2VjA3Ny/RV=2/RE=1756219169/RO=10/RU=https%3a%2f%2frapidocbrasil.com.br%2fas-previsoes-do-mercado-de-telemedicina-para-2024-rumo-a-expansao-e-crescimento%2f/RK=2/RS=GmduDd0YBkyp.F_TnJjWuoUXLmo-
+2025-08-12 14:39:58,266 - services.alibaba_websailor - INFO - 🔍 NÍVEL 2: Busca em profundidade - Links internos
+2025-08-12 14:39:58,784 - services.ai_manager - INFO - ✅ Gemini 2.5 Pro gerou 5583 caracteres
+2025-08-12 14:39:58,784 - services.ai_manager - INFO - ✅ Sucesso registrado para gemini
+2025-08-12 14:39:58,784 - routes.analysis - INFO - Progress session_1755008940126_evtan20yp: Step 5 - ⚙️ Gerando drivers mentais customizados...
+2025-08-12 14:39:58,785 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_143958_785.txt
+2025-08-12 14:39:58,785 - services.mental_drivers_architect - INFO - 🧠 Gerando 19 drivers mentais customizados...
+2025-08-12 14:39:58,786 - services.auto_save_manager - INFO - 💾 Etapa 'drivers_entrada' salva: relatorios_intermediarios/drivers_mentais/session_1755009480831_lfx1zr7h5/drivers_entrada_20250812_143958_785.txt
+2025-08-12 14:39:58,786 - services.mental_drivers_architect - INFO - ✅ Gerados 19 drivers universais para telemedicina
+2025-08-12 14:40:01,660 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 8866 caracteres
+2025-08-12 14:40:01,661 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/brasil/noticia/2024/03/15/4intelligence-compra-divisoes-de-macroeconomia-e-inteligencia-de-mercado-da-lca.ghtml
+2025-08-12 14:40:10,349 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://g1.globo.com/trabalho-e-carreira/
+2025-08-12 14:40:17,750 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:40:17,751 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/empresas/noticia/2024/08/08/mesmo-com-folego-financeiro-para-aquisicoes-teles-nao-querem-crescer-a-qualquer-custo-na-banda-larga.ghtml
+2025-08-12 14:40:25,299 - services.ai_manager - INFO - ✅ Gemini 2.5 Pro gerou 93 caracteres
+2025-08-12 14:40:25,299 - services.ai_manager - INFO - ✅ Sucesso registrado para gemini
+2025-08-12 14:40:25,299 - services.mental_drivers_architect - WARNING - ⚠️ IA retornou JSON inválido para drivers adicionais
+2025-08-12 14:40:25,301 - services.auto_save_manager - INFO - 💾 Etapa 'drivers_customizados' salva: relatorios_intermediarios/drivers_mentais/session_1755009480831_lfx1zr7h5/drivers_customizados_20250812_144025_300.txt
+2025-08-12 14:40:25,303 - services.auto_save_manager - INFO - 💾 Etapa 'drivers_final' salva: relatorios_intermediarios/drivers_mentais/session_1755009480831_lfx1zr7h5/drivers_final_20250812_144025_301.txt
+2025-08-12 14:40:25,304 - services.mental_drivers_architect - INFO - ✅ 19 drivers mentais customizados gerados com sucesso
+2025-08-12 14:40:25,304 - routes.analysis - INFO - Progress session_1755008940126_evtan20yp: Step 7 - 🎭 Criando provas visuais...
+2025-08-12 14:40:25,304 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144025_304.txt
+2025-08-12 14:40:25,304 - services.visual_proofs_generator - INFO - 🎭 Gerando provas visuais para telemedicina - 
+2025-08-12 14:40:29,411 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:40:29,411 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://www.estadao.com.br/economia/coluna-do-broad/empresa-de-saude-faz-aquisicoes-e-pretende-investir-r-150-mi-em-dois-anos/?utm_medium=newsletter
+2025-08-12 14:40:32,516 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://g1.globo.com/tecnologia/noticia/2025/08/12/adultizacao-de-criancas-como-ativar-protecao-no-celular-para-limitar-tempo-e-atividade-do-seu-filho-online.ghtml
+2025-08-12 14:40:34,570 - services.ai_manager - INFO - ✅ Gemini 2.5 Pro gerou 93 caracteres
+2025-08-12 14:40:34,570 - services.ai_manager - INFO - ✅ Sucesso registrado para gemini
+2025-08-12 14:40:34,570 - services.ultra_detailed_analysis_engine - ERROR - ❌ Erro na análise ultra-detalhada: list indices must be integers or slices, not str
+2025-08-12 14:40:34,570 - services.ultra_detailed_analysis_engine - INFO - 🆘 Gerando análise de emergência com dados coletados...
+2025-08-12 14:40:34,570 - services.ultra_detailed_analysis_engine - INFO - 🆘 Análise de emergência concluída em 431.16 segundos
+2025-08-12 14:40:34,576 - services.auto_save_manager - INFO - 💾 Etapa 'analise_base' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/analise_base_20250812_144034_571.txt
+2025-08-12 14:40:34,584 - routes.analysis - INFO - Progress session_1755008940126_evtan20yp: Step 8 - 🧠 Executando análise psicológica com agentes especializados...
+2025-08-12 14:40:34,585 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144034_585.txt
+2025-08-12 14:40:34,585 - services.psychological_agents - INFO - 🧠 Iniciando análise psicológica completa...
+2025-08-12 14:40:34,585 - services.psychological_agents - INFO - 🎭 Executando agente: arqueologist
+2025-08-12 14:40:46,432 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de http://g1.globo.com/tecnologia/games/
+2025-08-12 14:40:58,895 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://g1.globo.com/trabalho-e-carreira/
+2025-08-12 14:40:59,789 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:40:59,790 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/empresas/noticia/2023/10/18/plataforma-de-consulta-mdica-on-line-conexa-faz-fuso-com-zenklub-de-terapia-digital.ghtml
+2025-08-12 14:41:13,265 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:41:13,265 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/empresas/noticia/2024/09/04/startup-de-saude-arvo-tem-aporte-de-r-25-milhoes.ghtml
+2025-08-12 14:41:22,859 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de https://g1.globo.com/tecnologia/noticia/2025/08/12/adultizacao-de-criancas-como-ativar-protecao-no-celular-para-limitar-tempo-e-atividade-do-seu-filho-online.ghtml
+2025-08-12 14:41:28,797 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:41:28,797 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/financas/criptomoedas/noticia/2024/04/24/brasil-lidera-dinheiro-digital-na-america-latina-e-esta-pronto-para-o-drex-diz-citi.ghtml
+2025-08-12 14:41:34,065 - services.ai_manager - ERROR - ❌ Erro no provedor gemini: 500 An internal error has occurred. Please retry or report in https://developers.generativeai.google/guide/troubleshooting
+2025-08-12 14:41:34,066 - services.ai_manager - ERROR - ❌ Falha registrada para gemini: 500 An internal error has occurred. Please retry or report in https://developers.generativeai.google/guide/troubleshooting
+2025-08-12 14:41:34,066 - services.ai_manager - INFO - 🔄 Acionando fallback, excluindo: gemini
+2025-08-12 14:41:34,066 - services.ai_manager - INFO - 🔄 Tentando fallback para: GROQ
+2025-08-12 14:41:34,632 - services.alibaba_websailor - INFO - ✅ Jina Reader: 15039 caracteres de http://g1.globo.com/tecnologia/games/
+2025-08-12 14:41:41,055 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-12 14:41:41,058 - services.groq_client - INFO - ✅ Groq gerou 7821 caracteres em 6.99s
+2025-08-12 14:41:41,058 - services.ai_manager - INFO - ✅ Groq gerou 7821 caracteres
+2025-08-12 14:41:41,058 - services.ai_manager - INFO - ✅ Sucesso registrado para groq
+2025-08-12 14:41:41,059 - services.psychological_agents - INFO - ✅ Agente arqueologist concluído
+2025-08-12 14:41:41,060 - services.auto_save_manager - INFO - 💾 Etapa 'agente_arqueologist' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/agente_arqueologist_20250812_144141_059.txt
+2025-08-12 14:41:41,060 - services.psychological_agents - INFO - 🎭 Executando agente: visceral_master
+2025-08-12 14:41:43,309 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:41:43,310 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://exame.com/tecnologia/em-santa-catarina-medico-leva-apple-vision-pro-para-ser-usado-em-cirurgia-ortopedica/
+2025-08-12 14:41:44,772 - services.alibaba_websailor - INFO - ✅ Jina Reader: 7398 caracteres de https://www.saudebusiness.com/category/eventos-3/saude-business-forum/
+2025-08-12 14:41:50,931 - services.alibaba_websailor - INFO - ✅ Jina Reader: 13818 caracteres de https://www.saudebusiness.com/artigos/cdb-lana-aplicativo-para-smartphones-e-facilita-vida-dos-pacientes-mais-uma-vez/
+2025-08-12 14:41:57,776 - services.alibaba_websailor - INFO - ✅ Jina Reader: 9728 caracteres de https://www.saudebusiness.com/category/podcasts/
+2025-08-12 14:41:59,895 - services.auto_save_manager - INFO - 💾 Etapa 'websailor_resultado' salva: relatorios_intermediarios/pesquisa_web/session_1755009480831_lfx1zr7h5/websailor_resultado_20250812_144159_894.txt
+2025-08-12 14:41:59,896 - services.alibaba_websailor - INFO - ✅ NAVEGAÇÃO PROFUNDA CONCLUÍDA em 239.06 segundos
+2025-08-12 14:41:59,896 - services.alibaba_websailor - INFO - 📊 11 páginas analisadas com 4 engines
+2025-08-12 14:41:59,896 - services.super_orchestrator - WARNING - ⚠️ Alibaba WebSailor não retornou resultados válidos. Tentando fallback...
+2025-08-12 14:41:59,896 - services.super_orchestrator - INFO - 🔍 Executando enhanced_search_coordinator como fallback...
+2025-08-12 14:41:59,896 - services.enhanced_search_coordinator - INFO - 🔍 Iniciando busca coordenada para: mercado telemedicina  Brasil 2024
+2025-08-12 14:42:01,010 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:42:01,010 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://www.infomoney.com.br/consumo/e-commerce-tem-alta-24-no-numero-de-consumidores-e-fatura-r-262-bi-em-2022-recorde-do-setor/
+2025-08-12 14:42:03,198 - services.exa_client - INFO - ✅ Exa comprehensive search: 10 resultados
+2025-08-12 14:42:03,200 - services.enhanced_search_coordinator - INFO - ✅ Exa: 10 resultados
+2025-08-12 14:42:03,200 - services.production_search_manager - INFO - 🔍 Iniciando busca abrangente para: mercado telemedicina  Brasil 2024
+2025-08-12 14:42:03,200 - services.production_search_manager - INFO - 🔄 Resultado do cache para: mercado telemedicina  Brasil 2024
+2025-08-12 14:42:03,200 - services.production_search_manager - INFO - ✅ Busca abrangente concluída: 10 resultados únicos
+2025-08-12 14:42:03,200 - services.enhanced_search_coordinator - INFO - ✅ Google: 10 resultados
+2025-08-12 14:42:03,200 - services.enhanced_search_coordinator - INFO - ✅ Busca coordenada concluída: 20 resultados de 2 provedores
+2025-08-12 14:42:03,200 - services.component_orchestrator - INFO - ✅ web_search: Sucesso
+2025-08-12 14:42:03,202 - services.auto_save_manager - INFO - 💾 Etapa 'componente_web_search' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/componente_web_search_20250812_144203_201.txt
+2025-08-12 14:42:03,203 - routes.analysis - INFO - Progress session_1755009480831_lfx1zr7h5: Step 4 - 🧩 Executando social_analysis...
+2025-08-12 14:42:03,203 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144203_203.txt
+2025-08-12 14:42:03,203 - services.component_orchestrator - INFO - 🔄 Executando componente: social_analysis
+2025-08-12 14:42:03,203 - services.component_orchestrator - INFO - ✅ social_analysis: Sucesso
+2025-08-12 14:42:03,204 - services.auto_save_manager - INFO - 💾 Etapa 'componente_social_analysis' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/componente_social_analysis_20250812_144203_203.txt
+2025-08-12 14:42:03,204 - routes.analysis - INFO - Progress session_1755009480831_lfx1zr7h5: Step 5 - 🧩 Executando avatar_detalhado...
+2025-08-12 14:42:03,204 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144203_204.txt
+2025-08-12 14:42:03,204 - services.component_orchestrator - INFO - 🔄 Executando componente: avatar_detalhado
+2025-08-12 14:42:03,204 - services.component_orchestrator - INFO - ✅ avatar_detalhado: Sucesso
+2025-08-12 14:42:03,205 - services.auto_save_manager - INFO - 💾 Etapa 'componente_avatar_detalhado' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/componente_avatar_detalhado_20250812_144203_205.txt
+2025-08-12 14:42:03,205 - routes.analysis - INFO - Progress session_1755009480831_lfx1zr7h5: Step 6 - 🧩 Executando mental_drivers...
+2025-08-12 14:42:03,205 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144203_205.txt
+2025-08-12 14:42:03,206 - services.component_orchestrator - INFO - 🔄 Executando componente: mental_drivers
+2025-08-12 14:42:03,206 - services.mental_drivers_architect - INFO - 🧠 Gerando 19 drivers mentais customizados...
+2025-08-12 14:42:03,206 - services.auto_save_manager - INFO - 💾 Etapa 'drivers_entrada' salva: relatorios_intermediarios/drivers_mentais/session_1755009480831_lfx1zr7h5/drivers_entrada_20250812_144203_206.txt
+2025-08-12 14:42:03,206 - services.mental_drivers_architect - INFO - ✅ Gerados 19 drivers universais para telemedicina
+2025-08-12 14:42:09,567 - services.ai_manager - INFO - ✅ Gemini 2.5 Pro gerou 93 caracteres
+2025-08-12 14:42:09,567 - services.ai_manager - INFO - ✅ Sucesso registrado para gemini
+2025-08-12 14:42:09,567 - services.mental_drivers_architect - WARNING - ⚠️ IA retornou JSON inválido para drivers adicionais
+2025-08-12 14:42:09,568 - services.auto_save_manager - INFO - 💾 Etapa 'drivers_customizados' salva: relatorios_intermediarios/drivers_mentais/session_1755009480831_lfx1zr7h5/drivers_customizados_20250812_144209_567.txt
+2025-08-12 14:42:09,570 - services.auto_save_manager - INFO - 💾 Etapa 'drivers_final' salva: relatorios_intermediarios/drivers_mentais/session_1755009480831_lfx1zr7h5/drivers_final_20250812_144209_569.txt
+2025-08-12 14:42:09,570 - services.mental_drivers_architect - INFO - ✅ 19 drivers mentais customizados gerados com sucesso
+2025-08-12 14:42:09,570 - services.component_orchestrator - INFO - ✅ mental_drivers: Sucesso
+2025-08-12 14:42:09,572 - services.auto_save_manager - INFO - 💾 Etapa 'componente_mental_drivers' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/componente_mental_drivers_20250812_144209_570.txt
+2025-08-12 14:42:09,574 - routes.analysis - INFO - Progress session_1755009480831_lfx1zr7h5: Step 7 - 🧩 Executando visual_proofs...
+2025-08-12 14:42:09,574 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144209_574.txt
+2025-08-12 14:42:09,574 - services.component_orchestrator - INFO - 🔄 Executando componente: visual_proofs
+2025-08-12 14:42:09,574 - services.visual_proofs_generator - INFO - 🎭 Gerando provas visuais...
+2025-08-12 14:42:09,574 - services.visual_proofs_generator - INFO - ✅ 0 provas visuais geradas
+2025-08-12 14:42:09,575 - services.component_orchestrator - INFO - ✅ visual_proofs: Sucesso
+2025-08-12 14:42:09,575 - services.auto_save_manager - INFO - 💾 Etapa 'componente_visual_proofs' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/componente_visual_proofs_20250812_144209_575.txt
+2025-08-12 14:42:09,575 - routes.analysis - INFO - Progress session_1755009480831_lfx1zr7h5: Step 8 - 🧩 Executando anti_objection...
+2025-08-12 14:42:09,575 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144209_575.txt
+2025-08-12 14:42:09,576 - services.component_orchestrator - INFO - 🔄 Executando componente: anti_objection
+2025-08-12 14:42:09,576 - services.anti_objection_system - INFO - 🛡️ Gerando estratégia anti-objeção...
+2025-08-12 14:42:09,576 - services.anti_objection_system - INFO - ✅ Estratégia anti-objeção gerada com sucesso
+2025-08-12 14:42:09,576 - services.component_orchestrator - INFO - ✅ anti_objection: Sucesso
+2025-08-12 14:42:09,576 - services.auto_save_manager - INFO - 💾 Etapa 'componente_anti_objection' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/componente_anti_objection_20250812_144209_576.txt
+2025-08-12 14:42:09,576 - routes.analysis - INFO - Progress session_1755009480831_lfx1zr7h5: Step 9 - 🧩 Executando pre_pitch...
+2025-08-12 14:42:09,577 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144209_577.txt
+2025-08-12 14:42:09,577 - services.component_orchestrator - INFO - 🔄 Executando componente: pre_pitch
+2025-08-12 14:42:09,577 - services.pre_pitch_architect - INFO - 🎯 Construindo pré-pitch invisível...
+2025-08-12 14:42:09,577 - services.pre_pitch_architect - INFO - ✅ Pré-pitch invisível construído com sucesso
+2025-08-12 14:42:09,577 - services.component_orchestrator - INFO - ✅ pre_pitch: Sucesso
+2025-08-12 14:42:09,578 - services.auto_save_manager - INFO - 💾 Etapa 'componente_pre_pitch' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/componente_pre_pitch_20250812_144209_577.txt
+2025-08-12 14:42:09,578 - routes.analysis - INFO - Progress session_1755009480831_lfx1zr7h5: Step 10 - 🧩 Executando future_predictions...
+2025-08-12 14:42:09,579 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144209_578.txt
+2025-08-12 14:42:09,579 - services.component_orchestrator - INFO - 🔄 Executando componente: future_predictions
+2025-08-12 14:42:09,579 - services.future_prediction_engine - INFO - 🔮 Gerando predições futuras...
+2025-08-12 14:42:09,579 - services.future_prediction_engine - INFO - ✅ Predições futuras geradas com sucesso
+2025-08-12 14:42:09,579 - services.component_orchestrator - INFO - ✅ future_predictions: Sucesso
+2025-08-12 14:42:09,580 - services.auto_save_manager - INFO - 💾 Etapa 'componente_future_predictions' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/componente_future_predictions_20250812_144209_579.txt
+2025-08-12 14:42:09,580 - services.component_orchestrator - INFO - ✅ Orquestração concluída: 8/8 componentes
+2025-08-12 14:42:09,583 - services.auto_save_manager - INFO - 💾 Etapa 'component_orchestrator_report' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/component_orchestrator_report_20250812_144209_580.txt
+2025-08-12 14:42:09,588 - services.super_orchestrator - INFO - ✨ Resultados do componente aprimorados para sessão session_1755009480831_lfx1zr7h5
+2025-08-12 14:42:09,588 - routes.analysis - INFO - Progress session_1755009480831_lfx1zr7h5: Step 8 - 🧠 Aplicando análise psicológica avançada...
+2025-08-12 14:42:09,588 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144209_588.txt
+2025-08-12 14:42:09,589 - services.enhanced_analysis_orchestrator - INFO - 🚀 Iniciando análise ultra-aprimorada com agentes psicológicos
+2025-08-12 14:42:09,589 - services.auto_save_manager - INFO - 💾 Etapa 'analise_ultra_iniciada' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/analise_ultra_iniciada_20250812_144209_589.txt
+2025-08-12 14:42:09,589 - routes.analysis - INFO - Progress session_1755009480831_lfx1zr7h5: Step 1 - 🔬 Iniciando análise arqueológica ultra-detalhada...
+2025-08-12 14:42:09,589 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144209_589.txt
+2025-08-12 14:42:09,589 - routes.analysis - INFO - Progress session_1755009480831_lfx1zr7h5: Step 2 - 🌐 Executando pesquisa web massiva...
+2025-08-12 14:42:09,590 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144209_590.txt
+2025-08-12 14:42:09,590 - services.ultra_detailed_analysis_engine - INFO - 🚀 Iniciando análise GIGANTE ultra-detalhada
+2025-08-12 14:42:09,590 - routes.analysis - INFO - Progress session_1755009480831_lfx1zr7h5: Step 1 - 🔍 Iniciando pesquisa web massiva...
+2025-08-12 14:42:09,590 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144209_590.txt
+2025-08-12 14:42:09,591 - services.production_search_manager - INFO - 🔄 Resultado do cache para: mercado telemedicina  Brasil 2024
+2025-08-12 14:42:09,591 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/patrocinado/dino/noticia/2025/02/03/mercado-de-cannabis-medicinal-deve-atingir-r-1-bi-em-2025.ghtml
+2025-08-12 14:42:30,069 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:42:30,070 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://www.infomoney.com.br/business/careplus-mira-novas-aquisicoes-e-tem-um-cheque-de-r-500-milhoes/
+2025-08-12 14:42:31,539 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:42:31,539 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/financas/noticia/2024/10/08/bancos-contam-com-estrangeiro-para-retomada-de-ipos-em-2025.ghtml
+2025-08-12 14:42:34,308 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 7926 caracteres
+2025-08-12 14:42:34,309 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://www.infomoney.com.br/business/livance-recebe-aporte-de-r-65-milhoes-para-continuar-sua-expansao/
+2025-08-12 14:42:39,149 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:42:39,149 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://www.infomoney.com.br/business/para-dobrar-faturamento-medsystems-inicia-serie-de-aquisicoes-e-se-prepara-para-ipo/
+2025-08-12 14:42:40,568 - services.ai_manager - ERROR - ❌ Erro no provedor gemini: 500 An internal error has occurred. Please retry or report in https://developers.generativeai.google/guide/troubleshooting
+2025-08-12 14:42:40,568 - services.ai_manager - ERROR - ❌ Falha registrada para gemini: 500 An internal error has occurred. Please retry or report in https://developers.generativeai.google/guide/troubleshooting
+2025-08-12 14:42:40,569 - services.ai_manager - INFO - 🔄 Acionando fallback, excluindo: gemini
+2025-08-12 14:42:40,569 - services.ai_manager - INFO - 🔄 Tentando fallback para: GROQ
+2025-08-12 14:42:43,446 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:42:43,447 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/publicacoes/especiais/seguros-previdencia-e-capitalizacao/noticia/2024/05/29/ajustes-sustentam-recuperacao-do-setor-de-saude.ghtml
+2025-08-12 14:42:46,362 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-12 14:42:46,364 - services.groq_client - INFO - ✅ Groq gerou 4725 caracteres em 5.80s
+2025-08-12 14:42:46,364 - services.ai_manager - INFO - ✅ Groq gerou 4725 caracteres
+2025-08-12 14:42:46,364 - services.ai_manager - INFO - ✅ Sucesso registrado para groq
+2025-08-12 14:42:46,364 - services.psychological_agents - INFO - ✅ Agente visceral_master concluído
+2025-08-12 14:42:46,365 - services.auto_save_manager - INFO - 💾 Etapa 'agente_visceral_master' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/agente_visceral_master_20250812_144246_364.txt
+2025-08-12 14:42:46,365 - services.psychological_agents - INFO - 🎭 Executando agente: drivers_architect
+2025-08-12 14:42:46,436 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:42:46,436 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://exame.com/economia/o-brasil-do-2o-semestre-de-2025-juros-altos-inflacao-persistente-e-os-desafios-ao-investimento/
+2025-08-12 14:42:56,174 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:42:56,175 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/empresas/noticia/2024/05/06/gestora-do-salomaozoppi-green-rock-lidera-aporte-de-r-10-milhoes-na-omni-startup-de-medicamentos.ghtml
+2025-08-12 14:42:56,303 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:42:56,303 - routes.analysis - INFO - Progress session_1755009210153_enysd232l: Step 3 - 🧠 Criando avatar ultra-detalhado...
+2025-08-12 14:42:56,303 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144256_303.txt
+2025-08-12 14:43:07,843 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:43:07,843 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/empresas/noticia/2024/08/01/mds-triplica-de-tamanho-aps-compra-da-dor-consultoria.ghtml
+2025-08-12 14:43:22,819 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:43:22,819 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/empresas/noticia/2024/01/26/riverwood-adquire-fatia-minoritria-de-startup-de-software-de-sade-amigo-tech-por-r-160-milhes.ghtml
+2025-08-12 14:43:33,617 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:43:33,617 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://www.infomoney.com.br/business/aporte-de-r-100-milhoes-leva-a-beep-saude-a-uma-valorizacao-bilionaria/
+2025-08-12 14:43:37,218 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 6495 caracteres
+2025-08-12 14:43:37,219 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://canaltech.com.br/mercado/10-tendencias-do-mercado-brasileiro-de-ti-e-telecom-para-2023-segundo-a-idc/
+2025-08-12 14:43:42,856 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 8866 caracteres
+2025-08-12 14:43:42,856 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/brasil/noticia/2024/03/15/4intelligence-compra-divisoes-de-macroeconomia-e-inteligencia-de-mercado-da-lca.ghtml
+2025-08-12 14:43:45,968 - services.ai_manager - ERROR - ❌ Erro no provedor gemini: 500 An internal error has occurred. Please retry or report in https://developers.generativeai.google/guide/troubleshooting
+2025-08-12 14:43:45,968 - services.ai_manager - ERROR - ❌ Falha registrada para gemini: 500 An internal error has occurred. Please retry or report in https://developers.generativeai.google/guide/troubleshooting
+2025-08-12 14:43:45,969 - services.ai_manager - INFO - 🔄 Acionando fallback, excluindo: gemini
+2025-08-12 14:43:45,969 - services.ai_manager - INFO - 🔄 Tentando fallback para: GROQ
+2025-08-12 14:43:50,432 - services.ai_manager - INFO - ✅ Gemini 2.5 Pro gerou 7622 caracteres
+2025-08-12 14:43:50,432 - services.ai_manager - INFO - ✅ Sucesso registrado para gemini
+2025-08-12 14:43:50,432 - routes.analysis - INFO - Progress session_1755009210153_enysd232l: Step 5 - ⚙️ Gerando drivers mentais customizados...
+2025-08-12 14:43:50,433 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144350_433.txt
+2025-08-12 14:43:50,433 - services.mental_drivers_architect - INFO - 🧠 Gerando 19 drivers mentais customizados...
+2025-08-12 14:43:50,434 - services.auto_save_manager - INFO - 💾 Etapa 'drivers_entrada' salva: relatorios_intermediarios/drivers_mentais/session_1755009480831_lfx1zr7h5/drivers_entrada_20250812_144350_433.txt
+2025-08-12 14:43:50,434 - services.mental_drivers_architect - INFO - ✅ Gerados 19 drivers universais para telemedicina
+2025-08-12 14:43:53,331 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-12 14:43:53,333 - services.groq_client - INFO - ✅ Groq gerou 7078 caracteres em 7.36s
+2025-08-12 14:43:53,333 - services.ai_manager - INFO - ✅ Groq gerou 7078 caracteres
+2025-08-12 14:43:53,333 - services.ai_manager - INFO - ✅ Sucesso registrado para groq
+2025-08-12 14:43:53,334 - services.psychological_agents - INFO - ✅ Agente drivers_architect concluído
+2025-08-12 14:43:53,334 - services.auto_save_manager - INFO - 💾 Etapa 'agente_drivers_architect' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/agente_drivers_architect_20250812_144353_334.txt
+2025-08-12 14:43:53,335 - services.psychological_agents - INFO - 🎭 Executando agente: visual_director
+2025-08-12 14:43:55,823 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:43:55,824 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/empresas/noticia/2024/08/08/mesmo-com-folego-financeiro-para-aquisicoes-teles-nao-querem-crescer-a-qualquer-custo-na-banda-larga.ghtml
+2025-08-12 14:44:11,239 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:44:11,239 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://www.estadao.com.br/economia/coluna-do-broad/empresa-de-saude-faz-aquisicoes-e-pretende-investir-r-150-mi-em-dois-anos/?utm_medium=newsletter
+2025-08-12 14:44:16,274 - services.ai_manager - INFO - ✅ Gemini 2.5 Pro gerou 93 caracteres
+2025-08-12 14:44:16,274 - services.ai_manager - INFO - ✅ Sucesso registrado para gemini
+2025-08-12 14:44:16,274 - services.mental_drivers_architect - WARNING - ⚠️ IA retornou JSON inválido para drivers adicionais
+2025-08-12 14:44:16,276 - services.auto_save_manager - INFO - 💾 Etapa 'drivers_customizados' salva: relatorios_intermediarios/drivers_mentais/session_1755009480831_lfx1zr7h5/drivers_customizados_20250812_144416_274.txt
+2025-08-12 14:44:16,277 - services.auto_save_manager - INFO - 💾 Etapa 'drivers_final' salva: relatorios_intermediarios/drivers_mentais/session_1755009480831_lfx1zr7h5/drivers_final_20250812_144416_276.txt
+2025-08-12 14:44:16,277 - services.mental_drivers_architect - INFO - ✅ 19 drivers mentais customizados gerados com sucesso
+2025-08-12 14:44:16,277 - routes.analysis - INFO - Progress session_1755009210153_enysd232l: Step 7 - 🎭 Criando provas visuais...
+2025-08-12 14:44:16,278 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144416_278.txt
+2025-08-12 14:44:16,278 - services.visual_proofs_generator - INFO - 🎭 Gerando provas visuais para telemedicina - 
+2025-08-12 14:44:21,239 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:44:21,239 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/empresas/noticia/2023/10/18/plataforma-de-consulta-mdica-on-line-conexa-faz-fuso-com-zenklub-de-terapia-digital.ghtml
+2025-08-12 14:44:22,220 - services.ai_manager - INFO - ✅ Gemini 2.5 Pro gerou 93 caracteres
+2025-08-12 14:44:22,220 - services.ai_manager - INFO - ✅ Sucesso registrado para gemini
+2025-08-12 14:44:22,220 - services.ultra_detailed_analysis_engine - ERROR - ❌ Erro na análise ultra-detalhada: list indices must be integers or slices, not str
+2025-08-12 14:44:22,220 - services.ultra_detailed_analysis_engine - INFO - 🆘 Gerando análise de emergência com dados coletados...
+2025-08-12 14:44:22,220 - services.ultra_detailed_analysis_engine - INFO - 🆘 Análise de emergência concluída em 383.27 segundos
+2025-08-12 14:44:22,226 - services.auto_save_manager - INFO - 💾 Etapa 'analise_base' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/analise_base_20250812_144422_220.txt
+2025-08-12 14:44:22,235 - routes.analysis - INFO - Progress session_1755009210153_enysd232l: Step 8 - 🧠 Executando análise psicológica com agentes especializados...
+2025-08-12 14:44:22,235 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144422_235.txt
+2025-08-12 14:44:22,235 - services.psychological_agents - INFO - 🧠 Iniciando análise psicológica completa...
+2025-08-12 14:44:22,236 - services.psychological_agents - INFO - 🎭 Executando agente: arqueologist
+2025-08-12 14:44:32,009 - services.ai_manager - INFO - ✅ Gemini 2.5 Pro gerou 93 caracteres
+2025-08-12 14:44:32,010 - services.ai_manager - INFO - ✅ Sucesso registrado para gemini
+2025-08-12 14:44:32,010 - services.psychological_agents - INFO - ✅ Agente arqueologist concluído
+2025-08-12 14:44:32,010 - services.auto_save_manager - INFO - 💾 Etapa 'agente_arqueologist' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/agente_arqueologist_20250812_144432_010.txt
+2025-08-12 14:44:32,010 - services.psychological_agents - INFO - 🎭 Executando agente: visceral_master
+2025-08-12 14:44:34,984 - services.ai_manager - INFO - ✅ Gemini 2.5 Pro gerou 93 caracteres
+2025-08-12 14:44:34,984 - services.ai_manager - INFO - ✅ Sucesso registrado para gemini
+2025-08-12 14:44:34,984 - services.psychological_agents - INFO - ✅ Agente visceral_master concluído
+2025-08-12 14:44:34,984 - services.auto_save_manager - INFO - 💾 Etapa 'agente_visceral_master' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/agente_visceral_master_20250812_144434_984.txt
+2025-08-12 14:44:34,985 - services.psychological_agents - INFO - 🎭 Executando agente: drivers_architect
+2025-08-12 14:44:38,292 - services.ai_manager - INFO - ✅ Gemini 2.5 Pro gerou 2552 caracteres
+2025-08-12 14:44:38,292 - services.ai_manager - INFO - ✅ Sucesso registrado para gemini
+2025-08-12 14:44:38,292 - services.psychological_agents - ERROR - Erro ao decodificar JSON na resposta do Diretor Visual: Expecting value: line 1 column 1 (char 0)
+2025-08-12 14:44:38,292 - services.psychological_agents - INFO - ✅ Agente visual_director concluído
+2025-08-12 14:44:38,293 - services.auto_save_manager - INFO - 💾 Etapa 'agente_visual_director' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/agente_visual_director_20250812_144438_292.txt
+2025-08-12 14:44:38,293 - services.psychological_agents - INFO - 🎭 Executando agente: anti_objection
+2025-08-12 14:45:05,988 - services.content_extractor - WARNING - ⚠️ Estratégia jina_reader falhou para https://valor.globo.com/empresas/noticia/2023/10/18/plataforma-de-consulta-mdica-on-line-conexa-faz-fuso-com-zenklub-de-terapia-digital.ghtml: Jina Reader retornou status 503
+2025-08-12 14:45:07,680 - services.content_extractor - INFO - ✅ Conteúdo extraído com direct_extraction: 1146 caracteres
+2025-08-12 14:45:07,681 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/empresas/noticia/2024/09/04/startup-de-saude-arvo-tem-aporte-de-r-25-milhoes.ghtml
+2025-08-12 14:45:26,045 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:45:26,045 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/financas/criptomoedas/noticia/2024/04/24/brasil-lidera-dinheiro-digital-na-america-latina-e-esta-pronto-para-o-drex-diz-citi.ghtml
+2025-08-12 14:45:29,888 - services.ai_manager - INFO - ✅ Gemini 2.5 Pro gerou 93 caracteres
+2025-08-12 14:45:29,889 - services.ai_manager - INFO - ✅ Sucesso registrado para gemini
+2025-08-12 14:45:29,889 - services.psychological_agents - INFO - ✅ Agente anti_objection concluído
+2025-08-12 14:45:29,889 - services.auto_save_manager - INFO - 💾 Etapa 'agente_anti_objection' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/agente_anti_objection_20250812_144529_889.txt
+2025-08-12 14:45:29,889 - services.psychological_agents - INFO - 🎭 Executando agente: pre_pitch_architect
+2025-08-12 14:45:34,628 - services.ai_manager - ERROR - ❌ Erro no provedor gemini: 500 An internal error has occurred. Please retry or report in https://developers.generativeai.google/guide/troubleshooting
+2025-08-12 14:45:34,628 - services.ai_manager - ERROR - ❌ Falha registrada para gemini: 500 An internal error has occurred. Please retry or report in https://developers.generativeai.google/guide/troubleshooting
+2025-08-12 14:45:34,628 - services.ai_manager - INFO - 🔄 Acionando fallback, excluindo: gemini
+2025-08-12 14:45:34,628 - services.ai_manager - INFO - 🔄 Tentando fallback para: GROQ
+2025-08-12 14:45:42,285 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-12 14:45:42,287 - services.groq_client - INFO - ✅ Groq gerou 7098 caracteres em 7.66s
+2025-08-12 14:45:42,287 - services.ai_manager - INFO - ✅ Groq gerou 7098 caracteres
+2025-08-12 14:45:42,287 - services.ai_manager - INFO - ✅ Sucesso registrado para groq
+2025-08-12 14:45:42,287 - services.psychological_agents - ERROR - Erro ao decodificar JSON na resposta do Arquiteto de Drivers: Extra data: line 21 column 1 (char 1169)
+2025-08-12 14:45:42,288 - services.psychological_agents - INFO - ✅ Agente drivers_architect concluído
+2025-08-12 14:45:42,288 - services.auto_save_manager - INFO - 💾 Etapa 'agente_drivers_architect' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/agente_drivers_architect_20250812_144542_288.txt
+2025-08-12 14:45:42,288 - services.psychological_agents - INFO - 🎭 Executando agente: visual_director
+2025-08-12 14:46:10,099 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:46:10,099 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://exame.com/tecnologia/em-santa-catarina-medico-leva-apple-vision-pro-para-ser-usado-em-cirurgia-ortopedica/
+2025-08-12 14:46:25,724 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:46:25,724 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://www.infomoney.com.br/consumo/e-commerce-tem-alta-24-no-numero-de-consumidores-e-fatura-r-262-bi-em-2022-recorde-do-setor/
+2025-08-12 14:46:29,546 - services.ai_manager - ERROR - ❌ Erro no provedor gemini: 500 An internal error has occurred. Please retry or report in https://developers.generativeai.google/guide/troubleshooting
+2025-08-12 14:46:29,547 - services.ai_manager - ERROR - ❌ Falha registrada para gemini: 500 An internal error has occurred. Please retry or report in https://developers.generativeai.google/guide/troubleshooting
+2025-08-12 14:46:29,547 - services.ai_manager - INFO - 🔄 Acionando fallback, excluindo: gemini
+2025-08-12 14:46:29,547 - services.ai_manager - INFO - 🔄 Tentando fallback para: GROQ
+2025-08-12 14:46:34,535 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-12 14:46:34,537 - services.groq_client - INFO - ✅ Groq gerou 4755 caracteres em 4.99s
+2025-08-12 14:46:34,537 - services.ai_manager - INFO - ✅ Groq gerou 4755 caracteres
+2025-08-12 14:46:34,537 - services.ai_manager - INFO - ✅ Sucesso registrado para groq
+2025-08-12 14:46:34,537 - services.psychological_agents - INFO - ✅ Agente pre_pitch_architect concluído
+2025-08-12 14:46:34,538 - services.auto_save_manager - INFO - 💾 Etapa 'agente_pre_pitch_architect' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/agente_pre_pitch_architect_20250812_144634_537.txt
+2025-08-12 14:46:34,540 - services.auto_save_manager - INFO - 💾 Etapa 'analise_psicologica_completa' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/analise_psicologica_completa_20250812_144634_538.txt
+2025-08-12 14:46:34,543 - services.auto_save_manager - INFO - 💾 Etapa 'analise_psicologica' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/analise_psicologica_20250812_144634_541.txt
+2025-08-12 14:46:34,545 - routes.analysis - INFO - Progress session_1755008940126_evtan20yp: Step 12 - ✨ Consolidando análise ultra-aprimorada...
+2025-08-12 14:46:34,545 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144634_545.txt
+2025-08-12 14:46:34,557 - services.auto_save_manager - INFO - 💾 Etapa 'analise_ultra_final' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/analise_ultra_final_20250812_144634_545.txt
+2025-08-12 14:46:34,574 - routes.analysis - INFO - Progress session_1755008940126_evtan20yp: Step 13 - 🎉 Análise ultra-aprimorada concluída!
+2025-08-12 14:46:34,575 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144634_574.txt
+2025-08-12 14:46:34,575 - services.enhanced_analysis_orchestrator - INFO - ✅ Análise ultra-aprimorada concluída em 791.14s
+2025-08-12 14:46:34,575 - services.super_orchestrator - INFO - ➕ Resultados aprimorados mesclados.
+2025-08-12 14:46:34,575 - routes.analysis - INFO - Progress session_1755008940126_evtan20yp: Step 12 - 📊 Consolidando resultados finais...
+2025-08-12 14:46:34,576 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144634_575.txt
+2025-08-12 14:46:34,576 - services.super_orchestrator - INFO - 📊 Consolidando todos os resultados para sessão session_1755008940126_evtan20yp de forma segura.
+2025-08-12 14:46:34,576 - services.comprehensive_report_generator - INFO - 📊 GERANDO RELATÓRIO FINAL COMPLETO...
+2025-08-12 14:46:34,580 - services.auto_save_manager - INFO - 💾 Etapa 'relatorio_final_completo' salva: relatorios_intermediarios/session_1755008940126_evtan20yp/relatorio_final_completo_20250812_144634_576.txt
+2025-08-12 14:46:34,583 - services.auto_save_manager - INFO - 💾 Etapa 'analise_completa_final' salva: relatorios_intermediarios/analise_completa/session_1755008940126_evtan20yp/analise_completa_final_20250812_144634_580.txt
+2025-08-12 14:46:34,587 - services.auto_save_manager - INFO - 💾 Etapa 'componente_pesquisa_web_massiva' salva: relatorios_intermediarios/analise_completa/session_1755008940126_evtan20yp/componente_pesquisa_web_massiva_20250812_144634_586.txt
+2025-08-12 14:46:34,588 - services.auto_save_manager - INFO - 💾 Etapa 'componente_avatar_ultra_detalhado' salva: relatorios_intermediarios/analise_completa/session_1755008940126_evtan20yp/componente_avatar_ultra_detalhado_20250812_144634_587.txt
+2025-08-12 14:46:34,590 - services.auto_save_manager - INFO - 💾 Etapa 'componente_drivers_mentais_customizados' salva: relatorios_intermediarios/drivers_mentais/session_1755008940126_evtan20yp/componente_drivers_mentais_customizados_20250812_144634_588.txt
+2025-08-12 14:46:34,590 - services.auto_save_manager - INFO - 💾 Etapa 'componente_provas_visuais_arsenal' salva: relatorios_intermediarios/provas_visuais/session_1755008940126_evtan20yp/componente_provas_visuais_arsenal_20250812_144634_590.txt
+2025-08-12 14:46:34,591 - services.auto_save_manager - INFO - 💾 Etapa 'componente_sistema_anti_objecao' salva: relatorios_intermediarios/anti_objecao/session_1755008940126_evtan20yp/componente_sistema_anti_objecao_20250812_144634_590.txt
+2025-08-12 14:46:34,591 - services.auto_save_manager - INFO - 💾 Etapa 'componente_pre_pitch_invisivel' salva: relatorios_intermediarios/pre_pitch/session_1755008940126_evtan20yp/componente_pre_pitch_invisivel_20250812_144634_591.txt
+2025-08-12 14:46:34,591 - services.auto_save_manager - INFO - 💾 Etapa 'componente_predicoes_futuro_detalhadas' salva: relatorios_intermediarios/analise_completa/session_1755008940126_evtan20yp/componente_predicoes_futuro_detalhadas_20250812_144634_591.txt
+2025-08-12 14:46:34,592 - services.auto_save_manager - INFO - 💾 Etapa 'componente_analise_concorrencia' salva: relatorios_intermediarios/analise_completa/session_1755008940126_evtan20yp/componente_analise_concorrencia_20250812_144634_591.txt
+2025-08-12 14:46:34,592 - services.auto_save_manager - INFO - 💾 Etapa 'componente_insights_exclusivos' salva: relatorios_intermediarios/analise_completa/session_1755008940126_evtan20yp/componente_insights_exclusivos_20250812_144634_592.txt
+2025-08-12 14:46:34,593 - services.auto_save_manager - INFO - 💾 Etapa 'componente_palavras_chave_estrategicas' salva: relatorios_intermediarios/analise_completa/session_1755008940126_evtan20yp/componente_palavras_chave_estrategicas_20250812_144634_592.txt
+2025-08-12 14:46:34,593 - services.auto_save_manager - INFO - 💾 Etapa 'componente_funil_vendas_otimizado' salva: relatorios_intermediarios/analise_completa/session_1755008940126_evtan20yp/componente_funil_vendas_otimizado_20250812_144634_593.txt
+2025-08-12 14:46:34,593 - services.comprehensive_report_generator - INFO - ✅ Relatório completo salvo em todas as categorias
+2025-08-12 14:46:34,593 - services.comprehensive_report_generator - INFO - ✅ RELATÓRIO FINAL COMPLETO GERADO COM SUCESSO
+2025-08-12 14:46:34,593 - routes.analysis - INFO - Progress session_1755008940126_evtan20yp: Step 13 - 💾 Salvando em todas as categorias...
+2025-08-12 14:46:34,594 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144634_594.txt
+2025-08-12 14:46:34,594 - services.super_orchestrator - INFO - 💾 Salvando relatório para sessão session_1755008940126_evtan20yp em todas as categorias de forma segura.
+2025-08-12 14:46:34,596 - services.auto_save_manager - INFO - 💾 Etapa 'relatorio_final_consolidado' salva: relatorios_intermediarios/session_1755009480831_lfx1zr7h5/relatorio_final_consolidado_20250812_144634_594.txt
+2025-08-12 14:46:34,596 - services.super_orchestrator - INFO - ✅ ANÁLISE SUPER SINCRONIZADA CONCLUÍDA em 1054.47s (SEM RECURSÃO)
+2025-08-12 14:46:34,597 - werkzeug - INFO - 172.31.68.226 - - [12/Aug/2025 14:46:34] "POST /api/analyze HTTP/1.1" 200 -
+2025-08-12 14:46:41,682 - services.ai_manager - ERROR - ❌ Erro no provedor gemini: 500 An internal error has occurred. Please retry or report in https://developers.generativeai.google/guide/troubleshooting
+2025-08-12 14:46:41,682 - services.ai_manager - ERROR - ❌ Falha registrada para gemini: 500 An internal error has occurred. Please retry or report in https://developers.generativeai.google/guide/troubleshooting
+2025-08-12 14:46:41,682 - services.ai_manager - INFO - 🔄 Acionando fallback, excluindo: gemini
+2025-08-12 14:46:41,682 - services.ai_manager - INFO - 🔄 Tentando fallback para: GROQ
+2025-08-12 14:46:50,054 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-12 14:46:50,056 - services.groq_client - INFO - ✅ Groq gerou 7838 caracteres em 8.37s
+2025-08-12 14:46:50,056 - services.ai_manager - INFO - ✅ Groq gerou 7838 caracteres
+2025-08-12 14:46:50,056 - services.ai_manager - INFO - ✅ Sucesso registrado para groq
+2025-08-12 14:46:50,057 - services.psychological_agents - INFO - ✅ Agente visual_director concluído
+2025-08-12 14:46:50,057 - services.auto_save_manager - INFO - 💾 Etapa 'agente_visual_director' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/agente_visual_director_20250812_144650_057.txt
+2025-08-12 14:46:50,058 - services.psychological_agents - INFO - 🎭 Executando agente: anti_objection
+2025-08-12 14:46:50,101 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-08-12 14:46:50,102 - groq._base_client - INFO - Retrying request to /openai/v1/chat/completions in 6.000000 seconds
+2025-08-12 14:46:56,135 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:46:56,136 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://valor.globo.com/financas/noticia/2024/10/08/bancos-contam-com-estrangeiro-para-retomada-de-ipos-em-2025.ghtml
+2025-08-12 14:47:03,286 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-12 14:47:03,289 - services.groq_client - INFO - ✅ Groq gerou 6195 caracteres em 13.23s
+2025-08-12 14:47:03,289 - services.ai_manager - INFO - ✅ Groq gerou 6195 caracteres
+2025-08-12 14:47:03,289 - services.ai_manager - INFO - ✅ Sucesso registrado para groq
+2025-08-12 14:47:03,289 - services.psychological_agents - INFO - ✅ Agente anti_objection concluído
+2025-08-12 14:47:03,290 - services.auto_save_manager - INFO - 💾 Etapa 'agente_anti_objection' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/agente_anti_objection_20250812_144703_289.txt
+2025-08-12 14:47:03,291 - services.psychological_agents - INFO - 🎭 Executando agente: pre_pitch_architect
+2025-08-12 14:47:03,326 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-08-12 14:47:03,326 - groq._base_client - INFO - Retrying request to /openai/v1/chat/completions in 25.000000 seconds
+2025-08-12 14:47:08,853 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:47:08,854 - services.content_extractor - INFO - 🔍 Extraindo conteúdo de: https://exame.com/economia/o-brasil-do-2o-semestre-de-2025-juros-altos-inflacao-persistente-e-os-desafios-ao-investimento/
+2025-08-12 14:47:33,213 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-12 14:47:33,216 - services.groq_client - INFO - ✅ Groq gerou 4508 caracteres em 29.92s
+2025-08-12 14:47:33,216 - services.ai_manager - INFO - ✅ Groq gerou 4508 caracteres
+2025-08-12 14:47:33,216 - services.ai_manager - INFO - ✅ Sucesso registrado para groq
+2025-08-12 14:47:33,216 - services.psychological_agents - INFO - ✅ Agente pre_pitch_architect concluído
+2025-08-12 14:47:33,217 - services.auto_save_manager - INFO - 💾 Etapa 'agente_pre_pitch_architect' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/agente_pre_pitch_architect_20250812_144733_216.txt
+2025-08-12 14:47:33,219 - services.auto_save_manager - INFO - 💾 Etapa 'analise_psicologica_completa' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/analise_psicologica_completa_20250812_144733_218.txt
+2025-08-12 14:47:33,224 - services.auto_save_manager - INFO - 💾 Etapa 'analise_psicologica' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/analise_psicologica_20250812_144733_222.txt
+2025-08-12 14:47:33,227 - routes.analysis - INFO - Progress session_1755009210153_enysd232l: Step 12 - ✨ Consolidando análise ultra-aprimorada...
+2025-08-12 14:47:33,227 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144733_227.txt
+2025-08-12 14:47:33,242 - services.auto_save_manager - INFO - 💾 Etapa 'analise_ultra_final' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/analise_ultra_final_20250812_144733_227.txt
+2025-08-12 14:47:33,259 - routes.analysis - INFO - Progress session_1755009210153_enysd232l: Step 13 - 🎉 Análise ultra-aprimorada concluída!
+2025-08-12 14:47:33,259 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144733_259.txt
+2025-08-12 14:47:33,259 - services.enhanced_analysis_orchestrator - INFO - ✅ Análise ultra-aprimorada concluída em 574.27s
+2025-08-12 14:47:33,259 - services.super_orchestrator - INFO - ➕ Resultados aprimorados mesclados.
+2025-08-12 14:47:33,259 - routes.analysis - INFO - Progress session_1755009210153_enysd232l: Step 12 - 📊 Consolidando resultados finais...
+2025-08-12 14:47:33,260 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144733_259.txt
+2025-08-12 14:47:33,260 - services.super_orchestrator - INFO - 📊 Consolidando todos os resultados para sessão session_1755009210153_enysd232l de forma segura.
+2025-08-12 14:47:33,260 - services.comprehensive_report_generator - INFO - 📊 GERANDO RELATÓRIO FINAL COMPLETO...
+2025-08-12 14:47:33,262 - services.auto_save_manager - INFO - 💾 Etapa 'relatorio_final_completo' salva: relatorios_intermediarios/session_1755009210153_enysd232l/relatorio_final_completo_20250812_144733_260.txt
+2025-08-12 14:47:33,264 - services.auto_save_manager - INFO - 💾 Etapa 'analise_completa_final' salva: relatorios_intermediarios/analise_completa/session_1755009210153_enysd232l/analise_completa_final_20250812_144733_262.txt
+2025-08-12 14:47:33,268 - services.auto_save_manager - INFO - 💾 Etapa 'componente_pesquisa_web_massiva' salva: relatorios_intermediarios/analise_completa/session_1755009210153_enysd232l/componente_pesquisa_web_massiva_20250812_144733_267.txt
+2025-08-12 14:47:33,269 - services.auto_save_manager - INFO - 💾 Etapa 'componente_avatar_ultra_detalhado' salva: relatorios_intermediarios/analise_completa/session_1755009210153_enysd232l/componente_avatar_ultra_detalhado_20250812_144733_269.txt
+2025-08-12 14:47:33,270 - services.auto_save_manager - INFO - 💾 Etapa 'componente_drivers_mentais_customizados' salva: relatorios_intermediarios/drivers_mentais/session_1755009210153_enysd232l/componente_drivers_mentais_customizados_20250812_144733_269.txt
+2025-08-12 14:47:33,271 - services.auto_save_manager - INFO - 💾 Etapa 'componente_provas_visuais_arsenal' salva: relatorios_intermediarios/provas_visuais/session_1755009210153_enysd232l/componente_provas_visuais_arsenal_20250812_144733_270.txt
+2025-08-12 14:47:33,271 - services.auto_save_manager - INFO - 💾 Etapa 'componente_sistema_anti_objecao' salva: relatorios_intermediarios/anti_objecao/session_1755009210153_enysd232l/componente_sistema_anti_objecao_20250812_144733_271.txt
+2025-08-12 14:47:33,272 - services.auto_save_manager - INFO - 💾 Etapa 'componente_pre_pitch_invisivel' salva: relatorios_intermediarios/pre_pitch/session_1755009210153_enysd232l/componente_pre_pitch_invisivel_20250812_144733_271.txt
+2025-08-12 14:47:33,272 - services.auto_save_manager - INFO - 💾 Etapa 'componente_predicoes_futuro_detalhadas' salva: relatorios_intermediarios/analise_completa/session_1755009210153_enysd232l/componente_predicoes_futuro_detalhadas_20250812_144733_272.txt
+2025-08-12 14:47:33,272 - services.auto_save_manager - INFO - 💾 Etapa 'componente_analise_concorrencia' salva: relatorios_intermediarios/analise_completa/session_1755009210153_enysd232l/componente_analise_concorrencia_20250812_144733_272.txt
+2025-08-12 14:47:33,273 - services.auto_save_manager - INFO - 💾 Etapa 'componente_insights_exclusivos' salva: relatorios_intermediarios/analise_completa/session_1755009210153_enysd232l/componente_insights_exclusivos_20250812_144733_273.txt
+2025-08-12 14:47:33,273 - services.auto_save_manager - INFO - 💾 Etapa 'componente_palavras_chave_estrategicas' salva: relatorios_intermediarios/analise_completa/session_1755009210153_enysd232l/componente_palavras_chave_estrategicas_20250812_144733_273.txt
+2025-08-12 14:47:33,274 - services.auto_save_manager - INFO - 💾 Etapa 'componente_funil_vendas_otimizado' salva: relatorios_intermediarios/analise_completa/session_1755009210153_enysd232l/componente_funil_vendas_otimizado_20250812_144733_273.txt
+2025-08-12 14:47:33,274 - services.comprehensive_report_generator - INFO - ✅ Relatório completo salvo em todas as categorias
+2025-08-12 14:47:33,274 - services.comprehensive_report_generator - INFO - ✅ RELATÓRIO FINAL COMPLETO GERADO COM SUCESSO
+2025-08-12 14:47:33,274 - routes.analysis - INFO - Progress session_1755009210153_enysd232l: Step 13 - 💾 Salvando em todas as categorias...
+2025-08-12 14:47:33,274 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144733_274.txt
+2025-08-12 14:47:33,274 - services.super_orchestrator - INFO - 💾 Salvando relatório para sessão session_1755009210153_enysd232l em todas as categorias de forma segura.
+2025-08-12 14:47:33,277 - services.auto_save_manager - INFO - 💾 Etapa 'relatorio_final_consolidado' salva: relatorios_intermediarios/session_1755009480831_lfx1zr7h5/relatorio_final_consolidado_20250812_144733_275.txt
+2025-08-12 14:47:33,277 - services.super_orchestrator - INFO - ✅ ANÁLISE SUPER SINCRONIZADA CONCLUÍDA em 843.12s (SEM RECURSÃO)
+2025-08-12 14:47:33,278 - werkzeug - INFO - 172.31.68.226 - - [12/Aug/2025 14:47:33] "POST /api/analyze HTTP/1.1" 200 -
+2025-08-12 14:47:39,929 - services.content_extractor - INFO - ✅ Conteúdo extraído com jina_reader: 15039 caracteres
+2025-08-12 14:47:39,930 - routes.analysis - INFO - Progress session_1755009480831_lfx1zr7h5: Step 3 - 🧠 Criando avatar ultra-detalhado...
+2025-08-12 14:47:39,930 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144739_930.txt
+2025-08-12 14:47:40,042 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-08-12 14:47:40,042 - groq._base_client - INFO - Retrying request to /openai/v1/chat/completions in 26.000000 seconds
+2025-08-12 14:48:11,393 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-12 14:48:11,397 - services.groq_client - INFO - ✅ Groq gerou 3971 caracteres em 31.47s
+2025-08-12 14:48:11,397 - services.ai_manager - INFO - ✅ Groq gerou 3971 caracteres
+2025-08-12 14:48:11,397 - services.ai_manager - INFO - ✅ Sucesso registrado para groq
+2025-08-12 14:48:11,397 - routes.analysis - INFO - Progress session_1755009480831_lfx1zr7h5: Step 5 - ⚙️ Gerando drivers mentais customizados...
+2025-08-12 14:48:11,398 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144811_397.txt
+2025-08-12 14:48:11,398 - services.mental_drivers_architect - INFO - 🧠 Gerando 19 drivers mentais customizados...
+2025-08-12 14:48:11,399 - services.auto_save_manager - INFO - 💾 Etapa 'drivers_entrada' salva: relatorios_intermediarios/drivers_mentais/session_1755009480831_lfx1zr7h5/drivers_entrada_20250812_144811_398.txt
+2025-08-12 14:48:11,399 - services.mental_drivers_architect - INFO - ✅ Gerados 19 drivers universais para telemedicina
+2025-08-12 14:48:11,439 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-08-12 14:48:11,440 - groq._base_client - INFO - Retrying request to /openai/v1/chat/completions in 17.000000 seconds
+2025-08-12 14:48:32,470 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-12 14:48:32,472 - services.groq_client - INFO - ✅ Groq gerou 3923 caracteres em 21.07s
+2025-08-12 14:48:32,472 - services.ai_manager - INFO - ✅ Groq gerou 3923 caracteres
+2025-08-12 14:48:32,472 - services.ai_manager - INFO - ✅ Sucesso registrado para groq
+2025-08-12 14:48:32,472 - services.mental_drivers_architect - INFO - ✅ 3 drivers adicionais gerados com IA
+2025-08-12 14:48:32,474 - services.auto_save_manager - INFO - 💾 Etapa 'drivers_customizados' salva: relatorios_intermediarios/drivers_mentais/session_1755009480831_lfx1zr7h5/drivers_customizados_20250812_144832_472.txt
+2025-08-12 14:48:32,476 - services.auto_save_manager - INFO - 💾 Etapa 'drivers_final' salva: relatorios_intermediarios/drivers_mentais/session_1755009480831_lfx1zr7h5/drivers_final_20250812_144832_474.txt
+2025-08-12 14:48:32,476 - services.mental_drivers_architect - INFO - ✅ 19 drivers mentais customizados gerados com sucesso
+2025-08-12 14:48:32,476 - routes.analysis - INFO - Progress session_1755009480831_lfx1zr7h5: Step 7 - 🎭 Criando provas visuais...
+2025-08-12 14:48:32,477 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144832_476.txt
+2025-08-12 14:48:32,477 - services.visual_proofs_generator - INFO - 🎭 Gerando provas visuais para telemedicina - 
+2025-08-12 14:48:32,528 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-08-12 14:48:32,529 - groq._base_client - INFO - Retrying request to /openai/v1/chat/completions in 12.000000 seconds
+2025-08-12 14:48:48,237 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-12 14:48:48,239 - services.groq_client - INFO - ✅ Groq gerou 4295 caracteres em 15.76s
+2025-08-12 14:48:48,239 - services.ai_manager - INFO - ✅ Groq gerou 4295 caracteres
+2025-08-12 14:48:48,239 - services.ai_manager - INFO - ✅ Sucesso registrado para groq
+2025-08-12 14:48:48,239 - services.ultra_detailed_analysis_engine - ERROR - ❌ Erro na análise ultra-detalhada: list indices must be integers or slices, not str
+2025-08-12 14:48:48,240 - services.ultra_detailed_analysis_engine - INFO - 🆘 Gerando análise de emergência com dados coletados...
+2025-08-12 14:48:48,240 - services.ultra_detailed_analysis_engine - INFO - 🆘 Análise de emergência concluída em 398.65 segundos
+2025-08-12 14:48:48,246 - services.auto_save_manager - INFO - 💾 Etapa 'analise_base' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/analise_base_20250812_144848_240.txt
+2025-08-12 14:48:48,257 - routes.analysis - INFO - Progress session_1755009480831_lfx1zr7h5: Step 8 - 🧠 Executando análise psicológica com agentes especializados...
+2025-08-12 14:48:48,258 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_144848_257.txt
+2025-08-12 14:48:48,258 - services.psychological_agents - INFO - 🧠 Iniciando análise psicológica completa...
+2025-08-12 14:48:48,258 - services.psychological_agents - INFO - 🎭 Executando agente: arqueologist
+2025-08-12 14:48:48,294 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-08-12 14:48:48,294 - groq._base_client - INFO - Retrying request to /openai/v1/chat/completions in 10.000000 seconds
+2025-08-12 14:49:05,148 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-12 14:49:05,150 - services.groq_client - INFO - ✅ Groq gerou 6704 caracteres em 16.89s
+2025-08-12 14:49:05,150 - services.ai_manager - INFO - ✅ Groq gerou 6704 caracteres
+2025-08-12 14:49:05,150 - services.ai_manager - INFO - ✅ Sucesso registrado para groq
+2025-08-12 14:49:05,151 - services.psychological_agents - INFO - ✅ Agente arqueologist concluído
+2025-08-12 14:49:05,152 - services.auto_save_manager - INFO - 💾 Etapa 'agente_arqueologist' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/agente_arqueologist_20250812_144905_151.txt
+2025-08-12 14:49:05,153 - services.psychological_agents - INFO - 🎭 Executando agente: visceral_master
+2025-08-12 14:49:05,194 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-08-12 14:49:05,195 - groq._base_client - INFO - Retrying request to /openai/v1/chat/completions in 28.000000 seconds
+2025-08-12 14:49:38,421 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-12 14:49:38,424 - services.groq_client - INFO - ✅ Groq gerou 4171 caracteres em 33.27s
+2025-08-12 14:49:38,424 - services.ai_manager - INFO - ✅ Groq gerou 4171 caracteres
+2025-08-12 14:49:38,424 - services.ai_manager - INFO - ✅ Sucesso registrado para groq
+2025-08-12 14:49:38,424 - services.psychological_agents - INFO - ✅ Agente visceral_master concluído
+2025-08-12 14:49:38,425 - services.auto_save_manager - INFO - 💾 Etapa 'agente_visceral_master' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/agente_visceral_master_20250812_144938_424.txt
+2025-08-12 14:49:38,426 - services.psychological_agents - INFO - 🎭 Executando agente: drivers_architect
+2025-08-12 14:49:38,471 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-08-12 14:49:38,472 - groq._base_client - INFO - Retrying request to /openai/v1/chat/completions in 22.000000 seconds
+2025-08-12 14:50:05,287 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-12 14:50:05,289 - services.groq_client - INFO - ✅ Groq gerou 4587 caracteres em 26.86s
+2025-08-12 14:50:05,289 - services.ai_manager - INFO - ✅ Groq gerou 4587 caracteres
+2025-08-12 14:50:05,289 - services.ai_manager - INFO - ✅ Sucesso registrado para groq
+2025-08-12 14:50:05,289 - services.psychological_agents - INFO - ✅ Agente drivers_architect concluído
+2025-08-12 14:50:05,290 - services.auto_save_manager - INFO - 💾 Etapa 'agente_drivers_architect' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/agente_drivers_architect_20250812_145005_290.txt
+2025-08-12 14:50:05,291 - services.psychological_agents - INFO - 🎭 Executando agente: visual_director
+2025-08-12 14:50:05,326 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-08-12 14:50:05,326 - groq._base_client - INFO - Retrying request to /openai/v1/chat/completions in 24.000000 seconds
+2025-08-12 14:50:33,588 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-12 14:50:33,590 - services.groq_client - INFO - ✅ Groq gerou 3609 caracteres em 28.30s
+2025-08-12 14:50:33,590 - services.ai_manager - INFO - ✅ Groq gerou 3609 caracteres
+2025-08-12 14:50:33,591 - services.ai_manager - INFO - ✅ Sucesso registrado para groq
+2025-08-12 14:50:33,591 - services.psychological_agents - INFO - ✅ Agente visual_director concluído
+2025-08-12 14:50:33,592 - services.auto_save_manager - INFO - 💾 Etapa 'agente_visual_director' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/agente_visual_director_20250812_145033_591.txt
+2025-08-12 14:50:33,592 - services.psychological_agents - INFO - 🎭 Executando agente: anti_objection
+2025-08-12 14:50:33,627 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-08-12 14:50:33,627 - groq._base_client - INFO - Retrying request to /openai/v1/chat/completions in 25.000000 seconds
+2025-08-12 14:51:05,622 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-12 14:51:05,625 - services.groq_client - INFO - ✅ Groq gerou 6336 caracteres em 32.03s
+2025-08-12 14:51:05,625 - services.ai_manager - INFO - ✅ Groq gerou 6336 caracteres
+2025-08-12 14:51:05,625 - services.ai_manager - INFO - ✅ Sucesso registrado para groq
+2025-08-12 14:51:05,625 - services.psychological_agents - INFO - ✅ Agente anti_objection concluído
+2025-08-12 14:51:05,626 - services.auto_save_manager - INFO - 💾 Etapa 'agente_anti_objection' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/agente_anti_objection_20250812_145105_625.txt
+2025-08-12 14:51:05,627 - services.psychological_agents - INFO - 🎭 Executando agente: pre_pitch_architect
+2025-08-12 14:51:05,670 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-08-12 14:51:05,671 - groq._base_client - INFO - Retrying request to /openai/v1/chat/completions in 26.000000 seconds
+2025-08-12 14:51:35,863 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-12 14:51:35,865 - services.groq_client - INFO - ✅ Groq gerou 3458 caracteres em 30.24s
+2025-08-12 14:51:35,865 - services.ai_manager - INFO - ✅ Groq gerou 3458 caracteres
+2025-08-12 14:51:35,865 - services.ai_manager - INFO - ✅ Sucesso registrado para groq
+2025-08-12 14:51:35,865 - services.psychological_agents - INFO - ✅ Agente pre_pitch_architect concluído
+2025-08-12 14:51:35,866 - services.auto_save_manager - INFO - 💾 Etapa 'agente_pre_pitch_architect' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/agente_pre_pitch_architect_20250812_145135_865.txt
+2025-08-12 14:51:35,868 - services.auto_save_manager - INFO - 💾 Etapa 'analise_psicologica_completa' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/analise_psicologica_completa_20250812_145135_866.txt
+2025-08-12 14:51:35,872 - services.auto_save_manager - INFO - 💾 Etapa 'analise_psicologica' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/analise_psicologica_20250812_145135_870.txt
+2025-08-12 14:51:35,874 - routes.analysis - INFO - Progress session_1755009480831_lfx1zr7h5: Step 12 - ✨ Consolidando análise ultra-aprimorada...
+2025-08-12 14:51:35,875 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_145135_874.txt
+2025-08-12 14:51:35,887 - services.auto_save_manager - INFO - 💾 Etapa 'analise_ultra_final' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/analise_ultra_final_20250812_145135_875.txt
+2025-08-12 14:51:35,907 - routes.analysis - INFO - Progress session_1755009480831_lfx1zr7h5: Step 13 - 🎉 Análise ultra-aprimorada concluída!
+2025-08-12 14:51:35,908 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_145135_907.txt
+2025-08-12 14:51:35,908 - services.enhanced_analysis_orchestrator - INFO - ✅ Análise ultra-aprimorada concluída em 566.29s
+2025-08-12 14:51:35,908 - services.super_orchestrator - INFO - ➕ Resultados aprimorados mesclados.
+2025-08-12 14:51:35,908 - routes.analysis - INFO - Progress session_1755009480831_lfx1zr7h5: Step 12 - 📊 Consolidando resultados finais...
+2025-08-12 14:51:35,908 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_145135_908.txt
+2025-08-12 14:51:35,909 - services.super_orchestrator - INFO - 📊 Consolidando todos os resultados para sessão session_1755009480831_lfx1zr7h5 de forma segura.
+2025-08-12 14:51:35,909 - services.comprehensive_report_generator - INFO - 📊 GERANDO RELATÓRIO FINAL COMPLETO...
+2025-08-12 14:51:35,912 - services.auto_save_manager - INFO - 💾 Etapa 'relatorio_final_completo' salva: relatorios_intermediarios/session_1755009480831_lfx1zr7h5/relatorio_final_completo_20250812_145135_909.txt
+2025-08-12 14:51:35,915 - services.auto_save_manager - INFO - 💾 Etapa 'analise_completa_final' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/analise_completa_final_20250812_145135_912.txt
+2025-08-12 14:51:35,918 - services.auto_save_manager - INFO - 💾 Etapa 'componente_pesquisa_web_massiva' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/componente_pesquisa_web_massiva_20250812_145135_918.txt
+2025-08-12 14:51:35,919 - services.auto_save_manager - INFO - 💾 Etapa 'componente_avatar_ultra_detalhado' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/componente_avatar_ultra_detalhado_20250812_145135_919.txt
+2025-08-12 14:51:35,922 - services.auto_save_manager - INFO - 💾 Etapa 'componente_drivers_mentais_customizados' salva: relatorios_intermediarios/drivers_mentais/session_1755009480831_lfx1zr7h5/componente_drivers_mentais_customizados_20250812_145135_919.txt
+2025-08-12 14:51:35,923 - services.auto_save_manager - INFO - 💾 Etapa 'componente_provas_visuais_arsenal' salva: relatorios_intermediarios/provas_visuais/session_1755009480831_lfx1zr7h5/componente_provas_visuais_arsenal_20250812_145135_922.txt
+2025-08-12 14:51:35,924 - services.auto_save_manager - INFO - 💾 Etapa 'componente_sistema_anti_objecao' salva: relatorios_intermediarios/anti_objecao/session_1755009480831_lfx1zr7h5/componente_sistema_anti_objecao_20250812_145135_923.txt
+2025-08-12 14:51:35,924 - services.auto_save_manager - INFO - 💾 Etapa 'componente_pre_pitch_invisivel' salva: relatorios_intermediarios/pre_pitch/session_1755009480831_lfx1zr7h5/componente_pre_pitch_invisivel_20250812_145135_924.txt
+2025-08-12 14:51:35,925 - services.auto_save_manager - INFO - 💾 Etapa 'componente_predicoes_futuro_detalhadas' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/componente_predicoes_futuro_detalhadas_20250812_145135_924.txt
+2025-08-12 14:51:35,926 - services.auto_save_manager - INFO - 💾 Etapa 'componente_analise_concorrencia' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/componente_analise_concorrencia_20250812_145135_925.txt
+2025-08-12 14:51:35,926 - services.auto_save_manager - INFO - 💾 Etapa 'componente_insights_exclusivos' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/componente_insights_exclusivos_20250812_145135_926.txt
+2025-08-12 14:51:35,927 - services.auto_save_manager - INFO - 💾 Etapa 'componente_palavras_chave_estrategicas' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/componente_palavras_chave_estrategicas_20250812_145135_927.txt
+2025-08-12 14:51:35,928 - services.auto_save_manager - INFO - 💾 Etapa 'componente_funil_vendas_otimizado' salva: relatorios_intermediarios/analise_completa/session_1755009480831_lfx1zr7h5/componente_funil_vendas_otimizado_20250812_145135_927.txt
+2025-08-12 14:51:35,928 - services.comprehensive_report_generator - INFO - ✅ Relatório completo salvo em todas as categorias
+2025-08-12 14:51:35,928 - services.comprehensive_report_generator - INFO - ✅ RELATÓRIO FINAL COMPLETO GERADO COM SUCESSO
+2025-08-12 14:51:35,928 - routes.analysis - INFO - Progress session_1755009480831_lfx1zr7h5: Step 13 - 💾 Salvando em todas as categorias...
+2025-08-12 14:51:35,929 - services.auto_save_manager - INFO - 💾 Etapa 'progresso' salva: relatorios_intermediarios/logs/session_1755009480831_lfx1zr7h5/progresso_20250812_145135_928.txt
+2025-08-12 14:51:35,929 - services.super_orchestrator - INFO - 💾 Salvando relatório para sessão session_1755009480831_lfx1zr7h5 em todas as categorias de forma segura.
+2025-08-12 14:51:35,933 - services.auto_save_manager - INFO - 💾 Etapa 'relatorio_final_consolidado' salva: relatorios_intermediarios/session_1755009480831_lfx1zr7h5/relatorio_final_consolidado_20250812_145135_929.txt
+2025-08-12 14:51:35,933 - services.super_orchestrator - INFO - ✅ ANÁLISE SUPER SINCRONIZADA CONCLUÍDA em 815.10s (SEM RECURSÃO)
+2025-08-12 14:51:35,935 - werkzeug - INFO - 172.31.68.226 - - [12/Aug/2025 14:51:35] "POST /api/analyze HTTP/1.1" 200 -
+2025-08-12 14:54:33,378 - werkzeug - INFO - 172.31.68.226 - - [12/Aug/2025 14:54:33] "GET /api/sessions HTTP/1.1" 200 -
+2025-08-12 14:54:34,660 - werkzeug - INFO - 172.31.68.226 - - [12/Aug/2025 14:54:34] "[33mGET /api/sessions/session_1755008940126_evtan20yp/results HTTP/1.1[0m" 404 -
+2025-08-12 14:55:12,370 - werkzeug - INFO - 172.31.68.226 - - [12/Aug/2025 14:55:12] "[33mGET /api/sessions/session_1755008940126_evtan20yp/results HTTP/1.1[0m" 404 -
+2025-08-12 15:23:56,419 - services.environment_loader - INFO - ✅ Arquivo .env carregado: .env
+2025-08-12 15:23:56,423 - services.environment_loader - INFO - ✅ SUPABASE_URL configurado
+2025-08-12 15:23:56,423 - services.environment_loader - INFO - ✅ SUPABASE_ANON_KEY configurado
+2025-08-12 15:23:56,423 - services.environment_loader - INFO - ✅ Todas as variáveis críticas configuradas
+2025-08-12 15:23:56,423 - services.environment_loader - INFO - ✅ Todas as variáveis críticas configuradas
+2025-08-12 15:23:58,269 - services.groq_client - INFO - ✅ Cliente Groq (llama3-70b-8192) inicializado com sucesso.
+2025-08-12 15:23:58,269 - services.ai_manager - INFO - ✅ Gemini 2.5 Pro (gemini-2.5-pro) inicializado como MODELO PRIMÁRIO
+2025-08-12 15:23:58,278 - services.ai_manager - INFO - ✅ OpenAI (gpt-3.5-turbo) inicializado com sucesso
+2025-08-12 15:23:58,278 - services.ai_manager - INFO - ✅ Groq (llama3-70b-8192) inicializado com sucesso
+2025-08-12 15:23:58,278 - services.ai_manager - INFO - ✅ HuggingFace inicializado com sucesso
+2025-08-12 15:23:58,278 - services.ai_manager - INFO - 🤖 AI Manager inicializado com 4 provedores disponíveis.
+2025-08-12 15:23:58,485 - __main__ - CRITICAL - Critical error during server startup: No module named 'exa_tools'
+Traceback (most recent call last):
+  File "/home/runner/workspace/src/run.py", line 205, in main
+    app = create_app()
+          ^^^^^^^^^^^^
+  File "/home/runner/workspace/src/run.py", line 107, in create_app
+    from routes.analysis import analysis_bp
+  File "/home/runner/workspace/src/routes/analysis.py", line 13, in <module>
+    from services.ultra_detailed_analysis_engine import ultra_detailed_analysis_engine
+  File "/home/runner/workspace/src/services/ultra_detailed_analysis_engine.py", line 14, in <module>
+    from services.production_search_manager import production_search_manager
+  File "/home/runner/workspace/src/services/production_search_manager.py", line 17, in <module>
+    from services.exa_client import exa_client
+  File "/home/runner/workspace/src/services/exa_client.py", line 14, in <module>
+    from exa_tools import Exa
+ModuleNotFoundError: No module named 'exa_tools'
+2025-08-12 15:33:48,818 - services.environment_loader - INFO - ✅ Arquivo .env carregado: .env
+2025-08-12 15:33:48,819 - services.environment_loader - INFO - ✅ SUPABASE_URL configurado
+2025-08-12 15:33:48,819 - services.environment_loader - INFO - ✅ SUPABASE_ANON_KEY configurado
+2025-08-12 15:33:48,819 - services.environment_loader - INFO - ✅ Todas as variáveis críticas configuradas
+2025-08-12 15:33:48,819 - services.environment_loader - INFO - ✅ Todas as variáveis críticas configuradas
+2025-08-12 15:33:49,829 - services.groq_client - INFO - ✅ Cliente Groq (llama3-70b-8192) inicializado com sucesso.
+2025-08-12 15:33:49,830 - services.ai_manager - INFO - ✅ Gemini 2.5 Pro (gemini-2.5-pro) inicializado como MODELO PRIMÁRIO
+2025-08-12 15:33:49,842 - services.ai_manager - INFO - ✅ OpenAI (gpt-3.5-turbo) inicializado com sucesso
+2025-08-12 15:33:49,842 - services.ai_manager - INFO - ✅ Groq (llama3-70b-8192) inicializado com sucesso
+2025-08-12 15:33:49,842 - services.ai_manager - INFO - ✅ HuggingFace inicializado com sucesso
+2025-08-12 15:33:49,842 - services.ai_manager - INFO - 🤖 AI Manager inicializado com 4 provedores disponíveis.
+2025-08-12 15:33:49,965 - services.exa_client - INFO - ✅ Exa client inicializado com sucesso
+2025-08-12 15:33:49,966 - services.production_search_manager - INFO - Production Search Manager inicializado com 4 provedores
+2025-08-12 15:33:49,969 - services.content_extractor - INFO - Content Extractor inicializado com múltiplas estratégias
+2025-08-12 15:33:49,982 - services.auto_save_manager - INFO - ✅ Auto Save Manager inicializado: relatorios_intermediarios
+2025-08-12 15:33:49,983 - services.mental_drivers_architect - INFO - 🧠 Mental Drivers Architect inicializado com sucesso
+2025-08-12 15:33:49,986 - services.visual_proofs_generator - INFO - Visual Proofs Generator inicializado
+2025-08-12 15:33:49,995 - __main__ - CRITICAL - Critical error during server startup: cannot import name 'anti_objection_system' from 'services.anti_objection_system' (/home/runner/workspace/src/services/anti_objection_system.py)
+Traceback (most recent call last):
+  File "/home/runner/workspace/src/run.py", line 205, in main
+    app = create_app()
+          ^^^^^^^^^^^^
+  File "/home/runner/workspace/src/run.py", line 107, in create_app
+    from routes.analysis import analysis_bp
+  File "/home/runner/workspace/src/routes/analysis.py", line 13, in <module>
+    from services.ultra_detailed_analysis_engine import ultra_detailed_analysis_engine
+  File "/home/runner/workspace/src/services/ultra_detailed_analysis_engine.py", line 18, in <module>
+    from services.anti_objection_system import anti_objection_system
+ImportError: cannot import name 'anti_objection_system' from 'services.anti_objection_system' (/home/runner/workspace/src/services/anti_objection_system.py)
+2025-08-12 15:44:36,909 - services.environment_loader - INFO - ✅ Arquivo .env carregado: .env
+2025-08-12 15:44:36,915 - services.environment_loader - INFO - ✅ SUPABASE_URL configurado
+2025-08-12 15:44:36,915 - services.environment_loader - INFO - ✅ SUPABASE_ANON_KEY configurado
+2025-08-12 15:44:36,915 - services.environment_loader - INFO - ✅ Todas as variáveis críticas configuradas
+2025-08-12 15:44:36,915 - services.environment_loader - INFO - ✅ Todas as variáveis críticas configuradas
+2025-08-12 15:44:38,259 - services.groq_client - INFO - ✅ Cliente Groq (llama3-70b-8192) inicializado com sucesso.
+2025-08-12 15:44:38,260 - services.ai_manager - INFO - ✅ Gemini 2.5 Pro (gemini-2.5-pro) inicializado como MODELO PRIMÁRIO
+2025-08-12 15:44:38,269 - services.ai_manager - INFO - ✅ OpenAI (gpt-3.5-turbo) inicializado com sucesso
+2025-08-12 15:44:38,269 - services.ai_manager - INFO - ✅ Groq (llama3-70b-8192) inicializado com sucesso
+2025-08-12 15:44:38,269 - services.ai_manager - INFO - ✅ HuggingFace inicializado com sucesso
+2025-08-12 15:44:38,270 - services.ai_manager - INFO - 🤖 AI Manager inicializado com 4 provedores disponíveis.
+2025-08-12 15:44:38,409 - services.exa_client - INFO - ✅ Exa client inicializado com sucesso
+2025-08-12 15:44:38,409 - services.production_search_manager - INFO - Production Search Manager inicializado com 4 provedores
+2025-08-12 15:44:38,414 - services.content_extractor - INFO - Content Extractor inicializado com múltiplas estratégias
+2025-08-12 15:44:38,426 - services.auto_save_manager - INFO - ✅ Auto Save Manager inicializado: relatorios_intermediarios
+2025-08-12 15:44:38,426 - services.mental_drivers_architect - INFO - 🧠 Mental Drivers Architect inicializado com sucesso
+2025-08-12 15:44:38,430 - services.visual_proofs_generator - INFO - Visual Proofs Generator inicializado
+2025-08-12 15:44:38,432 - services.anti_objection_system - INFO - 🛡️ Sistema Anti-Objeção inicializado
+2025-08-12 15:44:38,435 - services.pre_pitch_architect - INFO - 🎯 Pre-Pitch Architect inicializado com sucesso
+2025-08-12 15:44:38,444 - services.future_prediction_engine - INFO - Future Prediction Engine inicializado
+2025-08-12 15:44:38,444 - services.future_prediction_engine - INFO - 🔮 Motor de Predições Futuras inicializado
+2025-08-12 15:44:38,446 - services.competitor_analysis_engine - INFO - 🏆 Sistema de Análise de Concorrência inicializado
+2025-08-12 15:44:38,448 - services.sales_funnel_optimizer - INFO - 📊 Sistema de Otimização de Funil inicializado
+2025-08-12 15:44:38,450 - services.strategic_positioning_engine - INFO - 🎯 Motor de Posicionamento Estratégico inicializado
+2025-08-12 15:44:38,453 - services.strategic_action_planner - INFO - 📋 Planejador de Ação Estratégica inicializado
+2025-08-12 15:44:38,456 - services.strategic_keywords_analyzer - INFO - 🔤 Analisador de Palavras-Chave Estratégicas inicializado
+2025-08-12 15:44:38,456 - services.ultra_detailed_analysis_engine - INFO - 🚀 Ultra Detailed Analysis Engine SEM FALLBACKS inicializado
+2025-08-12 15:44:38,475 - services.archaeological_master - INFO - 🔬 ARQUEÓLOGO MESTRE DA PERSUASÃO inicializado
+2025-08-12 15:44:38,478 - services.visceral_master_agent - INFO - 🧠 MESTRE DA PERSUASÃO VISCERAL inicializado
+2025-08-12 15:44:38,483 - services.visual_proofs_director - INFO - 🎭 DIRETOR SUPREMO DE EXPERIÊNCIAS TRANSFORMADORAS inicializado
+2025-08-12 15:44:38,488 - services.forensic_cpl_analyzer - INFO - 🔬 ARQUEÓLOGO MESTRE DA PERSUASÃO inicializado
+2025-08-12 15:44:39,382 - services.visceral_leads_engineer - INFO - 🧠 MESTRE DA PERSUASÃO VISCERAL inicializado
+2025-08-12 15:44:39,386 - services.pre_pitch_architect_advanced - INFO - 🎯 MESTRE DO PRÉ-PITCH INVISÍVEL inicializado
+2025-08-12 15:44:39,391 - services.mcp_supadata_manager - INFO - ✅ MCP Supadata Manager ATIVO - pesquisas em redes sociais habilitadas
+2025-08-12 15:44:39,399 - services.deep_research_mcp_client - WARNING - ⚠️ Deep Research API não configurada - usando fallback
+2025-08-12 15:44:39,401 - services.instagram_mcp_client - WARNING - ⚠️ Instagram API não configurada - usando fallback
+2025-08-12 15:44:39,402 - services.youtube_mcp_client - INFO - ✅ YouTube MCP Client ATIVO
+2025-08-12 15:44:39,402 - services.enhanced_search_coordinator - INFO - 🔍 Enhanced Search Coordinator ULTRA-ROBUSTO - Exa: True, Google: True
+2025-08-12 15:44:39,411 - services.alibaba_websailor - INFO - 🌐 Alibaba WebSailor Agent inicializado - Navegação inteligente ativada
+2025-08-12 15:44:39,415 - services.local_file_manager - INFO - Local File Manager inicializado: /home/runner/workspace/src/services/../../analyses_data
+2025-08-12 15:44:39,415 - services.alibaba_websailor - INFO - 🌐 Alibaba WebSailor Agent inicializado - Navegação inteligente ativada
+2025-08-12 15:44:39,416 - services.local_file_manager - INFO - Local File Manager inicializado: /home/runner/workspace/src/services/../../analyses_data
+2025-08-12 15:44:39,416 - services.master_orchestrator - INFO - 🚀 Master Orchestrator inicializado com todos os serviços
+2025-08-12 15:44:39,418 - services.component_orchestrator - INFO - Component Orchestrator inicializado
+2025-08-12 15:44:39,424 - services.psychological_agents - INFO - 👥 Psychological Agents inicializados com sucesso
+2025-08-12 15:44:39,424 - services.enhanced_analysis_orchestrator - INFO - Enhanced Analysis Orchestrator inicializado
+2025-08-12 15:44:39,427 - services.comprehensive_report_generator - INFO - Comprehensive Report Generator inicializado
+2025-08-12 15:44:39,427 - services.alibaba_websailor - INFO - 🌐 Alibaba WebSailor Agent inicializado - Navegação inteligente ativada
+2025-08-12 15:44:39,427 - services.component_orchestrator - INFO - 📝 Componente registrado: web_search
+2025-08-12 15:44:39,427 - services.component_orchestrator - INFO - 📝 Componente registrado: social_analysis
+2025-08-12 15:44:39,427 - services.component_orchestrator - INFO - 📝 Componente registrado: avatar_detalhado
+2025-08-12 15:44:39,427 - services.component_orchestrator - INFO - 📝 Componente registrado: mental_drivers
+2025-08-12 15:44:39,428 - services.component_orchestrator - INFO - 📝 Componente registrado: visual_proofs
+2025-08-12 15:44:39,428 - services.component_orchestrator - INFO - 📝 Componente registrado: anti_objection
+2025-08-12 15:44:39,428 - services.component_orchestrator - INFO - 📝 Componente registrado: pre_pitch
+2025-08-12 15:44:39,428 - services.component_orchestrator - INFO - 📝 Componente registrado: future_predictions
+2025-08-12 15:44:39,428 - services.super_orchestrator - INFO - ✅ Todos os componentes registrados nos orquestradores (COM PROTEÇÃO ANTI-RECURSÃO)
+2025-08-12 15:44:39,428 - services.super_orchestrator - INFO - 🚀 SUPER ORCHESTRATOR inicializado com TODOS os serviços sincronizados (SEM RECURSÃO)
+2025-08-12 15:44:39,437 - services.enhanced_ui_manager - INFO - Enhanced UI Manager inicializado
+2025-08-12 15:44:39,439 - database - INFO - ✅ Local Database Manager inicializado
+2025-08-12 15:44:39,554 - routes.progress - INFO - ✅ Sistema de progresso inicializado com TODAS as rotas corrigidas
+2025-08-12 15:44:39,724 - routes.pdf_generator - INFO - Robust PDF Generator inicializado
+2025-08-12 15:44:40,425 - services.robust_content_extractor - INFO - 🔧 Robust Content Extractor inicializado
+2025-08-12 15:44:40,425 - services.robust_content_extractor - INFO - 📚 Extratores disponíveis: ['trafilatura', 'readability', 'newspaper', 'beautifulsoup', 'pdf_pypdf2', 'pdf_pdfplumber', 'pdf_pymupdf']
+2025-08-12 15:44:40,428 - routes.html_report_generator - INFO - Professional HTML Report Generator inicializado
+2025-08-12 15:44:40,481 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.31.124.194:5000
+2025-08-12 15:44:40,481 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-12 15:44:42,118 - werkzeug - INFO - 172.31.124.194 - - [12/Aug/2025 15:44:42] "GET / HTTP/1.1" 200 -
+2025-08-12 15:44:42,507 - werkzeug - INFO - 172.31.124.194 - - [12/Aug/2025 15:44:42] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2025-08-12 15:44:42,705 - werkzeug - INFO - 172.31.124.194 - - [12/Aug/2025 15:44:42] "[36mGET /static/css/components.css HTTP/1.1[0m" 304 -
